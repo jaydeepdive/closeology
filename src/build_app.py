@@ -121,10 +121,10 @@ html,body{{height:100%;}} body{{display:flex;flex-direction:column;height:100vh;
 #app{{display:flex;flex:1;min-height:0;}}
 #map{{flex:1;height:100%;}}
 #side{{width:420px;max-width:44vw;background:#fff;border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;}}
-.filters{{padding:11px 14px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:8px;}}
-.filters .fsel{{display:flex;flex-direction:column;gap:4px;}} .filters .fsel.wide{{grid-column:1/3;}}
+.filters{{padding:11px 14px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;}}
+.filters .fsel{{display:flex;flex-direction:column;gap:4px;min-width:0;}} .filters .fsel.wide{{grid-column:1/3;}}
 .filters label{{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);font-weight:700;}}
-.filters input,.filters select{{height:36px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font-size:13.5px;background:#fff;color:var(--ink);}}
+.filters input,.filters select{{width:100%;min-width:0;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font-size:13.5px;background:#fff;color:var(--ink);}}
 .filters input[type=range]{{height:auto;padding:0;border:0;}}
 .cnt{{padding:7px 14px;color:var(--mut);font-size:12.5px;border-bottom:1px solid var(--line);}}
 #list{{flex:1;overflow:auto;}}
@@ -158,7 +158,31 @@ html,body{{height:100%;}} body{{display:flex;flex-direction:column;height:100vh;
 .claimtip{{font-size:11.5px;line-height:1.35;}}
 .drillctl button{{font:600 12px/1 'Roboto',sans-serif;background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 11px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12);}}
 .drillctl button.on{{background:#ff7a00;color:#fff;border-color:#c85f00;}}
-@media(max-width:820px){{#app{{flex-direction:column;}}#map{{height:50%;}}#side{{width:100%;max-width:100%;height:50%;}}}}
+/* layer-switcher icon (Leaflet's PNG isn't bundled, it showed as a blank white box) */
+.leaflet-control-layers-toggle{{background-image:none!important;width:36px!important;height:36px!important;}}
+.leaflet-control-layers-toggle::after{{content:"\1F5FA";display:block;text-align:center;font-size:18px;line-height:36px;}}
+.legend .lgh{{font-weight:700;cursor:pointer;user-select:none;}}
+.legend .lgh::after{{content:" \25BE";color:var(--mut);}}
+.legend.closed .lgh::after{{content:" \25B8";}}
+.legend.closed .lgb{{display:none;}}
+.chipstrip{{position:absolute;top:8px;left:8px;right:54px;z-index:1000;display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px;}}
+.chipstrip::-webkit-scrollbar{{display:none;}}
+.chipstrip button{{flex:0 0 auto;white-space:nowrap;margin:0!important;font:600 12px/1 'Roboto',sans-serif;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px 11px;box-shadow:0 1px 4px rgba(0,0,0,.18);color:var(--ink);}}
+.chipstrip button.on{{background:#ff7a00;color:#fff;border-color:#c85f00;}}
+.drillctl:empty{{display:none;}}
+@media(max-width:820px){{
+ html,body{{height:auto;}}
+ body{{display:block;height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto;}}
+ #app{{display:block;}}
+ #map{{height:68vh;height:68dvh;min-height:320px;}}
+ #side{{width:100%;max-width:100%;height:auto;border-left:0;border-top:1px solid var(--line);}}
+ #list,#detail{{overflow:visible;}}
+ .dback{{top:var(--hdrh,0px);}}
+ #detail{{scroll-margin-top:var(--hdrh,0px);}}
+ .legend{{font-size:11px;max-width:200px;}}
+ .filters input,.filters select{{font-size:16px;height:40px;}}   /* 16px stops iOS zooming on focus */
+ .row{{padding:11px 14px;}}
+}}
 </style></head><body>
 {header}
 <div id="app">
@@ -184,7 +208,9 @@ const esc=s=>(s==null?'':String(s)).replace(/[&<>]/g,c=>({{'&':'&amp;','<':'&lt;
 const col=m=>MC[m]||'#8091a5';
 const topo=L.tileLayer('https://{{s}}.tile.opentopomap.org/{{z}}/{{x}}/{{y}}.png',{{maxZoom:17,attribution:'&copy; OpenTopoMap'}});
 const osm=L.tileLayer('https://{{s}}.tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',{{maxZoom:19,attribution:'&copy; OpenStreetMap'}});
-const map=L.map('map',{{layers:[topo],preferCanvas:true}}).setView([58,-96],4);
+const IS_PHONE=window.matchMedia('(max-width:820px)').matches;
+if(IS_PHONE){{ const tb=document.querySelector('.topbar'); const setH=()=>document.documentElement.style.setProperty('--hdrh',(tb?tb.offsetHeight:0)+'px'); setH(); addEventListener('resize',setH); }}
+const map=L.map('map',{{layers:[topo],preferCanvas:true,zoomControl:!IS_PHONE}}).setView([58,-96],IS_PHONE?3:4);
 // Claim/coverage vectors draw in a LOWER pane so the opportunity (lead) markers
 // stay ON TOP and clickable. Lead markers use an SVG renderer, whose empty area
 // passes pointer events THROUGH to the claim canvas below — so claim hover
@@ -527,6 +553,7 @@ function select(id){{
   document.getElementById('list').style.display='none';
   document.getElementById('cnt').style.display='none';
   const det=document.getElementById('detail'); det.style.display='block'; det.innerHTML=detailHTML(p); det.scrollTop=0;
+  if(IS_PHONE) setTimeout(()=>document.getElementById('detail').scrollIntoView({{behavior:'smooth',block:'start'}}),350);
   showGround(p);
 }}
 function deselect(){{
@@ -543,13 +570,15 @@ document.getElementById('msel').addEventListener('change',e=>{{mf=e.target.value
 document.getElementById('sc').addEventListener('input',e=>{{mins=+e.target.value;document.getElementById('sv').textContent=mins;deselect();refresh();}});
 document.getElementById('q').addEventListener('input',e=>{{q=e.target.value.toLowerCase();deselect();refresh();}});
 const legend=L.control({{position:'bottomleft'}});
-legend.onAdd=()=>{{const d=L.DomUtil.create('div','legend');
+legend.onAdd=()=>{{const d=L.DomUtil.create('div','legend'+(IS_PHONE?' closed':''));
   const ms=['Gold','Silver','Copper','Zinc','Lead','Nickel','Uranium','Lithium','Other metallic'];
-  d.innerHTML='<b>Marker = lead</b> (size = score)<br>'+ms.map(m=>`<i style="background:${{col(m)}}"></i>${{m}}`).join('<br>')
+  L.DomEvent.disableClickPropagation(d);
+  d.innerHTML='<div class=lgh>Legend</div><div class=lgb>Marker = lead (size = score)<br>'+ms.map(m=>`<i style="background:${{col(m)}}"></i>${{m}}`).join('<br>')
     +'<br><i style="background:#ff2fbf;border:1px solid #7a0050;border-radius:2px"></i>Open ground (stakeable)'
     +'<br><i style="background:#c9a227;border:1px solid #8a6d3b;border-radius:2px"></i>Existing claims (staked)'
     +'<br><i style="background:#e11d38;border:1px solid #a10f28;border-radius:2px"></i>Driller\'s own claims'
-    +'<br><i style="background:#ff7a00"></i>Recent drill hole (⛏ toggle)';return d;}};
+    +'<br><i style="background:#ff7a00"></i>Recent drill hole (⛏ toggle)</div>';
+  d.querySelector('.lgh').onclick=()=>d.classList.toggle('closed');return d;}};
 legend.addTo(map);
 refresh();
 
@@ -709,6 +738,7 @@ async function selectDrill(rid){{
   document.getElementById('list').style.display='none';
   document.getElementById('cnt').style.display='none';
   const det=document.getElementById('detail'); det.style.display='block'; det.innerHTML=drillDetailHTML(rid); det.scrollTop=0;
+  if(IS_PHONE) setTimeout(()=>document.getElementById('detail').scrollIntoView({{behavior:'smooth',block:'start'}}),350);
   if(!drillOn) showDrill(true);
   await showProgramGround(rid);
   await showCompanyClaims(rid);   // runs last so the property extent frames the view
@@ -719,6 +749,11 @@ drillCtl.onAdd=()=>{{const d=L.DomUtil.create('div','drillctl');
   L.DomEvent.disableClickPropagation(d);
   d.querySelector('button').onclick=()=>showDrill(!drillOn); return d;}};
 drillCtl.addTo(map);
+if(IS_PHONE){{
+  const strip=L.DomUtil.create('div','chipstrip',map.getContainer());
+  L.DomEvent.disableClickPropagation(strip); L.DomEvent.disableScrollPropagation(strip);
+  ['claimbtn','drillbtn','dropbtn','expbtn'].forEach(id=>{{const b=document.getElementById(id); if(b) strip.appendChild(b);}});
+}}
 
 // ---- deep-link: center on a point from the daily radar / email and, if a lead
 // sits right there, open it; otherwise drop a labelled pin so the spot is obvious

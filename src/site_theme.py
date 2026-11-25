@@ -56,6 +56,20 @@ nav.menu .dd-menu a:hover{background:var(--panel);color:var(--red);text-decorati
 .rule{height:3px;width:52px;background:var(--red);margin:10px 0 0;border-radius:2px;}
 footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:12px;line-height:1.6;padding:22px;max-width:1180px;margin:0 auto;}
 footer.site b{color:var(--ink);}
+/* phones: one compact header row + a single swipeable nav strip */
+@media(max-width:820px){
+ .topwrap{flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:8px 14px 0;}
+ .brand{flex-direction:row;align-items:center;gap:10px;}
+ .brand img{height:20px;}
+ .brand .sub{font-size:9px;letter-spacing:1.6px;}
+ nav.menu{flex-wrap:nowrap;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -14px;padding:0 14px;}
+ nav.menu::-webkit-scrollbar{display:none;}
+ nav.menu a,nav.menu .dd>a.ddlabel{white-space:nowrap;font-size:13.5px;height:34px;flex:0 0 auto;}
+ nav.menu .dd-menu,nav.menu .dd:hover .dd-menu{display:none;}
+ nav.menu .dd>a.ddlabel::after{display:none;}
+ .wrap{padding:18px 14px 48px;}
+ .hero h1{font-size:24px;}
+}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
