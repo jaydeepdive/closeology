@@ -4713,6 +4713,12 @@
 { "type": "Feature", "properties": { "claim": "041569M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.56003, 47.71725 ] } },
 { "type": "Feature", "properties": { "claim": "041570M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.59995, 47.7264 ] } },
 { "type": "Feature", "properties": { "claim": "041571M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.64656, 47.73555 ] } },
-{ "type": "Feature", "properties": { "claim": "041572M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.3907, 47.66015 ] } }
+{ "type": "Feature", "properties": { "claim": "041572M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.3907, 47.66015 ] } },
+{ "type": "Feature", "properties": { "claim": "041573M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.50679, 47.70804 ] } },
+{ "type": "Feature", "properties": { "claim": "041574M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.54662, 47.7262 ] } },
+{ "type": "Feature", "properties": { "claim": "041575M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.6283, 47.72427 ] } },
+{ "type": "Feature", "properties": { "claim": "041576M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.68656, 47.7379 ] } },
+{ "type": "Feature", "properties": { "claim": "041577M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.6082, 47.73771 ] } },
+{ "type": "Feature", "properties": { "claim": "041578M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.35078, 47.65778 ] } }
 ]
 }
