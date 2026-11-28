@@ -773,6 +773,20 @@ nav.menu .dd-menu a:hover{background:var(--panel);color:var(--red);text-decorati
 .rule{height:3px;width:52px;background:var(--red);margin:10px 0 0;border-radius:2px;}
 footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:12px;line-height:1.6;padding:22px;max-width:1180px;margin:0 auto;}
 footer.site b{color:var(--ink);}
+/* phones: one compact header row + a single swipeable nav strip */
+@media(max-width:820px){
+ .topwrap{flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:8px 14px 0;}
+ .brand{flex-direction:row;align-items:center;gap:10px;}
+ .brand img{height:20px;}
+ .brand .sub{font-size:9px;letter-spacing:1.6px;}
+ nav.menu{flex-wrap:nowrap;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -14px;padding:0 14px;}
+ nav.menu::-webkit-scrollbar{display:none;}
+ nav.menu a,nav.menu .dd>a.ddlabel{white-space:nowrap;font-size:13.5px;height:34px;flex:0 0 auto;}
+ nav.menu .dd-menu,nav.menu .dd:hover .dd-menu{display:none;}
+ nav.menu .dd>a.ddlabel::after{display:none;}
+ .wrap{padding:18px 14px 48px;}
+ .hero h1{font-size:24px;}
+}
 </style>
 <style>
   :root { --bg:#ffffff; --panel:#f5f7fa; --line:#e6e8eb; --ink:#111418; --mut:#636363; --accent:#D71920; }
@@ -856,7 +870,7 @@ footer.site b{color:var(--ink);}
     <footer id="attribution"></footer>
   </div></div>
 <script>
-const STATS={"region": "Newfoundland & Labrador", "generated": "2026-11-27", "n_dropped": 0, "n_leads": 19, "n_deposit_open": 19, "n_with_drill_highlights": 0, "n_hard_to_stake": 0, "n_producers": 224, "n_with_resource": 0, "n_candidate_leads": 288, "top_n_examined": 700, "n_occurrences": 7813, "n_claims_active": 4692, "grid_dlon": 0.0070970589808624805, "grid_dlat": 0.0044915558749550845, "n_with_spend": 0, "attribution": "Contains data from the Government of Newfoundland & Labrador Geoscience Atlas (MODS mineral occurrences, staked claims, mineral tenure) under the NL Open Government Licence. Verify tenure before staking."}, LEADS={
+const STATS={"region": "Newfoundland & Labrador", "generated": "2026-11-28", "n_dropped": 2, "n_leads": 19, "n_deposit_open": 19, "n_with_drill_highlights": 0, "n_hard_to_stake": 0, "n_producers": 224, "n_with_resource": 0, "n_candidate_leads": 288, "top_n_examined": 700, "n_occurrences": 7813, "n_claims_active": 4710, "grid_dlon": 0.0070970589808624805, "grid_dlat": 0.0044915558749550845, "n_with_spend": 0, "attribution": "Contains data from the Government of Newfoundland & Labrador Geoscience Atlas (MODS mineral occurrences, staked claims, mineral tenure) under the NL Open Government Licence. Verify tenure before staking."}, LEADS={
 "type": "FeatureCollection",
 "name": "leads",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
@@ -5475,8 +5489,6 @@ const STATS={"region": "Newfoundland & Labrador", "generated": "2026-11-27", "n_
 { "type": "Feature", "properties": { "claim": "041420M", "cname": null, "owner": "Myrtle Guinchard", "expiry": "2031-11-04", "staked": "2026-10-05" }, "geometry": { "type": "Point", "coordinates": [ -65.3606, 53.38518 ] } },
 { "type": "Feature", "properties": { "claim": "041421M", "cname": null, "owner": "DAVID HANN", "expiry": "2031-11-04", "staked": "2026-10-05" }, "geometry": { "type": "Point", "coordinates": [ -57.73508, 49.47903 ] } },
 { "type": "Feature", "properties": { "claim": "041422M", "cname": null, "owner": "Jonathan Ballard", "expiry": "2030-10-03", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.09153, 48.10865 ] } },
-{ "type": "Feature", "properties": { "claim": "041423M", "cname": null, "owner": "Jonathan Ballard", "expiry": "2030-10-03", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.12184, 48.10717 ] } },
-{ "type": "Feature", "properties": { "claim": "041424M", "cname": null, "owner": "Jonathan Ballard", "expiry": "2030-10-03", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.1176, 48.12281 ] } },
 { "type": "Feature", "properties": { "claim": "041425M", "cname": null, "owner": "Carey Galeschuk", "expiry": "2031-11-06", "staked": "2026-10-07" }, "geometry": { "type": "Point", "coordinates": [ -59.29735, 47.62096 ] } },
 { "type": "Feature", "properties": { "claim": "041426M", "cname": null, "owner": "Wilson J. Jacobs", "expiry": "2031-11-06", "staked": "2026-10-07" }, "geometry": { "type": "Point", "coordinates": [ -55.76046, 48.95298 ] } },
 { "type": "Feature", "properties": { "claim": "041427M", "cname": null, "owner": "Stockworks exploration ltd", "expiry": "2031-11-07", "staked": "2026-10-08" }, "geometry": { "type": "Point", "coordinates": [ -55.45661, 49.28216 ] } },
@@ -5605,7 +5617,27 @@ const STATS={"region": "Newfoundland & Labrador", "generated": "2026-11-27", "n_
 { "type": "Feature", "properties": { "claim": "041549M", "cname": null, "owner": "Steve Masson", "expiry": "", "staked": "2026-11-26" }, "geometry": { "type": "Point", "coordinates": [ -54.32254, 49.21196 ] } },
 { "type": "Feature", "properties": { "claim": "041550M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -53.25921, 48.77107 ] } },
 { "type": "Feature", "properties": { "claim": "041551M", "cname": null, "owner": "Darren Eddison", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -55.36575, 49.11899 ] } },
-{ "type": "Feature", "properties": { "claim": "041552M", "cname": null, "owner": "Darren Eddison", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -55.12519, 48.77347 ] } }
+{ "type": "Feature", "properties": { "claim": "041552M", "cname": null, "owner": "Darren Eddison", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -55.12519, 48.77347 ] } },
+{ "type": "Feature", "properties": { "claim": "041553M", "cname": null, "owner": "Steve Masson", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -54.3327, 49.21444 ] } },
+{ "type": "Feature", "properties": { "claim": "041554M", "cname": null, "owner": "Steve Masson", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -54.33992, 49.20786 ] } },
+{ "type": "Feature", "properties": { "claim": "041555M", "cname": null, "owner": "Steve Masson", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -54.32548, 49.22102 ] } },
+{ "type": "Feature", "properties": { "claim": "041556M", "cname": null, "owner": "Matthew Stead", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -54.40093, 49.22274 ] } },
+{ "type": "Feature", "properties": { "claim": "041557M", "cname": null, "owner": "Dylan Fraser", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -55.87186, 49.46247 ] } },
+{ "type": "Feature", "properties": { "claim": "041558M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.37365, 47.69398 ] } },
+{ "type": "Feature", "properties": { "claim": "041559M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.39046, 47.68042 ] } },
+{ "type": "Feature", "properties": { "claim": "041560M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.36723, 47.6736 ] } },
+{ "type": "Feature", "properties": { "claim": "041561M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.32733, 47.66895 ] } },
+{ "type": "Feature", "properties": { "claim": "041562M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.34034, 47.6937 ] } },
+{ "type": "Feature", "properties": { "claim": "041563M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.4236, 47.6964 ] } },
+{ "type": "Feature", "properties": { "claim": "041564M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.42715, 47.67618 ] } },
+{ "type": "Feature", "properties": { "claim": "041565M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.45358, 47.69651 ] } },
+{ "type": "Feature", "properties": { "claim": "041566M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.48028, 47.69217 ] } },
+{ "type": "Feature", "properties": { "claim": "041567M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.50691, 47.69454 ] } },
+{ "type": "Feature", "properties": { "claim": "041568M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.53348, 47.70364 ] } },
+{ "type": "Feature", "properties": { "claim": "041569M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.56003, 47.71725 ] } },
+{ "type": "Feature", "properties": { "claim": "041570M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.59995, 47.7264 ] } },
+{ "type": "Feature", "properties": { "claim": "041571M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.64656, 47.73555 ] } },
+{ "type": "Feature", "properties": { "claim": "041572M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.3907, 47.66015 ] } }
 ]
 }
 ;

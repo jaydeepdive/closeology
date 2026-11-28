@@ -773,6 +773,20 @@ nav.menu .dd-menu a:hover{background:var(--panel);color:var(--red);text-decorati
 .rule{height:3px;width:52px;background:var(--red);margin:10px 0 0;border-radius:2px;}
 footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:12px;line-height:1.6;padding:22px;max-width:1180px;margin:0 auto;}
 footer.site b{color:var(--ink);}
+/* phones: one compact header row + a single swipeable nav strip */
+@media(max-width:820px){
+ .topwrap{flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:8px 14px 0;}
+ .brand{flex-direction:row;align-items:center;gap:10px;}
+ .brand img{height:20px;}
+ .brand .sub{font-size:9px;letter-spacing:1.6px;}
+ nav.menu{flex-wrap:nowrap;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -14px;padding:0 14px;}
+ nav.menu::-webkit-scrollbar{display:none;}
+ nav.menu a,nav.menu .dd>a.ddlabel{white-space:nowrap;font-size:13.5px;height:34px;flex:0 0 auto;}
+ nav.menu .dd-menu,nav.menu .dd:hover .dd-menu{display:none;}
+ nav.menu .dd>a.ddlabel::after{display:none;}
+ .wrap{padding:18px 14px 48px;}
+ .hero h1{font-size:24px;}
+}
 </style>
 <style>
   :root { --bg:#ffffff; --panel:#f5f7fa; --line:#e6e8eb; --ink:#111418; --mut:#636363; --accent:#D71920; }
@@ -856,7 +870,7 @@ footer.site b{color:var(--ink);}
     <footer id="attribution"></footer>
   </div></div>
 <script>
-const STATS={"region": "New Brunswick", "generated": "2026-11-27", "n_dropped": 0, "n_leads": 101, "n_deposit_open": 101, "n_with_drill_highlights": 52, "n_hard_to_stake": 0, "n_producers": 59, "n_with_resource": 0, "n_candidate_leads": 408, "top_n_examined": 700, "n_occurrences": 1612, "n_claims_active": 1375, "grid_dlon": 0.0065373796336522, "grid_dlat": 0.0044915558749550845, "n_with_spend": 0, "attribution": "Contains information from the Government of New Brunswick / GeoNB (NBGS mineral occurrences, mineral claims) under the GeoNB Open Data Licence. Holder/expiry not public \u2014 verify tenure before staking."}, LEADS={
+const STATS={"region": "New Brunswick", "generated": "2026-11-28", "n_dropped": 1, "n_leads": 101, "n_deposit_open": 101, "n_with_drill_highlights": 52, "n_hard_to_stake": 0, "n_producers": 59, "n_with_resource": 0, "n_candidate_leads": 408, "top_n_examined": 700, "n_occurrences": 1612, "n_claims_active": 1375, "grid_dlon": 0.0065373796336522, "grid_dlat": 0.0044915558749550845, "n_with_spend": 0, "attribution": "Contains information from the Government of New Brunswick / GeoNB (NBGS mineral occurrences, mineral claims) under the GeoNB Open Data Licence. Holder/expiry not public \u2014 verify tenure before staking."}, LEADS={
 "type": "FeatureCollection",
 "name": "leads",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
@@ -1899,7 +1913,6 @@ const STATS={"region": "New Brunswick", "generated": "2026-11-27", "n_dropped": 
 { "type": "Feature", "properties": { "claim": "12139", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.95, 47.54792 ] } },
 { "type": "Feature", "properties": { "claim": "12140", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.99688, 47.51042 ] } },
 { "type": "Feature", "properties": { "claim": "12141", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.85938, 45.49585 ] } },
-{ "type": "Feature", "properties": { "claim": "12142", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.8875, 45.47084 ] } },
 { "type": "Feature", "properties": { "claim": "12143", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.54688, 45.37293 ] } },
 { "type": "Feature", "properties": { "claim": "12144", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.97813, 47.50626 ] } },
 { "type": "Feature", "properties": { "claim": "12145", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.93438, 47.23126 ] } },
@@ -2440,7 +2453,8 @@ const STATS={"region": "New Brunswick", "generated": "2026-11-27", "n_dropped": 
 { "type": "Feature", "properties": { "claim": "12734", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.94063, 47.41667 ] } },
 { "type": "Feature", "properties": { "claim": "12735", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.58437, 45.51043 ] } },
 { "type": "Feature", "properties": { "claim": "12736", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -65.575, 45.48543 ] } },
-{ "type": "Feature", "properties": { "claim": "12737", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.17812, 47.62293 ] } }
+{ "type": "Feature", "properties": { "claim": "12737", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.17812, 47.62293 ] } },
+{ "type": "Feature", "properties": { "claim": "12738", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.77813, 46.61876 ] } }
 ]
 }
 ;

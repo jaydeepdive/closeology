@@ -31,6 +31,20 @@ nav.menu .dd-menu a:hover{background:var(--panel);color:var(--red);text-decorati
 .rule{height:3px;width:52px;background:var(--red);margin:10px 0 0;border-radius:2px;}
 footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:12px;line-height:1.6;padding:22px;max-width:1180px;margin:0 auto;}
 footer.site b{color:var(--ink);}
+/* phones: one compact header row + a single swipeable nav strip */
+@media(max-width:820px){
+ .topwrap{flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:8px 14px 0;}
+ .brand{flex-direction:row;align-items:center;gap:10px;}
+ .brand img{height:20px;}
+ .brand .sub{font-size:9px;letter-spacing:1.6px;}
+ nav.menu{flex-wrap:nowrap;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -14px;padding:0 14px;}
+ nav.menu::-webkit-scrollbar{display:none;}
+ nav.menu a,nav.menu .dd>a.ddlabel{white-space:nowrap;font-size:13.5px;height:34px;flex:0 0 auto;}
+ nav.menu .dd-menu,nav.menu .dd:hover .dd-menu{display:none;}
+ nav.menu .dd>a.ddlabel::after{display:none;}
+ .wrap{padding:18px 14px 48px;}
+ .hero h1{font-size:24px;}
+}
 
 .summary{display:flex;gap:26px;flex-wrap:wrap;margin:16px 0 6px;}
 .summary .kv{} .summary b{font-family:'Bitter',serif;font-size:24px;display:block;}
@@ -57,11 +71,11 @@ footer.site b{color:var(--ink);}
 <div class="wrap">
   <div class="hero"><h1>Daily radar</h1><div class="rule"></div>
     <p>What the scan flagged across every jurisdiction today — the movements worth acting on now.
-       Updated 2026-11-27.</p></div>
+       Updated 2026-11-28.</p></div>
   <div class="summary">
     <div class="kv"><b>16</b><span>Fresh drill plays</span></div>
-    <div class="kv"><b>11</b><span>Newly-open ground</span></div>
-    <div class="kv"><b>48</b><span>Flagged leads</span></div>
+    <div class="kv"><b>5</b><span>Newly-open ground</span></div>
+    <div class="kv"><b>47</b><span>Flagged leads</span></div>
     <div class="kv"><b>11</b><span>Jurisdictions scanned</span></div>
   </div>
   <div class="sec"><h2>Fresh drill plays <span class="n">16</span></h2><p class="ss">Recent drilling on held ground beside open, stakeable cells — the reason to act now.</p><div class="item hot">
@@ -98,11 +112,11 @@ footer.site b{color:var(--ink);}
              · 73 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=51.39353&lon=-93.46901&z=12&region=on&label=Solstice%20Gold%20Corp&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>2683304 Ontario Inc</b></div>
-          <div class="imeta"> · near Reef Point Occurrence
+          <div class="imeta"> · near Silver Mountain East
              · 68 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=48.07011&lon=-89.54609&z=12&region=on&label=2683304%20Ontario%20Inc&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>Delta Resources Ltd</b></div>
-          <div class="imeta">Gold · near Reef Point Occurrence
+          <div class="imeta">Gold · near Silver Mountain East
              · 66 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=48.58835&lon=-89.88886&z=12&region=on&label=Delta%20Resources%20Ltd&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>Sienna Resources Inc</b></div>
@@ -114,7 +128,7 @@ footer.site b{color:var(--ink);}
              · 46 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=48.46461&lon=-81.42903&z=12&region=on&label=Oakhurst%20Exploration%20Corp&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>Palladium One Mining Inc</b></div>
-          <div class="imeta">Copper · near Crownbridge
+          <div class="imeta">Copper · near Silver Mountain East
              · 44 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=49.0675&lon=-85.54823&z=12&region=on&label=Palladium%20One%20Mining%20Inc&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>GFG Resources Inc</b></div>
@@ -122,57 +136,33 @@ footer.site b{color:var(--ink);}
              · 39 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=48.63035&lon=-80.68606&z=12&region=on&label=GFG%20Resources%20Inc&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>Transition Metals Corp</b></div>
-          <div class="imeta"> · near Reef Point Occurrence
+          <div class="imeta"> · near Silver Mountain East
              · 30 ha open beside it</div>
           <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=48.63779&lon=-89.447&z=12&region=on&label=Transition%20Metals%20Corp&kind=edge">▸ View on map</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>Critical Resources Ltd</b></div>
           <div class="imeta"> · near Sultana
              · 25 ha open beside it</div>
-          <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=49.80873&lon=-92.65358&z=12&region=on&label=Critical%20Resources%20Ltd&kind=edge">▸ View on map</a></div></div></div><div class="sec"><h2>Ground just opened <span class="n">11</span></h2><p class="ss">A holder just dropped a whole property beside a lead — grouped here as one block (not cell-by-cell), each with a map view. Freshly stakeable.</p><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>A holder let go of ground</b><span class="tag">1 claim</span></div>
-          <div class="imeta">Whole block dropped — around #17 Springhaven Pb, Zn, Ag Occurrence
-             · 16.1 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=44.03647&lon=-65.96354&z=12&region=ns&label=Springhaven%20Pb%2C%20Zn%2C%20Ag%20Occurrence&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>BERKSHIRE, DAN PRICE let go of ground</b><span class="tag">1 claim · ~1294.8 ha</span></div>
-          <div class="imeta">Whole block dropped — around #14 ORMOND 3 (L.353)
-             · 57.7 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=49.73313&lon=-126.53586&z=12&region=bc&label=BERKSHIRE%2C%20DAN%20PRICE&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>GRANBY GOLD INC. let go of ground</b><span class="tag">10 claims · ~677.2 ha</span></div>
-          <div class="imeta">Whole block dropped — around #23 SILVER BELL
-             · 117.8 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=55.5583&lon=-129.5303&z=12&region=bc&label=GRANBY%20GOLD%20INC.&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">1 claim</span></div>
-          <div class="imeta">Whole block dropped — around #1 Fensom
-             · 224.4 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=48.11667&lon=-80.21875&z=12&region=on&label=Fensom&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">1 claim</span></div>
-          <div class="imeta">Whole block dropped — around #12 Reef Point Occurrence
-             · 254.9 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=50.33958&lon=-90.80313&z=12&region=on&label=Reef%20Point%20Occurrence&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">8 claims</span></div>
-          <div class="imeta">Whole block dropped — around #12 Reef Point Occurrence
-             · 255.2 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=50.33906&lon=-90.77579&z=12&region=on&label=Reef%20Point%20Occurrence&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">6 claims</span></div>
-          <div class="imeta">Whole block dropped — around #12 Reef Point Occurrence
-             · 258.5 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=48.96042&lon=-89.76251&z=12&region=on&label=Reef%20Point%20Occurrence&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>HORVAT, AUSTIN XAVIER let go of ground</b><span class="tag">1 claim · ~39.0 ha</span></div>
-          <div class="imeta">Whole block dropped — around #11 GRANISLE
-             · 321.6 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=52.95619&lon=-122.60146&z=12&region=bc&label=HORVAT%2C%20AUSTIN%20XAVIER&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">2 claims</span></div>
-          <div class="imeta">Whole block dropped — around #12 Reef Point Occurrence
-             · 338.4 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=49.96666&lon=-89.025&z=12&region=on&label=Reef%20Point%20Occurrence&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">4 claims</span></div>
-          <div class="imeta">Whole block dropped — around #12 Reef Point Occurrence
-             · 378.9 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=50.54584&lon=-88.84376&z=12&region=on&label=Reef%20Point%20Occurrence&kind=drop">▸ View on map</a></div></div><div class="item drop">
-          <div class="ihead"><span class="jp" style="background:#fdeaea;color:#c81e1e">ON</span><b>A holder let go of ground</b><span class="tag">3 claims</span></div>
-          <div class="imeta">Whole block dropped — around #12 Reef Point Occurrence
-             · 430.2 km from the lead</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=49.52569&lon=-87.48855&z=12&region=on&label=Reef%20Point%20Occurrence&kind=drop">▸ View on map</a></div></div></div><div class="sec"><h2>Leads flagged by claim activity <span class="n">48</span></h2><p class="ss">Existing leads where a claim is lapsing or fresh staking just landed nearby.</p><div class="item">
+          <div class="isrc"><a href="https://www.geologyontario.mines.gov.on.ca/" target=_blank>OGS Ontario Drill Hole Database ↗</a>  ·  <a class="mapbtn" href="app.html?lat=49.80873&lon=-92.65358&z=12&region=on&label=Critical%20Resources%20Ltd&kind=edge">▸ View on map</a></div></div></div><div class="sec"><h2>Ground just opened <span class="n">5</span></h2><p class="ss">A holder just dropped a whole property beside a lead — grouped here as one block (not cell-by-cell), each with a map view. Freshly stakeable.</p><div class="item drop">
+          <div class="ihead"><span class="jp" style="background:#fdf0e6;color:#9a3412">NB</span><b>A holder let go of ground</b><span class="tag">1 claim</span></div>
+          <div class="imeta">Whole block dropped — around #57 Quispamsis Exit
+             · 6.2 km from the lead</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=45.47085&lon=-65.8875&z=12&region=nb&label=Quispamsis%20Exit&kind=drop">▸ View on map</a></div></div><div class="item drop">
+          <div class="ihead"><span class="jp" style="background:#e6f4f6;color:#0e7490">NL</span><b>Jonathan Ballard let go of ground</b><span class="tag">2 claims</span></div>
+          <div class="imeta">Whole block dropped — around #11 Trinity Brick Quarry
+             · 15.7 km from the lead</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=48.11499&lon=-54.11973&z=12&region=nl&label=Jonathan%20Ballard&kind=drop">▸ View on map</a></div></div><div class="item drop">
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>DELORME, GUY RICHARD let go of ground</b><span class="tag">1 claim · ~21.1 ha</span></div>
+          <div class="imeta">Whole block dropped — around #10 IDEAL 3
+             · 55.5 km from the lead</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=49.32272&lon=-124.77327&z=12&region=bc&label=DELORME%2C%20GUY%20RICHARD&kind=drop">▸ View on map</a></div></div><div class="item drop">
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>FUNK, KELLY BRENT let go of ground</b><span class="tag">1 claim · ~17.7 ha</span></div>
+          <div class="imeta">Whole block dropped — around #4 DRIFTPILE CREEK
+             · 139.8 km from the lead</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=56.87692&lon=-126.64869&z=12&region=bc&label=FUNK%2C%20KELLY%20BRENT&kind=drop">▸ View on map</a></div></div><div class="item drop">
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>PEARSON, BRENDA LYNN let go of ground</b><span class="tag">1 claim · ~156.0 ha</span></div>
+          <div class="imeta">Whole block dropped — around #9 COLOSSUS (L.256)
+             · 375.8 km from the lead</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=52.90437&lon=-121.3295&z=12&region=bc&label=PEARSON%2C%20BRENDA%20LYNN&kind=drop">▸ View on map</a></div></div></div><div class="sec"><h2>Leads flagged by claim activity <span class="n">47</span></h2><p class="ss">Existing leads where a claim is lapsing or fresh staking just landed nearby.</p><div class="item">
           <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>IDEAL 3</b>
             <span class="sc">score 67</span></div>
           <div class="imeta">Gold · Showing              · Au 4.4g/t, Ag 20.9g/t
@@ -183,11 +173,6 @@ footer.site b{color:var(--ink);}
           <div class="imeta">Copper · Past Producer        · Cu 0.43%
              · beside ground lapsing soon · beside fresh staking · Granisle 7.4 km</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=54.94444&lon=-126.15722&z=12&region=bc&label=GRANISLE&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=093L++146" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>MAGNET</b>
-            <span class="sc">score 65</span></div>
-          <div class="imeta">Other metallic · Prospect             · Cu 15.40%
-             · beside ground lapsing soon · Nimpkish 8.4 km</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=50.40806&lon=-126.96167&z=12&region=bc&label=MAGNET&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=092L++097" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>DRAGON                        </b>
             <span class="sc">score 61</span></div>
           <div class="imeta">Copper · Prospect             · Ag 15g/t, Cu 13.36%
@@ -198,26 +183,31 @@ footer.site b{color:var(--ink);}
           <div class="imeta">Gold · Prospect             · Ag 10g/t, Au 9.6g/t
              · beside ground lapsing soon · beside fresh staking · Hedley 7.5 km</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=49.30889&lon=-120.00417&z=12&region=bc&label=VICTORIA%20%28L.2464%29%20%20%20%20%20%20%20%20%20%20%20%20%20&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=092HSE058" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>JOHN BULL                     </b>
-            <span class="sc">score 57</span></div>
-          <div class="imeta">Zinc · Prospect             · Ag 150.83g/t, Au 23.99g/t, Cu 0.8%, Pb 2%, Zn 52%
-             · beside fresh staking · toxʷnač 3.3 km</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=49.94611&lon=-124.71056&z=12&region=bc&label=JOHN%20BULL%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=092F++146" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>LAST SHOT</b>
+            <span class="sc">score 55</span></div>
+          <div class="imeta">Silver · Prospect             · Au 2.7g/t, Ag 387g/t, Cu 4.85%, Pb 6.20%
+             · beside ground lapsing soon · Premier 6.3 km</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=55.9975&lon=-130.05694&z=12&region=bc&label=LAST%20SHOT&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=103O++003" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>ROANAN                        </b>
+            <span class="sc">score 55</span></div>
+          <div class="imeta">Gold · Prospect             · Ag 349.74g/t, Au 48.68g/t, WO3 0.05%
+             · beside ground lapsing soon · Premier 5.7 km</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=56.00194&lon=-130.04972&z=12&region=bc&label=ROANAN%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=104B++164" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>KING GEORGE (L.159)</b>
             <span class="sc">score 55</span></div>
           <div class="imeta">Copper · Prospect             · Au 2.1g/t, Ag 10.3g/t, Cu 7.95%, Ni 0.05%
              · beside ground lapsing soon · beside fresh staking · East Sooke 0.8 km</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=48.36806&lon=-123.69528&z=12&region=bc&label=KING%20GEORGE%20%28L.159%29&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=092B++011" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>CORMORANT                     </b>
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>FISH CREEK</b>
             <span class="sc">score 55</span></div>
-          <div class="imeta">Copper · Prospect             · Ag 6.86g/t, Au 2.06g/t, Cu 2.7%
-             · beside ground lapsing soon · Granite Bay 5.3 km</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=50.18694&lon=-125.28056&z=12&region=bc&label=CORMORANT%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=092K++098" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>SILVER BELL                   </b>
+          <div class="imeta">Gold · Prospect             · Au 12.7g/t, Ag 832g/t, Cu 7.68%, Pb 32.20%
+             · beside ground lapsing soon · Stewart 6.6 km</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=55.99139&lon=-130.03694&z=12&region=bc&label=FISH%20CREEK&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=103O++005" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#e8f0fe;color:#1a56db">BC</span><b>SIXMILE</b>
             <span class="sc">score 55</span></div>
-          <div class="imeta">Gold · Prospect             · Ag 98.8g/t, Au 3.3g/t, Pb 3.88%, Zn 3.95%
-             · beside ground lapsing soon · beside fresh staking · Kispiox 1.6 km</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=55.33556&lon=-127.69194&z=12&region=bc&label=SILVER%20BELL%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=093M++076" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="imeta">Gold · Prospect             · Au 12.7g/t, Ag 154g/t, Pb 8.70%
+             · beside ground lapsing soon · Stewart 7.1 km</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=55.98833&lon=-130.06194&z=12&region=bc&label=SIXMILE&kind=lead">▸ View on map</a>  ·  <a href="http://minfile.gov.bc.ca/Summary.aspx?minfilno=103O++002" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Middle River (Second Gold Brook) Au Occurrence</b>
             <span class="sc">score 48</span></div>
           <div class="imeta">Other metallic · Past Producer · Au 98.00 g/t, Cr 0.051%, Cu 0.0366%, Rb 0.013%, Sb 0.0011%
@@ -237,22 +227,12 @@ footer.site b{color:var(--ink);}
             <span class="sc">score 47</span></div>
           <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
              · beside ground lapsing soon</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.56646&lon=-60.90609&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
-            <span class="sc">score 47</span></div>
-          <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
-             · beside ground lapsing soon</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=46.56826&lon=-60.90602&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
             <span class="sc">score 47</span></div>
           <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
              · beside ground lapsing soon</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.57026&lon=-60.91194&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
-            <span class="sc">score 47</span></div>
-          <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
-             · beside ground lapsing soon</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.56837&lon=-60.91202&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.56646&lon=-60.90609&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
             <span class="sc">score 47</span></div>
           <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
@@ -263,6 +243,16 @@ footer.site b{color:var(--ink);}
           <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
              · beside ground lapsing soon</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=46.56838&lon=-60.91763&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
+            <span class="sc">score 47</span></div>
+          <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
+             · beside ground lapsing soon</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.57026&lon=-60.91194&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
+            <span class="sc">score 47</span></div>
+          <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
+             · beside ground lapsing soon</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.56837&lon=-60.91202&z=12&region=ns&label=Jim%20Campbells%20Barren%20%20Au%2C%20Cu%2C%20Pb%2C%20Zn%2C%20As%20Prospects&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K10-045" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Jim Campbells Barren  Au, Cu, Pb, Zn, As Prospects</b>
             <span class="sc">score 47</span></div>
           <div class="imeta">Other metallic · Prospect · Au 10.00 g/t, Cu 1.07%, Ag 50.00 g/t, Bi 0.0808%, Zn 0.348%
@@ -291,18 +281,23 @@ footer.site b{color:var(--ink);}
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Lake Ainslie Barite-Fluorite Deposits</b>
             <span class="sc">score 35</span></div>
           <div class="imeta">Other metallic · Deposit
-             · beside ground lapsing soon</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.09672&lon=-61.13017&z=12&region=ns&label=Lake%20Ainslie%20Barite-Fluorite%20Deposits&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K03-035" target=_blank>record ↗</a></div></div><div class="item">
+             · beside fresh staking</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.18739&lon=-61.15217&z=12&region=ns&label=Lake%20Ainslie%20Barite-Fluorite%20Deposits&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K03-035" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Lake Ainslie Barite-Fluorite Deposits</b>
             <span class="sc">score 35</span></div>
           <div class="imeta">Other metallic · Deposit
-             · beside fresh staking</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.18739&lon=-61.15217&z=12&region=ns&label=Lake%20Ainslie%20Barite-Fluorite%20Deposits&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K03-035" target=_blank>record ↗</a></div></div><div class="item">
+             · beside ground lapsing soon</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=46.09672&lon=-61.13017&z=12&region=ns&label=Lake%20Ainslie%20Barite-Fluorite%20Deposits&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=K03-035" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Lime Hill Zn and Wollastonite Deposit</b>
             <span class="sc">score 33</span></div>
           <div class="imeta">Other metallic · Deposit · Zn 9%, Ag 1.90 g/t, Co 0.003%, Cr 0.033%, Cu 0.0113%
              · beside ground lapsing soon</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=45.77684&lon=-61.1495&z=12&region=ns&label=Lime%20Hill%20Zn%20and%20Wollastonite%20Deposit&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=F14-012" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Lime Hill Zn and Wollastonite Deposit</b>
+            <span class="sc">score 33</span></div>
+          <div class="imeta">Other metallic · Deposit · Zn 9%, Ag 1.90 g/t, Co 0.003%, Cr 0.033%, Cu 0.0113%
+             · beside ground lapsing soon</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=45.77979&lon=-61.1485&z=12&region=ns&label=Lime%20Hill%20Zn%20and%20Wollastonite%20Deposit&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=F14-012" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Lime Hill Zn and Wollastonite Deposit</b>
             <span class="sc">score 33</span></div>
           <div class="imeta">Other metallic · Deposit · Zn 9%, Ag 1.90 g/t, Co 0.003%, Cr 0.033%, Cu 0.0113%
@@ -313,16 +308,6 @@ footer.site b{color:var(--ink);}
           <div class="imeta">Other metallic · Deposit · Zn 9%, Ag 1.90 g/t, Co 0.003%, Cr 0.033%, Cu 0.0113%
              · beside ground lapsing soon</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=45.77981&lon=-61.14953&z=12&region=ns&label=Lime%20Hill%20Zn%20and%20Wollastonite%20Deposit&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=F14-012" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Lime Hill Zn and Wollastonite Deposit</b>
-            <span class="sc">score 33</span></div>
-          <div class="imeta">Other metallic · Deposit · Zn 9%, Ag 1.90 g/t, Co 0.003%, Cr 0.033%, Cu 0.0113%
-             · beside ground lapsing soon</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=45.77979&lon=-61.1485&z=12&region=ns&label=Lime%20Hill%20Zn%20and%20Wollastonite%20Deposit&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=F14-012" target=_blank>record ↗</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#e6f4f6;color:#0e7490">NL</span><b>Borney Lake</b>
-            <span class="sc">score 30</span></div>
-          <div class="imeta">Other metallic · Past Producer
-             · beside fresh staking</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=48.9264&lon=-55.44535&z=12&region=nl&label=Borney%20Lake&kind=lead">▸ View on map</a>  ·  <a href="https://gis.geosurv.gov.nl.ca/mods/ModsCard.asp?NMINOString=002D%2F14%2FStn001" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#f3eefe;color:#6d28d9">SK</span><b>Wapaw Bay Mine</b>
             <span class="sc">score 30</span></div>
           <div class="imeta">Other metallic · Deposit: Production
@@ -338,16 +323,16 @@ footer.site b{color:var(--ink);}
           <div class="imeta">Other metallic · Past Producer
              · beside ground lapsing soon</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=62.49891&lon=-114.36284&z=12&region=nt&label=Giant%20Mine&kind=lead">▸ View on map</a></div></div><div class="item">
-          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Wheadon Property Mn Occurrence</b>
-            <span class="sc">score 30</span></div>
-          <div class="imeta">Other metallic · Past Producer
-             · beside ground lapsing soon</div>
-          <div class="isrc"><a class="mapbtn" href="app.html?lat=45.26005&lon=-63.93614&z=12&region=ns&label=Wheadon%20Property%20Mn%20Occurrence&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=E05-021" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Nictaux-Torbrook Fe, Mn Deposits</b>
             <span class="sc">score 30</span></div>
           <div class="imeta">Other metallic · Past Producer
              · beside ground lapsing soon</div>
           <div class="isrc"><a class="mapbtn" href="app.html?lat=44.88409&lon=-65.05318&z=12&region=ns&label=Nictaux-Torbrook%20Fe%2C%20Mn%20Deposits&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=A14-003" target=_blank>record ↗</a></div></div><div class="item">
+          <div class="ihead"><span class="jp" style="background:#eef2ff;color:#3730a3">NS</span><b>Nictaux-Torbrook Fe, Mn Deposits</b>
+            <span class="sc">score 30</span></div>
+          <div class="imeta">Other metallic · Past Producer
+             · beside ground lapsing soon</div>
+          <div class="isrc"><a class="mapbtn" href="app.html?lat=44.88953&lon=-65.04628&z=12&region=ns&label=Nictaux-Torbrook%20Fe%2C%20Mn%20Deposits&kind=lead">▸ View on map</a>  ·  <a href="https://gesner.novascotia.ca/modb/queryView/singlereport.aspx?Occ_number=A14-003" target=_blank>record ↗</a></div></div><div class="item">
           <div class="ihead"><span class="jp" style="background:#e6f4f6;color:#0e7490">NL</span><b>Daniel's Harbour Mine-O Zone</b>
             <span class="sc">score 29</span></div>
           <div class="imeta">Lead · Past Producer

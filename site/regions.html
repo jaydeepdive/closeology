@@ -31,6 +31,20 @@ nav.menu .dd-menu a:hover{background:var(--panel);color:var(--red);text-decorati
 .rule{height:3px;width:52px;background:var(--red);margin:10px 0 0;border-radius:2px;}
 footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:12px;line-height:1.6;padding:22px;max-width:1180px;margin:0 auto;}
 footer.site b{color:var(--ink);}
+/* phones: one compact header row + a single swipeable nav strip */
+@media(max-width:820px){
+ .topwrap{flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:8px 14px 0;}
+ .brand{flex-direction:row;align-items:center;gap:10px;}
+ .brand img{height:20px;}
+ .brand .sub{font-size:9px;letter-spacing:1.6px;}
+ nav.menu{flex-wrap:nowrap;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -14px;padding:0 14px;}
+ nav.menu::-webkit-scrollbar{display:none;}
+ nav.menu a,nav.menu .dd>a.ddlabel{white-space:nowrap;font-size:13.5px;height:34px;flex:0 0 auto;}
+ nav.menu .dd-menu,nav.menu .dd:hover .dd-menu{display:none;}
+ nav.menu .dd>a.ddlabel::after{display:none;}
+ .wrap{padding:18px 14px 48px;}
+ .hero h1{font-size:24px;}
+}
 
 .big{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;margin:22px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;}
 .big .lead{max-width:640px;} .big h2{font-size:22px;margin-bottom:6px;}
@@ -62,7 +76,7 @@ footer.site b{color:var(--ink);}
   </div>
   <a class="big" href="index.html">
     <div class="lead"><h2>Priority leads — one ranked list</h2>
-      <div style="color:var(--mut)">Every lead across all jurisdictions on a single common scale (557 in all),
+      <div style="color:var(--mut)">Every lead across all jurisdictions on a single common scale (559 in all),
       each showing exactly why it ranks where it does and all its qualifying detail.</div></div>
     <span class="cta">Open the priority list →</span>
   </a>
@@ -70,10 +84,10 @@ footer.site b{color:var(--ink);}
       <div class="card">
         <div class="card-h"><h3>British Columbia</h3><span class="pill on">live</span></div>
         <div class="kpis">
-          <div><b>23</b><span>leads</span></div>
-          <div><b>23</b><span>deposit open</span></div>
-          <div><b>22</b><span>drill data</span></div>
-          <div><b>42,519</b><span>active claims</span></div>
+          <div><b>26</b><span>leads</span></div>
+          <div><b>26</b><span>deposit open</span></div>
+          <div><b>25</b><span>drill data</span></div>
+          <div><b>42,534</b><span>active claims</span></div>
         </div>
         <div class="links">
           <a class="btn" href="app.html?region=bc">Explore map →</a>
@@ -81,14 +95,14 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="bc_leads.csv">CSV</a>
           <a class="btn ghost" href="bc_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Ontario</h3><span class="pill on">live</span></div>
         <div class="kpis">
-          <div><b>18</b><span>leads</span></div>
-          <div><b>18</b><span>deposit open</span></div>
-          <div><b>18</b><span>drill data</span></div>
+          <div><b>17</b><span>leads</span></div>
+          <div><b>17</b><span>deposit open</span></div>
+          <div><b>17</b><span>drill data</span></div>
           <div><b>411,064</b><span>active claims</span></div>
         </div>
         <div class="links">
@@ -97,7 +111,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="on_leads.csv">CSV</a>
           <a class="btn ghost" href="on_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Yukon</h3><span class="pill on">live</span></div>
@@ -113,7 +127,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="yk_leads.csv">CSV</a>
           <a class="btn ghost" href="yk_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Newfoundland & Labrador</h3><span class="pill on">live</span></div>
@@ -121,7 +135,7 @@ footer.site b{color:var(--ink);}
           <div><b>19</b><span>leads</span></div>
           <div><b>19</b><span>deposit open</span></div>
           <div><b>0</b><span>drill data</span></div>
-          <div><b>4,692</b><span>active claims</span></div>
+          <div><b>4,710</b><span>active claims</span></div>
         </div>
         <div class="links">
           <a class="btn" href="app.html?region=nl">Explore map →</a>
@@ -129,7 +143,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="nl_leads.csv">CSV</a>
           <a class="btn ghost" href="nl_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Saskatchewan</h3><span class="pill on">live</span></div>
@@ -145,7 +159,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="sk_leads.csv">CSV</a>
           <a class="btn ghost" href="sk_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Manitoba</h3><span class="pill on">live</span></div>
@@ -161,7 +175,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="mb_leads.csv">CSV</a>
           <a class="btn ghost" href="mb_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Northwest Territories</h3><span class="pill on">live</span></div>
@@ -177,7 +191,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="nt_leads.csv">CSV</a>
           <a class="btn ghost" href="nt_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>New Brunswick</h3><span class="pill on">live</span></div>
@@ -193,7 +207,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="nb_leads.csv">CSV</a>
           <a class="btn ghost" href="nb_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Nova Scotia</h3><span class="pill on">live</span></div>
@@ -209,7 +223,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="ns_leads.csv">CSV</a>
           <a class="btn ghost" href="ns_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Alberta</h3><span class="pill on">live</span></div>
@@ -225,7 +239,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="ab_leads.csv">CSV</a>
           <a class="btn ghost" href="ab_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card">
         <div class="card-h"><h3>Nunavut</h3><span class="pill on">live</span></div>
@@ -241,7 +255,7 @@ footer.site b{color:var(--ink);}
           <a class="btn ghost" href="nu_leads.csv">CSV</a>
           <a class="btn ghost" href="nu_leads.xlsx">XLSX</a>
         </div>
-        <div class="upd">Updated 2026-11-27</div>
+        <div class="upd">Updated 2026-11-28</div>
       </div>
       <div class="card"><div class="card-h"><h3>Prince Edward Island</h3><span class="pill">no metallic ground</span></div>
         <p class="soon">No metallic mineral occurrences on record. PEI is underlain entirely by flat-lying Permian–Carboniferous redbeds (sandstone, siltstone, mudstone) of the Maritimes Basin — a sedimentary cover with no economic metallic mineralization and no mineral-claim staking regime. Tracked here for completeness; there is no open metallic ground to flag.</p></div></div>
