@@ -45,3 +45,4 @@ data/keep/mmp_reextract.sqlite-journal
 # files never bloat main's history. Both deploy workflows splice that branch into
 # site/api before uploading Pages. Docs/examples source lives in api_static/.
 site/api/
+data/_lastgood/

@@ -150,6 +150,82 @@ def _qc():
                 news_path="site/news_qc.json", out_name="daily_qc.html")
 
 
+# ---- last-good fallback -------------------------------------------------------
+# Provincial data portals go down (Quebec's SIGEOM/WFS showed a maintenance page
+# from ~2026-11-26), and a failed download used to drop the whole province from
+# the map, the email and the hub. After every SUCCESSFUL region build we keep a
+# copy of its downloaded inputs in data/_lastgood/<slug> (persisted between runs
+# by the workflow's actions/cache). If a later download fails we rebuild the region
+# from that copy; failing that, we fall back to the last published leads in site/.
+LASTGOOD = "data/_lastgood"
+STALE = {}          # slug -> date of the data actually used, when not today's
+
+
+def _save_lastgood(slug):
+    src = os.path.join("data", slug)
+    dst = os.path.join(LASTGOOD, slug)
+    try:
+        if os.path.isdir(dst):
+            shutil.rmtree(dst)
+        os.makedirs(dst, exist_ok=True)
+        for name in os.listdir(src):
+            if name in ("out", "_gpkg") or name.startswith("_"):
+                continue
+            sp = os.path.join(src, name)
+            (shutil.copytree if os.path.isdir(sp) else shutil.copy2)(sp, os.path.join(dst, name))
+        open(os.path.join(dst, "_date.txt"), "w").write(TODAY)
+    except Exception as e:
+        print(f"[build_all] could not save last-good inputs for {slug}:", str(e)[:120])
+
+
+def _restore_lastgood(slug):
+    src = os.path.join(LASTGOOD, slug)
+    if not os.path.exists(os.path.join(src, "_date.txt")):
+        return None
+    dst = os.path.join("data", slug)
+    os.makedirs(dst, exist_ok=True)
+    for name in os.listdir(src):
+        if name == "_date.txt":
+            continue
+        sp, dp = os.path.join(src, name), os.path.join(dst, name)
+        if os.path.isdir(sp):
+            shutil.rmtree(dp, ignore_errors=True)
+            shutil.copytree(sp, dp)
+        else:
+            shutil.copy2(sp, dp)
+    return open(os.path.join(src, "_date.txt")).read().strip()
+
+
+def _restore_published(slug):
+    """No cached inputs: re-use the leads last published to the site (committed in
+    site/) so the province stays on the map/front page instead of vanishing."""
+    csv = os.path.join("site", f"{slug}_leads.csv")
+    if not os.path.exists(csv):
+        return None
+    import pandas as pd
+    out = os.path.join("data", slug, "out")
+    os.makedirs(out, exist_ok=True)
+    shutil.copy2(csv, os.path.join(out, "leads.csv"))
+    for kind in ("opencells", "claims_near"):
+        f = os.path.join("site", f"{slug}_{kind}.geojson")
+        if os.path.exists(f):
+            shutil.copy2(f, os.path.join(out, f"{kind}.geojson"))
+    df = pd.read_csv(csv)
+    feats = [{"type": "Feature", "properties": {"name": str(r.get("name", ""))},
+              "geometry": {"type": "Point", "coordinates": [float(r["lon"]), float(r["lat"])]}}
+             for _, r in df.iterrows() if pd.notna(r.get("lat")) and pd.notna(r.get("lon"))]
+    import json as _j
+    _j.dump({"type": "FeatureCollection", "features": feats}, open(os.path.join(out, "leads.geojson"), "w"))
+    name = next((r["name"] for r in REGIONS_SITE if r["slug"] == slug), slug.upper())
+    _tf = lambda c: int(df[c].astype(str).str.lower().eq("true").sum()) if c in df else 0
+    _j.dump({"region": name, "n_leads": int(len(df)), "n_deposit_open": _tf("deposit_open"),
+             "n_with_drill_highlights": int(df["drill_highlights"].notna().sum()) if "drill_highlights" in df else 0,
+             "n_claims_active": 0}, open(os.path.join(out, "stats.json"), "w"))
+    asof = os.path.join("site", f"{slug}_asof.txt")
+    d = open(asof).read().strip() if os.path.exists(asof) else ""
+    return d or "an earlier build"
+
+
 def main():
     os.makedirs("site", exist_ok=True)
 
@@ -175,9 +251,37 @@ def main():
         try:
             fn()
             live.append(slug)
+            _save_lastgood(slug)
+            open(os.path.join("site", f"{slug}_asof.txt"), "w").write(TODAY)   # date of this region's data
+            continue
         except Exception as e:
-            print(f"[build_all] region {slug} FAILED, skipping:", str(e)[:140])
+            print(f"[build_all] region {slug} FAILED:", str(e)[:140])
             traceback.print_exc()
+        # 1) rebuild from the last inputs that downloaded cleanly
+        when = _restore_lastgood(slug)
+        if when:
+            try:
+                fn()
+                live.append(slug)
+                STALE[slug] = when
+                print(f"[build_all] region {slug}: source down — rebuilt from last-good data of {when}")
+                continue
+            except Exception as e:
+                print(f"[build_all] region {slug}: last-good rebuild failed:", str(e)[:140])
+        # 2) keep the last published leads on the site
+        try:
+            when = _restore_published(slug)
+        except Exception as e:
+            when = None
+            print(f"[build_all] region {slug}: no published fallback:", str(e)[:140])
+        if when:
+            live.append(slug)
+            STALE[slug] = when
+            print(f"[build_all] region {slug}: source down — showing last published leads ({when})")
+        else:
+            print(f"[build_all] region {slug} skipped (no fallback available)")
+    if STALE:
+        print("[build_all] STALE regions (source down, older data used):", STALE)
 
     regions_site = [r for r in REGIONS_SITE if r["slug"] in live
                     and _have(os.path.join(r["dir"], "out", "leads.geojson"))]
@@ -206,7 +310,8 @@ def main():
     try:
         import claim_watch
         _watch_slugs = [r["slug"] for r in REGIONS_SITE
-                        if os.path.exists(os.path.join("data", r["slug"], "claims.parquet"))]
+                        if os.path.exists(os.path.join("data", r["slug"], "claims.parquet"))
+                        and r["slug"] not in STALE]     # never diff an old snapshot as "dropped"
         claim_watch.run(_watch_slugs, "site")
     except Exception as e:
         print("[build_all] claim watch skipped:", str(e)[:160]); traceback.print_exc()
