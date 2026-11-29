@@ -2442,7 +2442,6 @@
 { "type": "Feature", "properties": { "claim": "038910M", "cname": null, "owner": "Mark Stockley", "expiry": "2030-03-14", "staked": "2025-02-12" }, "geometry": { "type": "Point", "coordinates": [ -54.87134, 48.6611 ] } },
 { "type": "Feature", "properties": { "claim": "038911M", "cname": null, "owner": "Paul Snow", "expiry": "2028-08-11", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -60.52357, 53.04837 ] } },
 { "type": "Feature", "properties": { "claim": "038791M", "cname": null, "owner": "Quest Inc.", "expiry": "2030-01-18", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.26649, 48.33637 ] } },
-{ "type": "Feature", "properties": { "claim": "036923M", "cname": null, "owner": "D3 Exploration Ltd.", "expiry": "2030-01-16", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.8305, 47.70709 ] } },
 { "type": "Feature", "properties": { "claim": "038912M", "cname": null, "owner": "Jeffery Brushett", "expiry": "2030-03-14", "staked": "2025-02-12" }, "geometry": { "type": "Point", "coordinates": [ -55.47882, 46.95417 ] } },
 { "type": "Feature", "properties": { "claim": "038913M", "cname": null, "owner": "Latitude Uranium Inc.", "expiry": "2027-07-24", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -60.09108, 54.74224 ] } },
 { "type": "Feature", "properties": { "claim": "038914M", "cname": null, "owner": "FPX Nickel Corp", "expiry": "2031-01-06", "staked": "2025-02-13" }, "geometry": { "type": "Point", "coordinates": [ -56.85212, 49.30812 ] } },
@@ -4719,6 +4718,9 @@
 { "type": "Feature", "properties": { "claim": "041575M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.6283, 47.72427 ] } },
 { "type": "Feature", "properties": { "claim": "041576M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.68656, 47.7379 ] } },
 { "type": "Feature", "properties": { "claim": "041577M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.6082, 47.73771 ] } },
-{ "type": "Feature", "properties": { "claim": "041578M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.35078, 47.65778 ] } }
+{ "type": "Feature", "properties": { "claim": "041578M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -56.35078, 47.65778 ] } },
+{ "type": "Feature", "properties": { "claim": "041579M", "cname": null, "owner": "Darren Eddison", "expiry": "", "staked": "2026-11-28" }, "geometry": { "type": "Point", "coordinates": [ -55.67242, 48.92501 ] } },
+{ "type": "Feature", "properties": { "claim": "041580M", "cname": null, "owner": "Dylan Fraser", "expiry": "", "staked": "2026-11-29" }, "geometry": { "type": "Point", "coordinates": [ -55.87223, 49.44663 ] } },
+{ "type": "Feature", "properties": { "claim": "041581M", "cname": null, "owner": "D3 Exploration Ltd.", "expiry": "2030-01-16", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.8405, 47.70709 ] } }
 ]
 }
