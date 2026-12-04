@@ -1048,9 +1048,11 @@
 { "type": "Feature", "properties": { "claim": "260195605", "cname": "", "owner": "MILLENNIUM LAND (111) LTD.", "expiry": "", "staked": "2026-10-16" }, "geometry": { "type": "Point", "coordinates": [ -111.76345, 55.07481 ] } },
 { "type": "Feature", "properties": { "claim": "260204601", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.64539, 53.85212 ] } },
 { "type": "Feature", "properties": { "claim": "260204701", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.6363, 53.86791 ] } },
-{ "type": "Feature", "properties": { "claim": "260222801", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -112.83831, 54.07887 ] } },
 { "type": "Feature", "properties": { "claim": "9826120025", "cname": "", "owner": "1867927 ALBERTA LTD.", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -118.55629, 54.30152 ] } },
 { "type": "Feature", "properties": { "claim": "9826120026", "cname": "", "owner": "ELK RUN RESOURCES LTD.", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -118.64836, 54.60707 ] } },
-{ "type": "Feature", "properties": { "claim": "9826120027", "cname": "", "owner": "1867927 ALBERTA LTD.", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -118.99366, 55.16695 ] } }
+{ "type": "Feature", "properties": { "claim": "9826120027", "cname": "", "owner": "1867927 ALBERTA LTD.", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -118.99366, 55.16695 ] } },
+{ "type": "Feature", "properties": { "claim": "260222301", "cname": "", "owner": "NOVUS EARTH ENERGY OPERATIONS INC.", "expiry": "", "staked": "2026-10-14" }, "geometry": { "type": "Point", "coordinates": [ -117.23197, 53.50654 ] } },
+{ "type": "Feature", "properties": { "claim": "260222302", "cname": "", "owner": "NOVUS EARTH ENERGY OPERATIONS INC.", "expiry": "", "staked": "2026-10-14" }, "geometry": { "type": "Point", "coordinates": [ -117.23196, 53.4921 ] } },
+{ "type": "Feature", "properties": { "claim": "260222801", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -112.83831, 54.07887 ] } }
 ]
 }

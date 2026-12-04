@@ -3830,7 +3830,7 @@
 { "type": "Feature", "properties": { "claim": "040678M", "cname": null, "owner": "Benton Resources Inc.", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -57.23394, 49.32596 ] } },
 { "type": "Feature", "properties": { "claim": "040679M", "cname": null, "owner": "Greg Hodgins", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -54.82306, 47.40499 ] } },
 { "type": "Feature", "properties": { "claim": "040680M", "cname": null, "owner": "Timothy Howse", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -56.03804, 49.07932 ] } },
-{ "type": "Feature", "properties": { "claim": "040681M", "cname": null, "owner": "Grassroots Prospecting and Prospect Generation Inc.", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -54.45025, 49.13178 ] } },
+{ "type": "Feature", "properties": { "claim": "040681M", "cname": null, "owner": "Naughty Ventures Corp.", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -54.45025, 49.13178 ] } },
 { "type": "Feature", "properties": { "claim": "040682M", "cname": null, "owner": "Grassroots Prospecting and Prospect Generation Inc.", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -54.47981, 49.15702 ] } },
 { "type": "Feature", "properties": { "claim": "040683M", "cname": null, "owner": "Maxwell Kaczmer", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -55.92123, 49.57079 ] } },
 { "type": "Feature", "properties": { "claim": "040684M", "cname": null, "owner": "Maxwell Kaczmer", "expiry": "2031-04-23", "staked": "2026-03-24" }, "geometry": { "type": "Point", "coordinates": [ -55.87965, 49.57498 ] } },
@@ -4189,8 +4189,8 @@
 { "type": "Feature", "properties": { "claim": "041048M", "cname": null, "owner": "Shoreline Exploration Inc.", "expiry": "2031-07-16", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -55.54939, 49.98273 ] } },
 { "type": "Feature", "properties": { "claim": "041049M", "cname": null, "owner": "Stephen Stockley Agriculture and Fabrication Inc.", "expiry": "2031-07-16", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -58.55368, 48.40038 ] } },
 { "type": "Feature", "properties": { "claim": "041050M", "cname": null, "owner": "Luma Hydrogen Corp", "expiry": "2031-07-16", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -58.45239, 48.87437 ] } },
-{ "type": "Feature", "properties": { "claim": "041051M", "cname": null, "owner": "Grassroots Prospecting and Prospect Generation Inc.", "expiry": "2031-09-19", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -54.45848, 49.10482 ] } },
-{ "type": "Feature", "properties": { "claim": "041052M", "cname": null, "owner": "Grassroots Prospecting and Prospect Generation Inc.", "expiry": "2031-09-19", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -54.44509, 49.16548 ] } },
+{ "type": "Feature", "properties": { "claim": "041051M", "cname": null, "owner": "Naughty Ventures Corp.", "expiry": "2031-09-19", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -54.45848, 49.10482 ] } },
+{ "type": "Feature", "properties": { "claim": "041052M", "cname": null, "owner": "Naughty Ventures Corp.", "expiry": "2031-09-19", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -54.44509, 49.16548 ] } },
 { "type": "Feature", "properties": { "claim": "041053M", "cname": null, "owner": "James Richard Crocker", "expiry": "2031-07-16", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -55.02934, 49.04845 ] } },
 { "type": "Feature", "properties": { "claim": "041054M", "cname": null, "owner": "Stephen Watkins", "expiry": "2031-07-16", "staked": "2026-06-16" }, "geometry": { "type": "Point", "coordinates": [ -54.72366, 49.67036 ] } },
 { "type": "Feature", "properties": { "claim": "041055M", "cname": null, "owner": "Wayde Guinchard", "expiry": "2031-07-17", "staked": "2026-06-17" }, "geometry": { "type": "Point", "coordinates": [ -66.25554, 53.62424 ] } },
@@ -4717,6 +4717,7 @@
 { "type": "Feature", "properties": { "claim": "041582M", "cname": null, "owner": "Grassroots Prospecting and Prospect Generation Inc.", "expiry": "", "staked": "2026-11-30" }, "geometry": { "type": "Point", "coordinates": [ -55.48958, 48.07931 ] } },
 { "type": "Feature", "properties": { "claim": "041583M", "cname": null, "owner": "Jonathan Ballard", "expiry": "2030-06-01", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.1114, 48.11365 ] } },
 { "type": "Feature", "properties": { "claim": "041585M", "cname": null, "owner": "Naughty Ventures Corp.", "expiry": "", "staked": "2026-12-02" }, "geometry": { "type": "Point", "coordinates": [ -54.43459, 49.16952 ] } },
-{ "type": "Feature", "properties": { "claim": "041586M", "cname": null, "owner": "Angie Stockley", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -53.34222, 48.58047 ] } }
+{ "type": "Feature", "properties": { "claim": "041586M", "cname": null, "owner": "Angie Stockley", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -53.34222, 48.58047 ] } },
+{ "type": "Feature", "properties": { "claim": "041587M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.36916, 48.61155 ] } }
 ]
 }
