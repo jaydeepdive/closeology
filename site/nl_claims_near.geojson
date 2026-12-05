@@ -4718,6 +4718,7 @@
 { "type": "Feature", "properties": { "claim": "041583M", "cname": null, "owner": "Jonathan Ballard", "expiry": "2030-06-01", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.1114, 48.11365 ] } },
 { "type": "Feature", "properties": { "claim": "041585M", "cname": null, "owner": "Naughty Ventures Corp.", "expiry": "", "staked": "2026-12-02" }, "geometry": { "type": "Point", "coordinates": [ -54.43459, 49.16952 ] } },
 { "type": "Feature", "properties": { "claim": "041586M", "cname": null, "owner": "Angie Stockley", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -53.34222, 48.58047 ] } },
-{ "type": "Feature", "properties": { "claim": "041587M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.36916, 48.61155 ] } }
+{ "type": "Feature", "properties": { "claim": "041587M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.36916, 48.61155 ] } },
+{ "type": "Feature", "properties": { "claim": "041588M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -58.80973, 47.90403 ] } }
 ]
 }
