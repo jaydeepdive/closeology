@@ -2442,7 +2442,6 @@
 { "type": "Feature", "properties": { "claim": "038791M", "cname": null, "owner": "Quest Inc.", "expiry": "2030-01-18", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.26649, 48.33637 ] } },
 { "type": "Feature", "properties": { "claim": "038912M", "cname": null, "owner": "Jeffery Brushett", "expiry": "2030-03-14", "staked": "2025-02-12" }, "geometry": { "type": "Point", "coordinates": [ -55.47882, 46.95417 ] } },
 { "type": "Feature", "properties": { "claim": "038913M", "cname": null, "owner": "Latitude Uranium Inc.", "expiry": "2027-07-24", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -60.09108, 54.74224 ] } },
-{ "type": "Feature", "properties": { "claim": "038914M", "cname": null, "owner": "FPX Nickel Corp", "expiry": "2031-01-06", "staked": "2025-02-13" }, "geometry": { "type": "Point", "coordinates": [ -56.85212, 49.30812 ] } },
 { "type": "Feature", "properties": { "claim": "038922M", "cname": null, "owner": "Pirate Gold Corp.", "expiry": "2031-03-12", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.60908, 49.5976 ] } },
 { "type": "Feature", "properties": { "claim": "038926M", "cname": null, "owner": "Pirate Gold Corp.", "expiry": "2031-03-12", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.43875, 49.66877 ] } },
 { "type": "Feature", "properties": { "claim": "038929M", "cname": null, "owner": "Pirate Gold Corp.", "expiry": "2031-03-12", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.45193, 49.72944 ] } },
@@ -2526,7 +2525,6 @@
 { "type": "Feature", "properties": { "claim": "039057M", "cname": null, "owner": "Alexander T. Stares", "expiry": "2030-04-03", "staked": "2025-03-04" }, "geometry": { "type": "Point", "coordinates": [ -55.29738, 48.71296 ] } },
 { "type": "Feature", "properties": { "claim": "039065M", "cname": null, "owner": "Shoreline Exploration Inc.", "expiry": "2031-01-06", "staked": "2025-03-04" }, "geometry": { "type": "Point", "coordinates": [ -58.88291, 48.53491 ] } },
 { "type": "Feature", "properties": { "claim": "039066M", "cname": null, "owner": "Shoreline Exploration Inc.", "expiry": "2031-01-04", "staked": "2025-03-04" }, "geometry": { "type": "Point", "coordinates": [ -59.14736, 48.54172 ] } },
-{ "type": "Feature", "properties": { "claim": "039067M", "cname": null, "owner": "FPX Nickel Corp", "expiry": "2031-01-04", "staked": "2025-03-04" }, "geometry": { "type": "Point", "coordinates": [ -56.83148, 49.30809 ] } },
 { "type": "Feature", "properties": { "claim": "039074M", "cname": null, "owner": "Alexander T. Stares", "expiry": "2030-04-05", "staked": "2025-03-06" }, "geometry": { "type": "Point", "coordinates": [ -55.32551, 48.68434 ] } },
 { "type": "Feature", "properties": { "claim": "039078M", "cname": null, "owner": "Shoreline Exploration Inc.", "expiry": "2031-01-04", "staked": "2025-03-07" }, "geometry": { "type": "Point", "coordinates": [ -57.51664, 49.38126 ] } },
 { "type": "Feature", "properties": { "claim": "039084M", "cname": null, "owner": "85893 Newfoundland & Labrador Inc.", "expiry": "2030-04-09", "staked": "2025-03-10" }, "geometry": { "type": "Point", "coordinates": [ -57.04481, 49.42513 ] } },
@@ -4719,6 +4717,8 @@
 { "type": "Feature", "properties": { "claim": "041585M", "cname": null, "owner": "Naughty Ventures Corp.", "expiry": "", "staked": "2026-12-02" }, "geometry": { "type": "Point", "coordinates": [ -54.43459, 49.16952 ] } },
 { "type": "Feature", "properties": { "claim": "041586M", "cname": null, "owner": "Angie Stockley", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -53.34222, 48.58047 ] } },
 { "type": "Feature", "properties": { "claim": "041587M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.36916, 48.61155 ] } },
-{ "type": "Feature", "properties": { "claim": "041588M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -58.80973, 47.90403 ] } }
+{ "type": "Feature", "properties": { "claim": "041588M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -58.80973, 47.90403 ] } },
+{ "type": "Feature", "properties": { "claim": "041589M", "cname": null, "owner": "Leo Burry", "expiry": "", "staked": "2026-12-05" }, "geometry": { "type": "Point", "coordinates": [ -54.25462, 49.01234 ] } },
+{ "type": "Feature", "properties": { "claim": "041590M", "cname": null, "owner": "Robert Fiander", "expiry": "", "staked": "2026-12-06" }, "geometry": { "type": "Point", "coordinates": [ -54.01662, 47.13285 ] } }
 ]
 }

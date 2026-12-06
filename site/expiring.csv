@@ -1,697 +1,476 @@
 tid,prov,owner,name,expiry,area_ha,anniversary,days_to_expiry,bucket,lon,lat
-YF91974,YK,Arcus Development Group - 100%,TTL  144,2026-11-21,4.1,True,-14,lapsing,-139.21676,63.03686
-YF91975,YK,Arcus Development Group - 100%,TTL  145,2026-11-21,3.5,True,-14,lapsing,-139.22581,63.0369
-YF91940,YK,Arcus Development Group - 100%,TTL  110,2026-11-21,3.1,True,-14,lapsing,-139.21797,62.95827
-MC00019344,SK,Sienna Resources Inc.: 100.000%,,2026-11-21,2057.5,False,-14,lapsing,-104.97965,55.88216
-YF91927,YK,Arcus Development Group - 100%,TTL  97,2026-11-21,19.7,True,-14,lapsing,-139.20914,63.01415
-YF91916,YK,Arcus Development Group - 100%,TTL  86,2026-11-21,19.7,True,-14,lapsing,-139.20139,62.99356
-YF91892,YK,Arcus Development Group - 100%,TTL  62,2026-11-21,11.4,True,-14,lapsing,-139.20259,62.94438
-YF91865,YK,Arcus Development Group - 100%,TTL 35,2026-11-21,19.7,True,-14,lapsing,-139.17792,62.9367
-YF91885,YK,Arcus Development Group - 100%,TTL  55,2026-11-21,19.6,True,-14,lapsing,-139.19517,62.94891
-YF91953,YK,Arcus Development Group - 100%,TTL  123,2026-11-21,19.6,True,-14,lapsing,-139.22872,62.98981
-YF80961,YK,Arcus Development Group - 100%,TTL  177,2026-11-21,19.6,True,-14,lapsing,-139.19056,63.02211
-YF91894,YK,Arcus Development Group - 100%,TTL  64,2026-11-21,19.6,True,-14,lapsing,-139.20419,62.94902
-YF91869,YK,Arcus Development Group - 100%,TTL 39,2026-11-21,19.6,True,-14,lapsing,-139.17742,62.94458
-YF91849,YK,Arcus Development Group - 100%,TTL 19,2026-11-21,19.6,True,-14,lapsing,-139.15991,62.9363
-YF80973,YK,Arcus Development Group - 100%,TTL  189,2026-11-21,19.6,True,-14,lapsing,-139.18902,63.04635
-YF91946,YK,Arcus Development Group - 100%,TTL  116,2026-11-21,19.6,True,-14,lapsing,-139.22072,62.97331
-YF91986,YK,Arcus Development Group - 100%,TTL 156,2026-11-21,19.6,True,-14,lapsing,-139.23771,62.99051
-YF91898,YK,Arcus Development Group - 100%,TTL  68,2026-11-21,19.6,True,-14,lapsing,-139.20367,62.95722
-YF91859,YK,Arcus Development Group - 100%,TTL 29,2026-11-21,19.6,True,-14,lapsing,-139.15858,62.95703
-YF91962,YK,Arcus Development Group - 100%,TTL  132,2026-11-21,19.6,True,-14,lapsing,-139.21868,63.00608
-YF91850,YK,Arcus Development Group - 100%,TTL 20,2026-11-21,19.6,True,-14,lapsing,-139.15089,62.93634
-YF91870,YK,Arcus Development Group - 100%,TTL 40,2026-11-21,19.6,True,-14,lapsing,-139.16839,62.94466
-YF80962,YK,Arcus Development Group - 100%,TTL  178,2026-11-21,19.6,True,-14,lapsing,-139.18152,63.022
-YF91956,YK,Arcus Development Group - 100%,TTL  126,2026-11-21,19.6,True,-14,lapsing,-139.21944,62.99379
-YF91926,YK,Arcus Development Group - 100%,TTL  96,2026-11-21,19.6,True,-14,lapsing,-139.2001,63.01404
-YF80995,YK,Arcus Development Group - 100%,TTL  211,2026-11-21,19.6,True,-14,lapsing,-139.15416,63.02574
-YF80955,YK,Arcus Development Group - 100%,TTL  171,2026-11-21,19.6,True,-14,lapsing,-139.19134,63.00982
-YF91888,YK,Arcus Development Group - 100%,TTL  58,2026-11-21,19.6,True,-14,lapsing,-139.18565,62.95698
-YF91947,YK,Arcus Development Group - 100%,TTL  117,2026-11-21,19.6,True,-14,lapsing,-139.22948,62.97752
-YF91921,YK,Arcus Development Group - 100%,TTL  91,2026-11-21,19.6,True,-14,lapsing,-139.20988,63.00223
-YF91925,YK,Arcus Development Group - 100%,TTL  95,2026-11-21,19.6,True,-14,lapsing,-139.20939,63.01006
-YF91917,YK,Arcus Development Group - 100%,TTL  87,2026-11-21,19.6,True,-14,lapsing,-139.21042,62.99367
-YF91978,YK,Arcus Development Group - 100%,TTL 148,2026-11-21,8.5,True,-14,lapsing,-139.23539,62.97369
-YF80996,YK,Arcus Development Group - 100%,TTL  212,2026-11-21,8.3,True,-14,lapsing,-139.14751,63.02976
-YF91856,YK,Arcus Development Group - 100%,TTL 26,2026-11-21,19.6,True,-14,lapsing,-139.15012,62.94832
-YF91875,YK,Arcus Development Group - 100%,TTL 45,2026-11-21,19.6,True,-14,lapsing,-139.17663,62.95686
-YF91839,YK,Arcus Development Group - 100%,TTL  9,2026-11-21,19.6,True,-14,lapsing,-139.14111,62.9482
-YF91987,YK,Arcus Development Group - 100%,TTL 157,2026-11-21,19.6,True,-14,lapsing,-139.24649,62.99472
-YF91847,YK,Arcus Development Group - 100%,TTL 17,2026-11-21,19.5,True,-14,lapsing,-139.16015,62.93252
-YF91964,YK,Arcus Development Group - 100%,TTL  134,2026-11-21,19.5,True,-14,lapsing,-139.21844,63.00996
-YF80969,YK,Arcus Development Group - 100%,TTL  185,2026-11-21,19.4,True,-14,lapsing,-139.18943,63.03866
-YF91889,YK,Arcus Development Group - 100%,TTL  59,2026-11-21,19.3,True,-14,lapsing,-139.19467,62.95702
-YF91979,YK,Arcus Development Group - 100%,TTL 149,2026-11-21,10.7,True,-14,lapsing,-139.24523,62.97839
-YF91977,YK,Arcus Development Group - 100%,TTL  147,2026-11-21,10.6,True,-14,lapsing,-139.23429,63.03558
-YF91893,YK,Arcus Development Group - 100%,TTL  63,2026-11-21,9.6,True,-14,lapsing,-139.20703,62.94402
-YF91863,YK,Arcus Development Group - 100%,TTL 33,2026-11-21,9.6,True,-14,lapsing,-139.17809,62.93392
-YF91963,YK,Arcus Development Group - 100%,TTL  133,2026-11-21,9.1,True,-14,lapsing,-139.22606,63.00982
-YF91993,YK,Arcus Development Group - 100%,TTL 163,2026-11-21,9.0,True,-14,lapsing,-139.23371,63.00726
-YF91939,YK,Arcus Development Group - 100%,TTL  109,2026-11-21,4.7,True,-14,lapsing,-139.20772,63.0368
-YF91860,YK,Arcus Development Group - 100%,TTL 30,2026-11-21,19.7,True,-14,lapsing,-139.14954,62.95732
-YF80990,YK,Arcus Development Group - 100%,TTL  206,2026-11-21,7.3,True,-14,lapsing,-139.16515,63.04206
-YF91969,YK,Arcus Development Group - 100%,TTL  139,2026-11-21,7.1,True,-14,lapsing,-139.22496,63.02762
-YF91941,YK,Arcus Development Group - 100%,TTL  111,2026-11-21,6.4,True,-14,lapsing,-139.21881,62.96198
-YF91895,YK,Arcus Development Group - 100%,TTL  65,2026-11-21,6.3,True,-14,lapsing,-139.2104,62.9501
-YF91943,YK,Arcus Development Group - 100%,TTL  113,2026-11-21,6.2,True,-14,lapsing,-139.2278,62.97041
-YF91938,YK,Arcus Development Group - 100%,TTL  108,2026-11-21,5.2,True,-14,lapsing,-139.19868,63.03674
-YF80980,YK,Arcus Development Group - 100%,TTL  196,2026-11-21,19.7,True,-14,lapsing,-139.16346,63.02176
-YF91851,YK,Arcus Development Group - 100%,TTL 21,2026-11-21,18.1,True,-14,lapsing,-139.1596,62.94105
-YF80984,YK,Arcus Development Group - 100%,TTL  200,2026-11-21,19.7,True,-14,lapsing,-139.16293,63.02995
-YF80977,YK,Arcus Development Group - 100%,TTL  193,2026-11-21,19.7,True,-14,lapsing,-139.17275,63.01778
-YF91868,YK,Arcus Development Group - 100%,TTL 38,2026-11-21,18.1,True,-14,lapsing,-139.16861,62.94116
-YF91867,YK,Arcus Development Group - 100%,TTL 37,2026-11-21,18.1,True,-14,lapsing,-139.17766,62.94064
-YF80976,YK,Arcus Development Group - 100%,TTL  192,2026-11-21,17.9,True,-14,lapsing,-139.18048,63.05123
-YF91852,YK,Arcus Development Group - 100%,TTL 22,2026-11-21,18.1,True,-14,lapsing,-139.15064,62.94028
-YF80960,YK,Arcus Development Group - 100%,TTL  176,2026-11-21,19.7,True,-14,lapsing,-139.18178,63.0179
-YF91955,YK,Arcus Development Group - 100%,TTL  125,2026-11-21,19.7,True,-14,lapsing,-139.22847,62.9939
-YF80967,YK,Arcus Development Group - 100%,TTL  183,2026-11-21,17.7,True,-14,lapsing,-139.18979,63.0342
-YF80985,YK,Arcus Development Group - 100%,TTL  201,2026-11-21,17.7,True,-14,lapsing,-139.17172,63.03396
-YF80968,YK,Arcus Development Group - 100%,TTL  184,2026-11-21,17.7,True,-14,lapsing,-139.18076,63.03408
-YF91948,YK,Arcus Development Group - 100%,TTL  118,2026-11-21,19.6,True,-14,lapsing,-139.22047,62.9774
-YF80971,YK,Arcus Development Group - 100%,TTL  187,2026-11-21,19.6,True,-14,lapsing,-139.18927,63.04219
-YF91922,YK,Arcus Development Group - 100%,TTL  92,2026-11-21,19.6,True,-14,lapsing,-139.20062,63.00584
-YF91866,YK,Arcus Development Group - 100%,TTL 36,2026-11-21,19.6,True,-14,lapsing,-139.16887,62.9371
-YF80975,YK,Arcus Development Group - 100%,TTL  191,2026-11-21,19.6,True,-14,lapsing,-139.18876,63.05054
-YF91920,YK,Arcus Development Group - 100%,TTL  90,2026-11-21,19.6,True,-14,lapsing,-139.20086,63.00209
-YF80981,YK,Arcus Development Group - 100%,TTL  197,2026-11-21,19.6,True,-14,lapsing,-139.17223,63.02597
-YF80989,YK,Arcus Development Group - 100%,TTL  205,2026-11-21,19.6,True,-14,lapsing,-139.17117,63.0424
-YF80958,YK,Arcus Development Group - 100%,TTL  174,2026-11-21,19.6,True,-14,lapsing,-139.18205,63.0138
-YF80959,YK,Arcus Development Group - 100%,TTL  175,2026-11-21,19.6,True,-14,lapsing,-139.19081,63.01802
-YF91886,YK,Arcus Development Group - 100%,TTL  56,2026-11-21,19.6,True,-14,lapsing,-139.18587,62.95348
-YF91932,YK,Arcus Development Group - 100%,TTL  102,2026-11-21,19.6,True,-14,lapsing,-139.19933,63.02633
-YF91983,YK,Arcus Development Group - 100%,TTL 153,2026-11-21,19.6,True,-14,lapsing,-139.24698,62.98653
-YF91989,YK,Arcus Development Group - 100%,TTL 159,2026-11-21,19.6,True,-14,lapsing,-139.24618,62.99976
-YF80970,YK,Arcus Development Group - 100%,TTL  186,2026-11-21,19.6,True,-14,lapsing,-139.18056,63.0372
-YF80965,YK,Arcus Development Group - 100%,TTL  181,2026-11-21,19.6,True,-14,lapsing,-139.19004,63.0303
-YF91950,YK,Arcus Development Group - 100%,TTL  120,2026-11-21,19.6,True,-14,lapsing,-139.22021,62.9815
-YF91876,YK,Arcus Development Group - 100%,TTL 46,2026-11-21,19.6,True,-14,lapsing,-139.16762,62.95674
-YF91833,YK,Arcus Development Group - 100%,TTL  3,2026-11-21,19.6,True,-14,lapsing,-139.14188,62.93622
-YF91904,YK,Arcus Development Group - 100%,TTL  74,2026-11-21,19.6,True,-14,lapsing,-139.20294,62.96898
-YF91931,YK,Arcus Development Group - 100%,TTL  101,2026-11-21,19.6,True,-14,lapsing,-139.20863,63.02235
-YF80956,YK,Arcus Development Group - 100%,TTL  172,2026-11-21,19.6,True,-14,lapsing,-139.1823,63.00971
-YF91934,YK,Arcus Development Group - 100%,TTL  104,2026-11-21,19.6,True,-14,lapsing,-139.19908,63.03042
-YF80964,YK,Arcus Development Group - 100%,TTL  180,2026-11-21,19.7,True,-14,lapsing,-139.18126,63.02609
-YF91933,YK,Arcus Development Group - 100%,TTL  103,2026-11-21,19.7,True,-14,lapsing,-139.20837,63.02644
-YF80963,YK,Arcus Development Group - 100%,TTL  179,2026-11-21,19.7,True,-14,lapsing,-139.1903,63.02621
-YF91970,YK,Arcus Development Group - 100%,TTL  140,2026-11-21,19.7,True,-14,lapsing,-139.21715,63.03066
-YF80987,YK,Arcus Development Group - 100%,TTL  203,2026-11-21,19.7,True,-14,lapsing,-139.17146,63.03799
-YF80992,YK,Arcus Development Group - 100%,TTL  208,2026-11-21,19.7,True,-14,lapsing,-139.14539,63.02152
-YF91902,YK,Arcus Development Group - 100%,TTL  72,2026-11-21,19.7,True,-14,lapsing,-139.20319,62.96488
-YF91831,YK,Arcus Development Group - 100%,TTL  1,2026-11-21,19.7,True,-14,lapsing,-139.14215,62.93213
-YF91903,YK,Arcus Development Group - 100%,TTL  73,2026-11-21,19.7,True,-14,lapsing,-139.21221,62.965
-YF91872,YK,Arcus Development Group - 100%,TTL 42,2026-11-21,19.7,True,-14,lapsing,-139.16814,62.94855
-YF80966,YK,Arcus Development Group - 100%,TTL  182,2026-11-21,19.7,True,-14,lapsing,-139.181,63.03019
-YF91924,YK,Arcus Development Group - 100%,TTL  94,2026-11-21,19.7,True,-14,lapsing,-139.20036,63.00994
-YF80978,YK,Arcus Development Group - 100%,TTL  194,2026-11-21,19.7,True,-14,lapsing,-139.16372,63.01766
-YF91988,YK,Arcus Development Group - 100%,TTL 158,2026-11-21,19.7,True,-14,lapsing,-139.23746,62.99461
-YF91905,YK,Arcus Development Group - 100%,TTL  75,2026-11-21,19.7,True,-14,lapsing,-139.21196,62.96909
-YF91984,YK,Arcus Development Group - 100%,TTL 154,2026-11-21,19.7,True,-14,lapsing,-139.23796,62.98642
-YF91853,YK,Arcus Development Group - 100%,TTL 23,2026-11-21,19.7,True,-14,lapsing,-139.15937,62.94472
-YF91843,YK,Arcus Development Group - 100%,TTL  13,2026-11-21,19.7,True,-14,lapsing,-139.14058,62.95638
-YF91848,YK,Arcus Development Group - 100%,TTL 18,2026-11-21,19.7,True,-14,lapsing,-139.15116,62.93225
-YF91949,YK,Arcus Development Group - 100%,TTL  119,2026-11-21,19.7,True,-14,lapsing,-139.22923,62.98161
-YF91897,YK,Arcus Development Group - 100%,TTL  67,2026-11-21,15.5,True,-14,lapsing,-139.21182,62.95292
-YF91997,YK,Arcus Development Group - 100%,TTL  167,2026-11-21,15.4,True,-14,lapsing,-139.26329,62.99151
-YF91911,YK,Arcus Development Group - 100%,TTL  81,2026-11-21,19.7,True,-14,lapsing,-139.21119,62.98138
-YF80993,YK,Arcus Development Group - 100%,TTL  209,2026-11-21,19.7,True,-14,lapsing,-139.15442,63.02164
-YF91930,YK,Arcus Development Group - 100%,TTL  100,2026-11-21,19.7,True,-14,lapsing,-139.19959,63.02223
-YF91909,YK,Arcus Development Group - 100%,TTL  79,2026-11-21,19.7,True,-14,lapsing,-139.21144,62.97729
-YF91871,YK,Arcus Development Group - 100%,TTL 41,2026-11-21,19.7,True,-14,lapsing,-139.17716,62.94867
-YF91966,YK,Arcus Development Group - 100%,TTL  136,2026-11-21,15.7,True,-14,lapsing,-139.21717,63.01896
-YF80991,YK,Arcus Development Group - 100%,TTL  207,2026-11-21,13.6,True,-14,lapsing,-139.17243,63.04615
-YF91942,YK,Arcus Development Group - 100%,TTL  112,2026-11-21,13.5,True,-14,lapsing,-139.21942,62.96424
-YF91864,YK,Arcus Development Group - 100%,TTL 34,2026-11-21,15.1,True,-14,lapsing,-139.16912,62.93328
-YF91965,YK,Arcus Development Group - 100%,TTL  135,2026-11-21,13.7,True,-14,lapsing,-139.21674,63.01453
-YF80998,YK,Arcus Development Group - 100%,TTL  214,2026-11-21,13.3,True,-14,lapsing,-139.15489,63.03391
-YF91976,YK,Arcus Development Group - 100%,TTL  146,2026-11-21,13.3,True,-14,lapsing,-139.23369,63.03276
-YF91991,YK,Arcus Development Group - 100%,TTL 161,2026-11-21,12.4,True,-14,lapsing,-139.24398,63.00322
-YF91994,YK,Arcus Development Group - 100%,TTL  164,2026-11-21,12.4,True,-14,lapsing,-139.25426,62.98216
-YF91957,YK,Arcus Development Group - 100%,TTL  127,2026-11-21,19.7,True,-14,lapsing,-139.22827,62.99714
-YF91951,YK,Arcus Development Group - 100%,TTL  121,2026-11-21,19.7,True,-14,lapsing,-139.22898,62.98571
-YF91906,YK,Arcus Development Group - 100%,TTL  76,2026-11-21,19.7,True,-14,lapsing,-139.20268,62.97307
-YF91913,YK,Arcus Development Group - 100%,TTL  83,2026-11-21,19.7,True,-14,lapsing,-139.21093,62.98548
-YF80957,YK,Arcus Development Group - 100%,TTL  173,2026-11-21,19.7,True,-14,lapsing,-139.19108,63.01392
-YF91857,YK,Arcus Development Group - 100%,TTL 27,2026-11-21,19.7,True,-14,lapsing,-139.15885,62.95278
-YF91907,YK,Arcus Development Group - 100%,TTL  77,2026-11-21,19.7,True,-14,lapsing,-139.2117,62.97319
-YF91899,YK,Arcus Development Group - 100%,TTL  69,2026-11-21,19.7,True,-14,lapsing,-139.21269,62.95733
-YF80979,YK,Arcus Development Group - 100%,TTL  195,2026-11-21,19.7,True,-14,lapsing,-139.17249,63.02188
-YF91884,YK,Arcus Development Group - 100%,TTL  54,2026-11-21,19.7,True,-14,lapsing,-139.18617,62.94879
-YF91990,YK,Arcus Development Group - 100%,TTL 160,2026-11-21,19.7,True,-14,lapsing,-139.23715,62.9996
-YF91923,YK,Arcus Development Group - 100%,TTL  93,2026-11-21,19.7,True,-14,lapsing,-139.20965,63.00596
-YF91960,YK,Arcus Development Group - 100%,TTL  130,2026-11-21,19.7,True,-14,lapsing,-139.21891,63.00238
-YF91973,YK,Arcus Development Group - 100%,TTL  143,2026-11-21,17.7,True,-14,lapsing,-139.22594,63.03467
-YF91972,YK,Arcus Development Group - 100%,TTL  142,2026-11-21,17.7,True,-14,lapsing,-139.21691,63.03455
-YF80986,YK,Arcus Development Group - 100%,TTL  202,2026-11-21,17.7,True,-14,lapsing,-139.16271,63.03344
-YF91936,YK,Arcus Development Group - 100%,TTL  106,2026-11-21,17.7,True,-14,lapsing,-139.19883,63.03432
-YF91937,YK,Arcus Development Group - 100%,TTL  107,2026-11-21,17.7,True,-14,lapsing,-139.20787,63.03444
-YF91836,YK,Arcus Development Group - 100%,TTL  6,2026-11-21,17.5,True,-14,lapsing,-139.13278,62.94004
-YF91881,YK,Arcus Development Group - 100%,TTL  51,2026-11-21,17.4,True,-14,lapsing,-139.19568,62.94097
-YF91971,YK,Arcus Development Group - 100%,TTL  141,2026-11-21,17.2,True,-14,lapsing,-139.22613,63.03174
-YF91878,YK,Arcus Development Group - 100%,TTL 48,2026-11-21,17.1,True,-14,lapsing,-139.16737,62.96058
-YF91901,YK,Arcus Development Group - 100%,TTL  71,2026-11-21,17.1,True,-14,lapsing,-139.21245,62.96116
-YF91845,YK,Arcus Development Group - 100%,TTL  15,2026-11-21,17.1,True,-14,lapsing,-139.14035,62.95995
-YF91861,YK,Arcus Development Group - 100%,TTL 31,2026-11-21,17.1,True,-14,lapsing,-139.15832,62.96106
-YF91862,YK,Arcus Development Group - 100%,TTL 32,2026-11-21,17.1,True,-14,lapsing,-139.14933,62.96063
-YF91900,YK,Arcus Development Group - 100%,TTL  70,2026-11-21,17.1,True,-14,lapsing,-139.20343,62.96104
-YF91891,YK,Arcus Development Group - 100%,TTL  61,2026-11-21,17.1,True,-14,lapsing,-139.19442,62.96094
-YF91890,YK,Arcus Development Group - 100%,TTL  60,2026-11-21,17.1,True,-14,lapsing,-139.1854,62.96082
-YF91877,YK,Arcus Development Group - 100%,TTL 47,2026-11-21,17.1,True,-14,lapsing,-139.17639,62.9607
-YF91846,YK,Arcus Development Group - 100%,TTL  16,2026-11-21,16.5,True,-14,lapsing,-139.13147,62.9601
-YF91961,YK,Arcus Development Group - 100%,TTL  131,2026-11-21,19.6,True,-14,lapsing,-139.22771,63.00619
-YF80982,YK,Arcus Development Group - 100%,TTL  198,2026-11-21,19.6,True,-14,lapsing,-139.16319,63.02586
-YF91980,YK,Arcus Development Group - 100%,TTL 150,2026-11-21,19.6,True,-14,lapsing,-139.23845,62.97847
-YF91919,YK,Arcus Development Group - 100%,TTL  89,2026-11-21,19.6,True,-14,lapsing,-139.21022,62.9968
-YF91954,YK,Arcus Development Group - 100%,TTL  124,2026-11-21,19.6,True,-14,lapsing,-139.2197,62.98969
-YF91910,YK,Arcus Development Group - 100%,TTL  80,2026-11-21,19.6,True,-14,lapsing,-139.20216,62.98127
-YF91944,YK,Arcus Development Group - 100%,TTL  114,2026-11-21,19.6,True,-14,lapsing,-139.22096,62.96941
-YF91959,YK,Arcus Development Group - 100%,TTL  129,2026-11-21,19.6,True,-14,lapsing,-139.22794,63.00252
-YF91882,YK,Arcus Development Group - 100%,TTL  52,2026-11-21,19.6,True,-14,lapsing,-139.18643,62.94469
-YF91912,YK,Arcus Development Group - 100%,TTL  82,2026-11-21,19.6,True,-14,lapsing,-139.20191,62.98536
-YF91855,YK,Arcus Development Group - 100%,TTL 25,2026-11-21,19.6,True,-14,lapsing,-139.1591,62.94882
-YF91844,YK,Arcus Development Group - 100%,TTL  14,2026-11-21,19.0,True,-14,lapsing,-139.13172,62.95627
-YF91945,YK,Arcus Development Group - 100%,TTL  115,2026-11-21,19.0,True,-14,lapsing,-139.2297,62.974
-YF91842,YK,Arcus Development Group - 100%,TTL  12,2026-11-21,19.0,True,-14,lapsing,-139.13198,62.95217
-YF91838,YK,Arcus Development Group - 100%,TTL  8,2026-11-21,19.0,True,-14,lapsing,-139.13252,62.94398
-YF91832,YK,Arcus Development Group - 100%,TTL  2,2026-11-21,19.0,True,-14,lapsing,-139.1333,62.93201
-YF91834,YK,Arcus Development Group - 100%,TTL  4,2026-11-21,19.0,True,-14,lapsing,-139.13303,62.93611
-YF91840,YK,Arcus Development Group - 100%,TTL  10,2026-11-21,18.9,True,-14,lapsing,-139.13225,62.94808
-YF80994,YK,Arcus Development Group - 100%,TTL  210,2026-11-21,18.9,True,-14,lapsing,-139.14517,63.02494
-YF80988,YK,Arcus Development Group - 100%,TTL  204,2026-11-21,18.7,True,-14,lapsing,-139.16248,63.03698
-YF91995,YK,Arcus Development Group - 100%,TTL  165,2026-11-21,18.7,True,-14,lapsing,-139.26501,62.98716
-YF91982,YK,Arcus Development Group - 100%,TTL 152,2026-11-21,18.5,True,-14,lapsing,-139.23821,62.98244
-YF91981,YK,Arcus Development Group - 100%,TTL 151,2026-11-21,18.5,True,-14,lapsing,-139.24723,62.98255
-YF91999,YK,Arcus Development Group - 100%,TTL  169,2026-11-21,18.4,True,-14,lapsing,-139.25504,62.9955
-YF91968,YK,Arcus Development Group - 100%,TTL  138,2026-11-21,18.4,True,-14,lapsing,-139.21735,63.02741
-YF91879,YK,Arcus Development Group - 100%,TTL  49,2026-11-21,18.1,True,-14,lapsing,-139.18688,62.93754
-YF91835,YK,Arcus Development Group - 100%,TTL  5,2026-11-21,18.1,True,-14,lapsing,-139.14163,62.94016
-YF91880,YK,Arcus Development Group - 100%,TTL  50,2026-11-21,18.1,True,-14,lapsing,-139.18667,62.94076
-YF91967,YK,Arcus Development Group - 100%,TTL  137,2026-11-21,15.8,True,-14,lapsing,-139.21698,63.02197
-YF92000,YK,Arcus Development Group - 100%,TTL  170,2026-11-21,15.7,True,-14,lapsing,-139.2547,62.99884
-YF91837,YK,Arcus Development Group - 100%,TTL  7,2026-11-21,19.7,True,-14,lapsing,-139.14137,62.9441
-YF91858,YK,Arcus Development Group - 100%,TTL 28,2026-11-21,19.7,True,-14,lapsing,-139.14986,62.95241
-YF91952,YK,Arcus Development Group - 100%,TTL  122,2026-11-21,19.7,True,-14,lapsing,-139.21996,62.9856
-YF80972,YK,Arcus Development Group - 100%,TTL  188,2026-11-21,19.7,True,-14,lapsing,-139.1802,63.04276
-YF91841,YK,Arcus Development Group - 100%,TTL  11,2026-11-21,19.7,True,-14,lapsing,-139.14084,62.95229
-YF91958,YK,Arcus Development Group - 100%,TTL  128,2026-11-21,19.7,True,-14,lapsing,-139.21925,62.99697
-YF91896,YK,Arcus Development Group - 100%,TTL  66,2026-11-21,19.7,True,-14,lapsing,-139.20393,62.95312
-YF91873,YK,Arcus Development Group - 100%,TTL 43,2026-11-21,19.7,True,-14,lapsing,-139.1769,62.95277
-YF91887,YK,Arcus Development Group - 100%,TTL  57,2026-11-21,19.7,True,-14,lapsing,-139.19492,62.953
-YF80997,YK,Arcus Development Group - 100%,TTL  213,2026-11-21,19.7,True,-14,lapsing,-139.15389,63.02983
-YF80974,YK,Arcus Development Group - 100%,TTL  190,2026-11-21,19.7,True,-14,lapsing,-139.17997,63.04648
-YF91854,YK,Arcus Development Group - 100%,TTL 24,2026-11-21,19.7,True,-14,lapsing,-139.15038,62.94422
-YF91985,YK,Arcus Development Group - 100%,TTL 155,2026-11-21,19.7,True,-14,lapsing,-139.24674,62.99062
-YF91935,YK,Arcus Development Group - 100%,TTL  105,2026-11-21,19.7,True,-14,lapsing,-139.20811,63.03054
-YF91914,YK,Arcus Development Group - 100%,TTL  84,2026-11-21,19.7,True,-14,lapsing,-139.20165,62.98946
-YF91883,YK,Arcus Development Group - 100%,TTL  53,2026-11-21,19.7,True,-14,lapsing,-139.19544,62.94481
-YF91928,YK,Arcus Development Group - 100%,TTL  98,2026-11-21,19.7,True,-14,lapsing,-139.19985,63.01813
-YF91915,YK,Arcus Development Group - 100%,TTL  85,2026-11-21,19.7,True,-14,lapsing,-139.21068,62.98958
-YF91874,YK,Arcus Development Group - 100%,TTL 44,2026-11-21,19.7,True,-14,lapsing,-139.16788,62.95265
-YF91998,YK,Arcus Development Group - 100%,TTL  168,2026-11-21,19.7,True,-14,lapsing,-139.25576,62.99074
-MC00019345,SK,Sienna Resources Inc.: 100.000%,,2026-11-21,1915.9,False,-14,lapsing,-104.77726,55.97122
-YF91929,YK,Arcus Development Group - 100%,TTL  99,2026-11-21,19.7,True,-14,lapsing,-139.20888,63.01825
-YF91996,YK,Arcus Development Group - 100%,TTL  166,2026-11-21,19.7,True,-14,lapsing,-139.25601,62.98664
-YF91992,YK,Arcus Development Group - 100%,TTL 162,2026-11-21,19.7,True,-14,lapsing,-139.23694,63.00296
-YF80983,YK,Arcus Development Group - 100%,TTL  199,2026-11-21,19.7,True,-14,lapsing,-139.17196,63.03007
-YF91908,YK,Arcus Development Group - 100%,TTL  78,2026-11-21,19.7,True,-14,lapsing,-139.20242,62.97717
-YF91918,YK,Arcus Development Group - 100%,TTL  88,2026-11-21,19.7,True,-14,lapsing,-139.20107,62.99862
-MC00019346,SK,Sienna Resources Inc.: 100.000%,,2026-11-21,1214.7,False,-14,lapsing,-104.85235,55.9313
-MC00017528,SK,Atha Energy Corp.: 100.000%,,2026-11-21,1311.1,False,-14,lapsing,-106.20517,57.13422
-M11139,NT,Strategx Elements Corporation (100%),M 802,2026-11-22,1177.0,True,-13,lapsing,-110.37014,62.40991
-257288,BC,"GOLDSMITH, LOCKE BAILEY",,2026-11-22,13.0,False,-13,lapsing,-117.23592,49.99116
-M11138,NT,Strategx Elements Corporation (100%),M 801,2026-11-22,635.4,True,-13,lapsing,-110.30236,62.41183
-M11141,NT,Strategx Elements Corporation (100%),M 805,2026-11-22,988.5,True,-13,lapsing,-110.42357,62.39892
-MC00014255,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,94.3,False,-11,lapsing,-106.62918,59.30414
-MC00014264,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,141.0,False,-11,lapsing,-106.53746,59.28408
-MC00014256,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,95.4,False,-11,lapsing,-106.53746,59.27316
-MC00014262,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,190.5,False,-11,lapsing,-106.56814,59.30044
-MC00014257,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,138.0,False,-11,lapsing,-106.52675,59.29312
-M11877,NT,Nechalacho Resources Corp (100%),THL03,2026-11-25,560.7,True,-10,lapsing,-112.64437,62.14561
-1060757,BC,"BINICHAKIS, MITCH LEIGHTON",HELIOS,2026-11-25,78.3,False,-10,lapsing,-121.65763,52.71244
-M11876,NT,Nechalacho Resources Corp (100%),THL02,2026-11-25,716.6,True,-10,lapsing,-112.642,62.12036
-033617M,NL,Marvel Discovery Corporation,,2026-11-26,226.7,False,-9,lapsing,-58.28751,48.15862
-103559,NU,ATHA Energy (NU) Corp. (100%),,2026-11-26,1549.7,True,-9,lapsing,-100.25054,64.92333
-W53043,MB,Visionary Copper Gold,CAR 1,2026-11-26,109.1,False,-9,lapsing,-94.06773,53.74854
-W53046,MB,Visionary Copper Gold,CAR 4,2026-11-26,69.7,False,-9,lapsing,-94.05533,53.74135
-345340,BC,ZYROX MINING COMPANY LTD.,,2026-11-26,27.1,False,-9,lapsing,-124.55934,49.74594
-W53044,MB,Visionary Copper Gold,CAR 2,2026-11-26,143.9,False,-9,lapsing,-94.04718,53.74558
-W53045,MB,Visionary Copper Gold,CAR 3,2026-11-26,280.6,False,-9,lapsing,-94.0234,53.74182
-MC00018963,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-26,109.3,False,-9,lapsing,-106.63628,59.31136
-M11875,NT,Nechalacho Resources Corp (100%),THL01,2026-11-26,1084.6,True,-9,lapsing,-112.5785,62.14636
-545970,BC,SECTOR RESOURCES CANADA LTD,,2026-11-27,181.2,False,-8,lapsing,-133.50492,59.52263
-545967,BC,BARKERVILLE GOLD MINES LTD.,,2026-11-27,35.7,False,-8,lapsing,-121.54756,53.10216
-YB54756,YK,Hill 79 Resources Corp. - 100%,J.D. 2,2026-11-27,0.5,True,-8,lapsing,-137.20994,62.09868
-YB54755,YK,Hill 79 Resources Corp. - 100%,J.D. 1,2026-11-27,1.4,True,-8,lapsing,-137.20999,62.09582
-K08218,NT,Redbed Resources Corp. (100%),HAY 3,2026-11-28,1175.5,True,-7,lapsing,-127.12191,63.47072
-K08227,NT,Redbed Resources Corp. (100%),HAY 12,2026-11-28,1175.6,True,-7,lapsing,-126.97467,63.42381
-K08216,NT,Redbed Resources Corp. (100%),HAY 1,2026-11-28,1175.9,True,-7,lapsing,-127.22219,63.472
-K08222,NT,Redbed Resources Corp. (100%),HAY 7,2026-11-28,1175.8,True,-7,lapsing,-127.22497,63.42714
-K08219,NT,Redbed Resources Corp. (100%),HAY 4,2026-11-28,1175.8,True,-7,lapsing,-127.07177,63.47004
-103633,NU,Agnico Eagle Mines Limited (100%),ANU13,2026-11-28,1573.0,True,-7,lapsing,-96.73469,65.07542
-1037381,BC,WESTRIKE RESOURCES LTD.,,2026-11-28,520.8,False,-7,lapsing,-118.35118,51.7062
-103634,NU,Agnico Eagle Mines Limited (100%),ANU14,2026-11-28,1574.7,True,-7,lapsing,-96.73469,65.04626
-103643,NU,Agnico Eagle Mines Limited (100%),ANU23,2026-11-28,1573.0,True,-7,lapsing,-96.95345,65.07542
-K08223,NT,Redbed Resources Corp. (100%),HAY 8,2026-11-28,1175.8,True,-7,lapsing,-127.1749,63.42651
-K08217,NT,Redbed Resources Corp. (100%),HAY 2,2026-11-28,1175.7,True,-7,lapsing,-127.17205,63.47136
-K08225,NT,Redbed Resources Corp. (100%),HAY 10,2026-11-28,1175.7,True,-7,lapsing,-127.07478,63.4252
-103635,NU,Agnico Eagle Mines Limited (100%),ANU15,2026-11-28,1567.9,True,-7,lapsing,-96.84407,65.16294
-103627,NU,Agnico Eagle Mines Limited (100%),ANU7,2026-11-28,1571.3,True,-7,lapsing,-96.62531,65.1046
-103641,NU,Agnico Eagle Mines Limited (100%),ANU21,2026-11-28,1569.4,True,-7,lapsing,-96.95345,65.13376
-103631,NU,Agnico Eagle Mines Limited (100%),ANU11,2026-11-28,1569.3,True,-7,lapsing,-96.73469,65.13376
-103630,NU,Agnico Eagle Mines Limited (100%),ANU10,2026-11-28,1567.9,True,-7,lapsing,-96.73469,65.16292
-103646,NU,Agnico Eagle Mines Limited (100%),ANU26,2026-11-28,1348.3,True,-7,lapsing,-97.02377,65.07542
-103640,NU,Agnico Eagle Mines Limited (100%),ANU20,2026-11-28,1568.0,True,-7,lapsing,-96.95346,65.16292
-K08224,NT,Redbed Resources Corp. (100%),HAY 9,2026-11-28,1175.9,True,-7,lapsing,-127.12484,63.42586
-103644,NU,Agnico Eagle Mines Limited (100%),ANU24,2026-11-28,1574.7,True,-7,lapsing,-96.95345,65.04625
-MC00016142,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-11-29,5568.5,False,-6,lapsing,-104.47878,58.55946
-1074337,BC,FALCON GOLD CORP.,BOYOHBOY,2026-11-30,20.7,False,-5,lapsing,-120.51686,50.13529
-1068226,BC,FALCON GOLD CORP.,SONNYBOY X,2026-11-30,248.5,False,-5,lapsing,-120.51061,50.13529
-1068223,BC,FALCON GOLD CORP.,SONNY BOY,2026-11-30,41.4,False,-5,lapsing,-120.51999,50.13946
-1068162,BC,FALCON GOLD CORP.,POP GOES THE WEASEL,2026-11-30,103.6,False,-5,lapsing,-120.52311,50.13321
-522994,BC,"MILLER, ROBERT",,2026-11-30,34.2,False,-5,lapsing,-124.51174,55.66778
-1115902,BC,"DELORME, CHRISTOPHER NORMAND",Bearpaw West,2026-12-01,227.8,False,-4,lapsing,-121.67957,54.06664
-YB36954,YK,Hill 79 Resources Corp. - 100%,JBF 2,2026-12-01,12.6,True,-4,lapsing,-137.16347,62.08054
-YA93843,YK,Hill 79 Resources Corp. - 100%,WEDGE 16,2026-12-01,12.6,True,-4,lapsing,-137.17152,62.08094
-YA82175,YK,Hill 79 Resources Corp. - 100%,WEDGE 9,2026-12-01,12.6,True,-4,lapsing,-137.19602,62.08068
-YA81427,YK,Hill 79 Resources Corp. - 100%,BULL 8,2026-12-01,12.3,True,-4,lapsing,-137.20649,62.07744
-YA81426,YK,Hill 79 Resources Corp. - 100%,BULL 7,2026-12-01,16.3,True,-4,lapsing,-137.21538,62.07617
-YA82168,YK,Hill 79 Resources Corp. - 100%,WEDGE 2,2026-12-01,16.5,True,-4,lapsing,-137.18489,62.09402
-YA93844,YK,Hill 79 Resources Corp. - 100%,WEDGE 17,2026-12-01,16.7,True,-4,lapsing,-137.1715,62.08468
-YA82170,YK,Hill 79 Resources Corp. - 100%,WEDGE 4,2026-12-01,16.8,True,-4,lapsing,-137.18497,62.08878
-YA86290,YK,Hill 79 Resources Corp. - 100%,BULL 11,2026-12-01,18.7,True,-4,lapsing,-137.2067,62.06818
-372342,BC,PRIORITY STEEL ERECTORS LTD.,,2026-12-01,54.4,False,-4,lapsing,-129.46821,59.41427
-YA82169,YK,Hill 79 Resources Corp. - 100%,WEDGE 3,2026-12-01,18.3,True,-4,lapsing,-137.17658,62.08894
-YA95099,YK,Hill 79 Resources Corp. - 100%,MSL ,2026-12-01,17.1,True,-4,lapsing,-137.18222,62.0768
-YA97735,YK,Hill 79 Resources Corp. - 100%,BIT 3,2026-12-01,10.5,True,-4,lapsing,-137.16746,62.07276
-YA82176,YK,Hill 79 Resources Corp. - 100%,WEDGE 10,2026-12-01,10.5,True,-4,lapsing,-137.19533,62.07662
-YA82171,YK,Hill 79 Resources Corp. - 100%,WEDGE 5,2026-12-01,19.8,True,-4,lapsing,-137.1796,62.08504
-YA82173,YK,Hill 79 Resources Corp. - 100%,WEDGE 7,2026-12-01,20.9,True,-4,lapsing,-137.17943,62.07992
-YA97736,YK,Hill 79 Resources Corp. - 100%,BIT 4,2026-12-01,14.1,True,-4,lapsing,-137.17769,62.07348
-YA81424,YK,Hill 79 Resources Corp. - 100%,BULL 5,2026-12-01,15.5,True,-4,lapsing,-137.20699,62.07796
-YA82167,YK,Hill 79 Resources Corp. - 100%,WEDGE 1,2026-12-01,17.9,True,-4,lapsing,-137.17652,62.09281
-YA97737,YK,Hill 79 Resources Corp. - 100%,BIT 5,2026-12-01,15.5,True,-4,lapsing,-137.18572,62.0729
-YB36959,YK,Hill 79 Resources Corp. - 100%,JBF 7,2026-12-01,14.0,True,-4,lapsing,-137.21009,62.08374
-YB36956,YK,Hill 79 Resources Corp. - 100%,JBF 4,2026-12-01,7.6,True,-4,lapsing,-137.20654,62.07518
-YA81423,YK,Hill 79 Resources Corp. - 100%,BULL 4,2026-12-01,7.2,True,-4,lapsing,-137.20245,62.08182
-YA95014,YK,Hill 79 Resources Corp. - 100%,LGCS 1,2026-12-01,6.3,True,-4,lapsing,-137.1984,62.08458
-YA81422,YK,Hill 79 Resources Corp. - 100%,BULL 3,2026-12-01,14.0,True,-4,lapsing,-137.20867,62.08102
-YA93138,YK,Hill 79 Resources Corp. - 100%,RAS 1,2026-12-01,13.6,True,-4,lapsing,-137.19458,62.07414
-1127930,BC,"HARVEY, SIMON DAVID CAMERON",,2026-12-01,1041.6,False,-4,lapsing,-128.02661,50.8019
-1110226,BC,"DELORME, CHRISTOPHER NORMAND",,2026-12-01,379.2,False,-4,lapsing,-121.63894,54.08956
-1112082,BC,"DELORME, CHRISTOPHER NORMAND",,2026-12-01,75.8,False,-4,lapsing,-121.65769,54.09372
-1116517,BC,"DELORME, CHRISTOPHER NORMAND",Bear Paw West,2026-12-01,189.7,False,-4,lapsing,-121.6202,54.07706
-1110170,BC,"DELORME, CHRISTOPHER NORMAND",Bearpaw Ridge West,2026-12-01,436.6,False,-4,lapsing,-121.65457,54.06247
-YA86294,YK,Hill 79 Resources Corp. - 100%,BULL 15,2026-12-01,19.2,True,-4,lapsing,-137.20686,62.05996
-K06996,NT,Dave Nickerson (100%),AYE 2,2026-12-01,89.0,True,-4,lapsing,-114.39757,62.47732
-YA82181,YK,Hill 79 Resources Corp. - 100%,WEDGE 15,2026-12-01,2.9,True,-4,lapsing,-137.18249,62.07661
-YA93141,YK,Hill 79 Resources Corp. - 100%,RAS 4,2026-12-01,2.5,True,-4,lapsing,-137.17112,62.07376
-MC00015039,SK,ISOENERGY LTD.: 100.000%,,2026-12-01,5219.8,False,-4,lapsing,-104.17121,57.70168
-YA93139,YK,Hill 79 Resources Corp. - 100%,RAS 2,2026-12-01,3.0,True,-4,lapsing,-137.18915,62.07342
-YA82174,YK,Hill 79 Resources Corp. - 100%,WEDGE 8,2026-12-01,21.2,True,-4,lapsing,-137.18837,62.08025
-YA86288,YK,Hill 79 Resources Corp. - 100%,BULL 9,2026-12-01,21.3,True,-4,lapsing,-137.20663,62.0713
-YB36957,YK,Hill 79 Resources Corp. - 100%,JBF 5,2026-12-01,4.0,True,-4,lapsing,-137.21323,62.07497
-YA82172,YK,Hill 79 Resources Corp. - 100%,WEDGE 6,2026-12-01,21.8,True,-4,lapsing,-137.18852,62.08502
-YA81425,YK,Hill 79 Resources Corp. - 100%,BULL 6,2026-12-01,1.7,True,-4,lapsing,-137.20249,62.07882
-YA86289,YK,Hill 79 Resources Corp. - 100%,BULL 10,2026-12-01,21.5,True,-4,lapsing,-137.21553,62.07146
-YA86292,YK,Hill 79 Resources Corp. - 100%,BULL 13,2026-12-01,8.8,True,-4,lapsing,-137.20677,62.06464
-YB36259,YK,Hill 79 Resources Corp. - 100%,JBF 1,2026-12-01,6.9,True,-4,lapsing,-137.20341,62.08464
-YA95016,YK,Hill 79 Resources Corp. - 100%,LGCS 3,2026-12-01,6.5,True,-4,lapsing,-137.20066,62.07387
-YA97733,YK,Hill 79 Resources Corp. - 100%,BIT 1,2026-12-01,7.0,True,-4,lapsing,-137.16713,62.08095
-YA97734,YK,Hill 79 Resources Corp. - 100%,BIT 2,2026-12-01,14.1,True,-4,lapsing,-137.16941,62.0762
-YB36955,YK,Hill 79 Resources Corp. - 100%,JBF 3,2026-12-01,11.8,True,-4,lapsing,-137.16354,62.07656
-YB36258,YK,Hill 79 Resources Corp. - 100%,JLZ 1,2026-12-01,10.8,True,-4,lapsing,-137.19964,62.07148
-YA93140,YK,Hill 79 Resources Corp. - 100%,RAS 3,2026-12-01,3.2,True,-4,lapsing,-137.17981,62.07686
-M10084,NT,Gold Terra Resource Corp. (100%),TXR 21,2026-12-02,369.1,True,-3,lapsing,-114.33632,62.66491
-M10083,NT,Gold Terra Resource Corp. (100%),TXR 20,2026-12-02,327.1,True,-3,lapsing,-114.33704,62.68982
-M10081,NT,Gold Terra Resource Corp. (100%),TXR 18,2026-12-02,361.0,True,-3,lapsing,-114.36677,62.66892
-M10080,NT,Gold Terra Resource Corp. (100%),TXR 17,2026-12-02,658.0,True,-3,lapsing,-114.36451,62.69211
-Y 99305,YK,Tintina Mines Ltd. - 100%,BUG 10,2026-12-02,18.8,True,-3,lapsing,-133.7545,60.99107
-Y 98590,YK,Tintina Mines Ltd. - 100%,BUG 8,2026-12-02,16.2,True,-3,lapsing,-133.73586,60.98788
-Y 99304,YK,Tintina Mines Ltd. - 100%,BUG 9,2026-12-02,16.2,True,-3,lapsing,-133.75409,60.98699
-YA23649,YK,Tintina Mines Ltd. - 100%,GUB 66,2026-12-02,18.4,True,-3,lapsing,-133.76141,60.98645
-M10085,NT,Gold Terra Resource Corp. (100%),TXR 22,2026-12-02,153.1,True,-3,lapsing,-114.34402,62.65066
-M10086,NT,Gold Terra Resource Corp. (100%),TXR 23,2026-12-02,156.6,True,-3,lapsing,-114.36451,62.63338
-M10082,NT,Gold Terra Resource Corp. (100%),TXR 19,2026-12-02,285.5,True,-3,lapsing,-114.36872,62.64876
-1127977,BC,COPPERGOLD EXPLORATION CORP.,SurrLameMo,2026-12-02,560.2,False,-3,lapsing,-127.1456,56.04154
-MC00014284,SK,SGO Mining Inc.: 100.000%,,2026-12-02,507.3,False,-3,lapsing,-102.10234,54.99698
-Y 98588,YK,Tintina Mines Ltd. - 100%,BUG 6,2026-12-02,12.4,True,-3,lapsing,-133.74189,60.98752
-Y 99311,YK,Tintina Mines Ltd. - 100%,BUG 16,2026-12-02,12.6,True,-3,lapsing,-133.74244,60.98324
-YA22254,YK,Tintina Mines Ltd. - 100%,GUB 46,2026-12-02,12.1,True,-3,lapsing,-133.74799,60.99486
-Y 98587,YK,Tintina Mines Ltd. - 100%,BUG 5,2026-12-02,11.9,True,-3,lapsing,-133.74295,60.99158
-YA22250,YK,Tintina Mines Ltd. - 100%,GUB 42,2026-12-02,17.5,True,-3,lapsing,-133.76289,60.99334
-Y 98589,YK,Tintina Mines Ltd. - 100%,BUG 7,2026-12-02,16.5,True,-3,lapsing,-133.73689,60.99196
-YA22210,YK,Tintina Mines Ltd. - 100%,GUB 2,2026-12-02,17.3,True,-3,lapsing,-133.72429,60.98294
-Y 98586,YK,Tintina Mines Ltd. - 100%,BUG 4,2026-12-02,8.0,True,-3,lapsing,-133.74623,60.98726
-Y 99307,YK,Tintina Mines Ltd. - 100%,BUG 12,2026-12-02,14.6,True,-3,lapsing,-133.7294,60.9882
-Y 99308,YK,Tintina Mines Ltd. - 100%,BUG 13,2026-12-02,14.9,True,-3,lapsing,-133.73134,60.98408
-Y 99306,YK,Tintina Mines Ltd. - 100%,BUG 11,2026-12-02,14.9,True,-3,lapsing,-133.73011,60.99224
-YA22252,YK,Tintina Mines Ltd. - 100%,GUB 44,2026-12-02,12.4,True,-3,lapsing,-133.75538,60.99446
-YA23648,YK,Tintina Mines Ltd. - 100%,GUB 65,2026-12-02,14.0,True,-3,lapsing,-133.76247,60.98995
-YA22209,YK,Tintina Mines Ltd. - 100%,GUB 1,2026-12-02,14.1,True,-3,lapsing,-133.72386,60.98735
-Y 98583,YK,Tintina Mines Ltd. - 100%,BUG 1,2026-12-02,6.2,True,-3,lapsing,-133.74912,60.99129
-Y 98585,YK,Tintina Mines Ltd. - 100%,BUG 3,2026-12-02,5.6,True,-3,lapsing,-133.74658,60.99135
-Y 98584,YK,Tintina Mines Ltd. - 100%,BUG 2,2026-12-02,6.2,True,-3,lapsing,-133.74929,60.98719
-MC00019352,SK,NORTH-SASK VENTURES LTD.: 100.000%,,2026-12-02,315.3,False,-3,lapsing,-105.16108,55.3316
-1127978,BC,COPPERGOLD EXPLORATION CORP.,,2026-12-02,18.1,False,-3,lapsing,-127.15498,56.03946
-Y 99309,YK,Tintina Mines Ltd. - 100%,BUG 14,2026-12-02,2.0,True,-3,lapsing,-133.73647,60.98506
-M10065,NT,Gold Terra Resource Corp. (100%),TXR29,2026-12-02,41.5,True,-3,lapsing,-114.33485,62.56691
-M10074,NT,Gold Terra Resource Corp. (100%),TXR 24,2026-12-02,87.0,True,-3,lapsing,-114.32139,62.70764
-M10075,NT,Gold Terra Resource Corp. (100%),TXR 25,2026-12-02,32.1,True,-3,lapsing,-114.31767,62.70059
-SV12573,MB,CanWhite Sands Corp.,Bru 21,2026-12-03,48.3,False,-2,lapsing,-96.57271,49.84963
-SV12571,MB,CanWhite Sands Corp.,Bru 19,2026-12-03,63.5,False,-2,lapsing,-96.62099,49.85154
-1128011,BC,"HARVEY, SIMON DAVID CAMERON",Iron road north of 7,2026-12-03,877.4,False,-2,lapsing,-128.04536,50.84773
-SV12592,MB,CanWhite Sands Corp.,Bru 40,2026-12-03,32.1,False,-2,lapsing,-96.5538,49.73514
-SV12566,MB,CanWhite Sands Corp.,Bru 14,2026-12-03,264.4,False,-2,lapsing,-96.53577,49.83268
-SV12694,MB,CanWhite Sands Corp.,Bru 111,2026-12-03,264.7,False,-2,lapsing,-96.37748,49.72941
-SV12698,MB,CanWhite Sands Corp.,Bru 115,2026-12-03,264.4,False,-2,lapsing,-96.44576,49.74422
-SV12568,MB,CanWhite Sands Corp.,Bru 16,2026-12-03,66.8,False,-2,lapsing,-96.57567,49.82929
-SV12597,MB,CanWhite Sands Corp.,Bru 45,2026-12-03,69.0,False,-2,lapsing,-96.56507,49.74074
-SV12584,MB,CanWhite Sands Corp.,Bru 32,2026-12-03,70.6,False,-2,lapsing,-96.60953,49.8738
-SV12610,MB,CanWhite Sands Corp.,Bru 58,2026-12-03,80.9,False,-2,lapsing,-96.5762,49.77045
-SV12639,MB,CanWhite Sands Corp.,Bru 126,2026-12-03,260.9,False,-2,lapsing,-96.49108,49.77366
-SV12649,MB,CanWhite Sands Corp.,Bru 147,2026-12-03,263.5,False,-2,lapsing,-96.42297,49.67022
-SV12650,MB,CanWhite Sands Corp.,Bru 148,2026-12-03,263.8,False,-2,lapsing,-96.40031,49.67021
-SV12656,MB,CanWhite Sands Corp.,Bru 154,2026-12-03,264.0,False,-2,lapsing,-96.46843,49.68502
-SV12700,MB,CanWhite Sands Corp.,Bru 117,2026-12-03,264.2,False,-2,lapsing,-96.49125,49.74419
-SV12575,MB,CanWhite Sands Corp.,Bru 23,2026-12-03,136.8,False,-2,lapsing,-96.54137,49.84742
-SV12572,MB,CanWhite Sands Corp.,Bru 20,2026-12-03,66.4,False,-2,lapsing,-96.60967,49.85152
-SV12653,MB,CanWhite Sands Corp.,Bru 151,2026-12-03,65.5,False,-2,lapsing,-96.39463,49.68866
-SV12608,MB,CanWhite Sands Corp.,Bru 56,2026-12-03,64.5,False,-2,lapsing,-96.53058,49.77747
-SV12599,MB,CanWhite Sands Corp.,Bru 47,2026-12-03,135.3,False,-2,lapsing,-96.61076,49.74085
-SV12598,MB,CanWhite Sands Corp.,Bru 146,2026-12-03,135.9,False,-2,lapsing,-96.58222,49.74084
-SV12580,MB,CanWhite Sands Corp.,Bru 28,2026-12-03,133.5,False,-2,lapsing,-96.58684,49.85888
-SV12633,MB,CanWhite Sands Corp.,Bru 120,2026-12-03,267.9,False,-2,lapsing,-96.44571,49.75897
-SV12657,MB,CanWhite Sands Corp.,Bru 155,2026-12-03,137.3,False,-2,lapsing,-96.49698,49.68504
-SV12638,MB,CanWhite Sands Corp.,Bru 125,2026-12-03,201.8,False,-2,lapsing,-96.47407,49.77013
-SV12574,MB,CanWhite Sands Corp.,Bru 22,2026-12-03,200.4,False,-2,lapsing,-96.55858,49.84398
-SV12588,MB,CanWhite Sands Corp.,Bru 36,2026-12-03,138.1,False,-2,lapsing,-96.51252,49.88112
-SV12693,MB,CanWhite Sands Corp.,Bru 110,2026-12-03,164.2,False,-2,lapsing,-96.39437,49.7259
-SV12614,MB,CanWhite Sands Corp.,Bru 62,2026-12-03,139.9,False,-2,lapsing,-96.60457,49.79253
-SV12678,MB,CanWhite Sands Corp.,Bru 95,2026-12-03,104.7,False,-2,lapsing,-96.47455,49.87346
-SV12604,MB,CanWhite Sands Corp.,Bru 52,2026-12-03,130.9,False,-2,lapsing,-96.55935,49.76284
-SV12654,MB,CanWhite Sands Corp.,Bru 152,2026-12-03,230.5,False,-2,lapsing,-96.42314,49.68136
-SV12602,MB,CanWhite Sands Corp.,Bru 50,2026-12-03,227.7,False,-2,lapsing,-96.60499,49.75564
-SV12692,MB,CanWhite Sands Corp.,Bru 109,2026-12-03,222.4,False,-2,lapsing,-96.4258,49.73144
-SV12648,MB,CanWhite Sands Corp.,Bru 146,2026-12-03,267.6,False,-2,lapsing,-96.44568,49.67032
-SV12567,MB,CanWhite Sands Corp.,Bru 15,2026-12-03,268.8,False,-2,lapsing,-96.55856,49.8328
-SV12595,MB,CanWhite Sands Corp.,Bru 43,2026-12-03,268.3,False,-2,lapsing,-96.51396,49.74417
-SV12659,MB,CanWhite Sands Corp.,Bru 157,2026-12-03,268.1,False,-2,lapsing,-96.46856,49.69986
-SV12554,MB,CanWhite Sands Corp.,Bru 2,2026-12-03,267.9,False,-2,lapsing,-96.53612,49.80325
-SV12581,MB,CanWhite Sands Corp.,Bru 29,2026-12-03,267.7,False,-2,lapsing,-96.60402,49.86252
-SV12593,MB,CanWhite Sands Corp.,Bru 41,2026-12-03,267.8,False,-2,lapsing,-96.53692,49.72948
-SV12636,MB,CanWhite Sands Corp.,Bru 123,2026-12-03,267.2,False,-2,lapsing,-96.42297,49.7738
-SV12697,MB,CanWhite Sands Corp.,Bru 113,2026-12-03,265.9,False,-2,lapsing,-96.40017,49.74425
-SV12699,MB,CanWhite Sands Corp.,Bru 116,2026-12-03,267.1,False,-2,lapsing,-96.46853,49.74422
-SV12647,MB,CanWhite Sands Corp.,Bru 145,2026-12-03,267.0,False,-2,lapsing,-96.46847,49.67034
-SV12616,MB,CanWhite Sands Corp.,Bru 64,2026-12-03,267.0,False,-2,lapsing,-96.55905,49.78862
-SV12623,MB,CanWhite Sands Corp.,Bru 71,2026-12-03,254.3,False,-2,lapsing,-96.49089,49.81785
-SV14385,MB,Grid Metals Corp.,FALCONWEST085,2026-12-03,256.0,False,-2,lapsing,-95.69132,49.61155
-SV12622,MB,CanWhite Sands Corp.,Bru 70,2026-12-03,257.9,False,-2,lapsing,-96.49092,49.80314
-SV14391,MB,Grid Metals Corp.,FALCONWEST091,2026-12-03,258.2,False,-2,lapsing,-95.89563,49.55205
-SV14384,MB,Grid Metals Corp.,FALCONWEST084,2026-12-03,258.3,False,-2,lapsing,-95.50971,49.59675
-SV12629,MB,CanWhite Sands Corp.,Bru 77,2026-12-03,258.4,False,-2,lapsing,-96.40044,49.83292
-SV14387,MB,Grid Metals Corp.,FALCONWEST087,2026-12-03,259.2,False,-2,lapsing,-95.71408,49.59672
-SV12640,MB,CanWhite Sands Corp.,Bru 127,2026-12-03,259.7,False,-2,lapsing,-96.49099,49.78838
-SV12661,MB,CanWhite Sands Corp.,Bru 159,2026-12-03,234.7,False,-2,lapsing,-96.42019,49.69611
-SV12611,MB,CanWhite Sands Corp.,Bru 59,2026-12-03,235.5,False,-2,lapsing,-96.61039,49.77412
-SV12577,MB,CanWhite Sands Corp.,Bru 25,2026-12-03,235.9,False,-2,lapsing,-96.51275,49.85844
-SV14392,MB,Grid Metals Corp.,FALCONWEST092,2026-12-03,247.4,False,-2,lapsing,-95.9184,49.53736
-SV12667,MB,CanWhite Sands Corp.,Bru 84,2026-12-03,249.6,False,-2,lapsing,-96.44608,49.8495
-SV12555,MB,CanWhite Sands Corp.,Bru 3,2026-12-03,251.4,False,-2,lapsing,-96.55892,49.80156
-SV14388,MB,Grid Metals Corp.,FALCONWEST088,2026-12-03,253.2,False,-2,lapsing,-95.73679,49.59678
-SV12660,MB,CanWhite Sands Corp.,Bru 158,2026-12-03,203.7,False,-2,lapsing,-96.45145,49.69618
-SV12680,MB,CanWhite Sands Corp.,Bru 97,2026-12-03,204.6,False,-2,lapsing,-96.42884,49.87364
-SV12655,MB,CanWhite Sands Corp.,Bru 153,2026-12-03,267.5,False,-2,lapsing,-96.4458,49.68499
-SV12564,MB,CanWhite Sands Corp.,Bru 12,2026-12-03,267.4,False,-2,lapsing,-96.51316,49.81788
-SV12643,MB,CanWhite Sands Corp.,Bru 130,2026-12-03,267.4,False,-2,lapsing,-96.42302,49.78848
-SV12579,MB,CanWhite Sands Corp.,Bru 27,2026-12-03,267.0,False,-2,lapsing,-96.55841,49.86232
-SV12641,MB,CanWhite Sands Corp.,Bru 128,2026-12-03,266.9,False,-2,lapsing,-96.46851,49.78848
-SV12596,MB,CanWhite Sands Corp.,Bru 44,2026-12-03,266.9,False,-2,lapsing,-96.53676,49.74423
-SV12617,MB,CanWhite Sands Corp.,Bru 65,2026-12-03,267.5,False,-2,lapsing,-96.53625,49.78848
-SV12696,MB,CanWhite Sands Corp.,Bru 114,2026-12-03,267.5,False,-2,lapsing,-96.42298,49.74424
-SV12637,MB,CanWhite Sands Corp.,Bru 124,2026-12-03,267.3,False,-2,lapsing,-96.44566,49.77378
-SV12618,MB,CanWhite Sands Corp.,Bru 66,2026-12-03,267.2,False,-2,lapsing,-96.51346,49.78837
-SV12609,MB,CanWhite Sands Corp.,Bru 57,2026-12-03,267.3,False,-2,lapsing,-96.55923,49.77386
-SV12561,MB,CanWhite Sands Corp.,Bru 9,2026-12-03,267.1,False,-2,lapsing,-96.58158,49.81817
-SV12658,MB,CanWhite Sands Corp.,Bru 156,2026-12-03,275.5,False,-2,lapsing,-96.4914,49.69979
-SV12679,MB,CanWhite Sands Corp.,Bru 96,2026-12-03,273.6,False,-2,lapsing,-96.44609,49.8773
-SV12689,MB,CanWhite Sands Corp.,Bru 106,2026-12-03,266.8,False,-2,lapsing,-96.49136,49.72948
-SV12587,MB,CanWhite Sands Corp.,Bru 35,2026-12-03,278.9,False,-2,lapsing,-96.53545,49.87728
-SV12621,MB,CanWhite Sands Corp.,Bru 69,2026-12-03,266.7,False,-2,lapsing,-96.4686,49.8032
-SV12563,MB,CanWhite Sands Corp.,Bru 11,2026-12-03,266.5,False,-2,lapsing,-96.53599,49.81797
-SV12642,MB,CanWhite Sands Corp.,Bru 129,2026-12-03,266.2,False,-2,lapsing,-96.44578,49.78853
-SV12556,MB,CanWhite Sands Corp.,Bru 4,2026-12-03,266.7,False,-2,lapsing,-96.58168,49.80346
-SV12651,MB,CanWhite Sands Corp.,Bru 149,2026-12-03,265.6,False,-2,lapsing,-96.37753,49.6702
-SV12607,MB,CanWhite Sands Corp.,Bru 55,2026-12-03,265.7,False,-2,lapsing,-96.51365,49.77366
-SV12645,MB,CanWhite Sands Corp.,Bru 143,2026-12-03,270.7,False,-2,lapsing,-96.4456,49.65556
-SV12669,MB,CanWhite Sands Corp.,Bru 86,2026-12-03,272.5,False,-2,lapsing,-96.4004,49.8476
-SV12634,MB,CanWhite Sands Corp.,Bru 121,2026-12-03,269.4,False,-2,lapsing,-96.42297,49.75899
-SV12569,MB,CanWhite Sands Corp.,Bru 17,2026-12-03,269.2,False,-2,lapsing,-96.60425,49.83302
-SV12605,MB,CanWhite Sands Corp.,Bru 53,2026-12-03,269.1,False,-2,lapsing,-96.53663,49.75898
-SV14386,MB,Grid Metals Corp.,FALCONWEST086,2026-12-03,269.1,False,-2,lapsing,-95.69125,49.59662
-SV12644,MB,CanWhite Sands Corp.,Bru 142,2026-12-03,268.9,False,-2,lapsing,-96.42281,49.65558
-SV12652,MB,CanWhite Sands Corp.,Bru 150,2026-12-03,268.8,False,-2,lapsing,-96.37765,49.6849
-SV12606,MB,CanWhite Sands Corp.,Bru 54,2026-12-03,269.4,False,-2,lapsing,-96.51382,49.75894
-SV12695,MB,CanWhite Sands Corp.,Bru 112,2026-12-03,269.4,False,-2,lapsing,-96.37741,49.74424
-SV12702,MB,CanWhite Sands Corp.,Bru 119,2026-12-03,270.6,False,-2,lapsing,-96.46848,49.75896
-SV12668,MB,CanWhite Sands Corp.,Bru 85,2026-12-03,270.2,False,-2,lapsing,-96.42327,49.84756
-SV12635,MB,CanWhite Sands Corp.,Bru 122,2026-12-03,269.7,False,-2,lapsing,-96.40017,49.75901
-SV12674,MB,CanWhite Sands Corp.,Bru 91,2026-12-03,269.7,False,-2,lapsing,-96.44615,49.86234
-SV12673,MB,CanWhite Sands Corp.,Bru 90,2026-12-03,269.6,False,-2,lapsing,-96.42322,49.86243
-SV12691,MB,CanWhite Sands Corp.,Bru 108,2026-12-03,269.5,False,-2,lapsing,-96.4458,49.72949
-SV12646,MB,CanWhite Sands Corp.,Bru 144,2026-12-03,170.9,False,-2,lapsing,-96.46419,49.65552
-SV12701,MB,CanWhite Sands Corp.,Bru 118,2026-12-03,168.2,False,-2,lapsing,-96.49395,49.75528
-1128013,BC,"HARVEY, SIMON DAVID CAMERON",North of 4 and 5,2026-12-03,755.2,False,-2,lapsing,-127.99848,50.83315
-SV12615,MB,CanWhite Sands Corp.,Bur 63,2026-12-03,188.1,False,-2,lapsing,-96.57603,49.78882
-1128012,BC,"HARVEY, SIMON DAVID CAMERON",West of road to 7,2026-12-03,510.3,False,-2,lapsing,-128.03598,50.8269
-1140992,BC,NORTH BAY RESOURCES INC.,MW3,2026-12-04,125.2,False,-1,lapsing,-125.20768,49.78316
-1140990,BC,NORTH BAY RESOURCES INC.,MW2,2026-12-04,166.9,False,-1,lapsing,-125.22643,49.78316
-1140988,BC,NORTH BAY RESOURCES INC.,MW1,2026-12-04,62.6,False,-1,lapsing,-125.2608,49.74774
-YF90373,YK,Stillwater Critical Minerals - 100%,PRY 18,2026-12-05,19.5,True,0,expiring,-139.45643,61.47488
-1128091,BC,"HAY, ALEXANDER SELKIRK",What Doing,2026-12-05,21.1,False,0,expiring,-119.67932,49.26447
-1128096,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,20.0,False,0,expiring,-124.94846,51.7186
-1048281,BC,"MILLER, EDWIN JAMES",KAMLOOPS 13,2026-12-05,20.4,False,0,expiring,-120.70439,50.87698
-1128084,BC,"EDWARDS, ROBIN APRIL",Rango,2026-12-05,18.7,False,0,expiring,-126.72359,54.73114
-1128083,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,17.4,False,0,expiring,-131.33013,57.37275
-YF90369,YK,Stillwater Critical Minerals - 100%,PRY 14,2026-12-05,19.7,True,0,expiring,-139.46476,61.47586
-1128077,BC,"HOOGENDOORN, PAUL JACOB",TUYA NORTH,2026-12-05,16.6,False,0,expiring,-131.32366,59.08517
-YF90370,YK,Stillwater Critical Minerals - 100%,PRY 15,2026-12-05,19.7,True,0,expiring,-139.47106,61.48082
-1128076,BC,"HAMEL, ROBERT JOSEPH",COEUR 37,2026-12-05,104.8,False,0,expiring,-130.24576,57.32271
-YF90366,YK,Stillwater Critical Minerals - 100%,PRY 11,2026-12-05,19.7,True,0,expiring,-139.47494,61.47323
-YF90365,YK,Stillwater Critical Minerals - 100%,PRY 10,2026-12-05,19.7,True,0,expiring,-139.47717,61.46886
-YF90368,YK,Stillwater Critical Minerals - 100%,PRY 13,2026-12-05,19.7,True,0,expiring,-139.4731,61.47684
-YF90367,YK,Stillwater Critical Minerals - 100%,PRY 12,2026-12-05,19.7,True,0,expiring,-139.46681,61.47188
-1128089,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,17.4,False,0,expiring,-131.33638,57.38108
-YF90374,YK,Stillwater Critical Minerals - 100%,PRY 19,2026-12-05,19.7,True,0,expiring,-139.44606,61.4779
-YF90372,YK,Stillwater Critical Minerals - 100%,PRY 17,2026-12-05,19.7,True,0,expiring,-139.45439,61.47888
-YF90371,YK,Stillwater Critical Minerals - 100%,PRY 16,2026-12-05,19.7,True,0,expiring,-139.46273,61.47984
-1128099,BC,"JUSTASON, ANGELIQUE SAMANTHA-LYNNE",Hot 10,2026-12-05,55.1,False,0,expiring,-127.03147,55.39155
-1128092,BC,"CRIGHT, KEVIN JEAN GUY",,2026-12-05,63.3,False,0,expiring,-118.06865,49.20408
-1128078,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,34.5,False,0,expiring,-127.73603,57.77484
-1128102,BC,"LEE, WILLIAM ARTHUR",lichu,2026-12-05,42.9,False,0,expiring,-123.86695,48.38313
-1128085,BC,"DELORME, GUY RICHARD",,2026-12-05,69.7,False,0,expiring,-131.152,57.44567
-1099702,BC,"BUTLER, BJARNE ADAM",KODA 1,2026-12-05,40.4,False,0,expiring,-125.49224,51.32903
-1128086,BC,"HARDY, JASON STEWART",Hardy Boy/Co-op,2026-12-05,38.1,False,0,expiring,-126.49853,53.92072
-1128082,BC,"HARDY, JASON STEWART",Hardy Boy/ Co-op 2,2026-12-05,38.1,False,0,expiring,-126.50479,53.92072
-1101954,BC,"HUNTER, HAROLD JAMES MAXWELL",SWIFT RIVER,2026-12-05,19.5,False,0,expiring,-121.79828,52.83119
-033672M,NL,2653438 Ont Inc.,,2026-12-05,1475.4,False,0,expiring,-55.67467,51.37351
-1128090,BC,"HAY, ALEXANDER SELKIRK",Snooch,2026-12-05,84.3,False,0,expiring,-119.6887,49.25613
-1128074,BC,"DELORME, GUY RICHARD",,2026-12-05,88.2,False,0,expiring,-130.69889,56.9519
-1128075,BC,"SCOTT, STEVEN JEFFREY",warmer...,2026-12-05,36.7,False,0,expiring,-127.02991,55.39988
-1128087,BC,1379757 BC LTD,Logan,2026-12-05,42.1,False,0,expiring,-119.75433,49.30405
-1128115,BC,"HARVEY, SIMON DAVID CAMERON",east NI below 28,2026-12-06,122.7,False,1,expiring,-127.95161,50.74356
-1128118,BC,"SCOTT, STEVEN JEFFREY",,2026-12-06,20.2,False,1,expiring,-125.51099,51.32694
-MB6063,MB,Visionary Copper Gold,CAR 10,2026-12-06,233.2,False,1,expiring,-93.98508,53.74089
-MB6064,MB,Visionary Copper Gold,CAR 12,2026-12-06,151.6,False,1,expiring,-93.96109,53.73576
-MB6065,MB,Visionary Copper Gold,CAR 11,2026-12-06,166.1,False,1,expiring,-93.97705,53.73586
-1128114,BC,"HARVEY, SIMON DAVID CAMERON",,2026-12-06,1124.0,False,1,expiring,-127.96098,50.77273
-1128116,BC,"HARVEY, SIMON DAVID CAMERON",the rest,2026-12-06,1245.3,False,1,expiring,-127.96411,50.82273
-MB3728,MB,Visionary Copper Gold,HOLLINGER,2026-12-06,109.4,False,1,expiring,-93.99684,53.73926
-1072637,BC,"ZRADICKA, ANDREW JOHN",AMAD'OR ORE,2026-12-07,19.4,False,2,expiring,-121.67953,53.0312
-024537M,NL,Everett Burt,"Chapel Island, Central NL",2026-12-07,74.7,False,2,expiring,-54.68865,49.4582
-1025579,BC,"FUNK, BRUCE LEO",GLORYTOWN,2026-12-07,58.6,False,2,expiring,-121.31699,52.8062
-1123411,BC,"HOLMES, MATTHEW JARET",Holmestead north 1,2026-12-07,21.0,False,2,expiring,-116.06043,49.3562
-YF86370,YK,Ryan Burke - 100%,FYFE 180,2026-12-08,19.7,True,3,expiring,-135.05134,61.83231
-YF86371,YK,Ryan Burke - 100%,FYFE 181,2026-12-08,19.7,True,3,expiring,-135.05664,61.83556
-YF86367,YK,Ryan Burke - 100%,FYFE 177,2026-12-08,19.7,True,3,expiring,-135.07727,61.82805
-YF86368,YK,Ryan Burke - 100%,FYFE 178,2026-12-08,19.7,True,3,expiring,-135.06509,61.8273
-YF86365,YK,Ryan Burke - 100%,FYFE 175,2026-12-08,19.7,True,3,expiring,-135.08414,61.82555
-YF86364,YK,Ryan Burke - 100%,FYFE 174,2026-12-08,19.7,True,3,expiring,-135.07884,61.8223
-1118014,BC,"SCOTT, STEVEN JEFFREY",,2026-12-08,20.5,False,3,expiring,-122.89199,50.52694
-YF86377,YK,Ryan Burke - 100%,FYFE 187,2026-12-08,19.7,True,3,expiring,-135.036,61.84306
-YF86369,YK,Ryan Burke - 100%,FYFE 179,2026-12-08,19.7,True,3,expiring,-135.05822,61.8298
-YF86374,YK,Ryan Burke - 100%,FYFE 184,2026-12-08,19.7,True,3,expiring,-135.03758,61.83732
-YF86372,YK,Ryan Burke - 100%,FYFE 182,2026-12-08,19.7,True,3,expiring,-135.04446,61.83482
-YF86362,YK,Ryan Burke - 100%,FYFE 172,2026-12-08,19.7,True,3,expiring,-135.08571,61.8198
-YF86363,YK,Ryan Burke - 100%,FYFE 173,2026-12-08,19.7,True,3,expiring,-135.091,61.82304
-YF86375,YK,Ryan Burke - 100%,FYFE 185,2026-12-08,19.7,True,3,expiring,-135.04288,61.84056
-YF86376,YK,Ryan Burke - 100%,FYFE 186,2026-12-08,19.7,True,3,expiring,-135.03071,61.83982
-1064991,BC,GRANBY GOLD INC.,GLACIER,2026-12-08,17.5,False,3,expiring,-131.01764,57.24774
-YF86366,YK,Ryan Burke - 100%,FYFE 176,2026-12-08,19.7,True,3,expiring,-135.07196,61.8248
-YF86373,YK,Ryan Burke - 100%,FYFE 183,2026-12-08,19.7,True,3,expiring,-135.04976,61.83806
-1077075,BC,"GRIEVE, ROBERT ANDREW",LUCKY'S PIT,2026-12-08,170.9,False,3,expiring,-123.98727,48.5998
-S-113389,SK,DENISON MINES CORP.: 100.000%,,2026-12-08,1292.6,False,3,expiring,-105.55921,57.53619
-S-107117,SK,DENISON MINES CORP.: 30.000%;  Cosa Resources Corp.: 70.000%,,2026-12-08,2189.4,False,3,expiring,-104.89554,57.94752
-033675M,NL,Evan Marks,,2026-12-08,125.9,False,3,expiring,-57.7763,48.14284
-209457,BC,NO. 75 CORPORATE VENTURES LTD.,,2026-12-08,544.8,False,3,expiring,-122.50963,51.30246
-547198,BC,"BILODEAU, SERGE ROBERT H.",,2026-12-08,303.0,False,3,expiring,-118.20117,51.31035
-366325,BC,JEDWAY ENTERPRISES LTD.,,2026-12-08,397.8,False,3,expiring,-129.00207,58.4008
-1073858,BC,"GRIEVE, ROBERT ANDREW",GOOD TIMES,2026-12-08,128.2,False,3,expiring,-123.99821,48.58938
-1092348,BC,"GRIEVE, ROBERT ANDREW",BIG PAPA,2026-12-08,42.7,False,3,expiring,-123.97946,48.60397
-1101579,BC,"GRIEVE, ROBERT ANDREW",MAMA BEAR,2026-12-08,64.1,False,3,expiring,-123.98486,48.59147
-1118000,BC,"SPECOGNA, MARINO J I",mcreek7,2026-12-09,74.0,False,4,expiring,-128.09865,55.11652
-1113170,BC,"AKISTER, MICHAEL LEE",Bedrock Falls,2026-12-09,40.1,False,4,expiring,-118.33868,51.72287
-1118001,BC,"SPECOGNA, MARINO J I",mcreek8,2026-12-09,37.0,False,4,expiring,-128.08928,55.12694
-1118002,BC,"SPECOGNA, MARINO J I",mvreek9,2026-12-09,37.0,False,4,expiring,-128.0799,55.12694
-1118003,BC,"SPECOGNA, MARINO J I",mcreek10,2026-12-09,37.0,False,4,expiring,-128.07365,55.13319
-YF76528,YK,Laurie Downes - 100%,AL 28,2026-12-09,19.6,True,4,expiring,-140.7582,64.04678
-MB13722,MB,CBSGeoscience,CGC 133,2026-12-09,180.0,False,4,expiring,-95.26111,50.83274
-MB13780,MB,CBSGeoscience,CGC 132,2026-12-09,199.4,False,4,expiring,-95.2771,50.83304
-YF76524,YK,Laurie Downes - 100%,AL 24,2026-12-09,19.6,True,4,expiring,-140.78456,64.04808
-YF76522,YK,Laurie Downes - 100%,AL 22,2026-12-09,19.6,True,4,expiring,-140.77871,64.04487
-YF76527,YK,Laurie Downes - 100%,AL 27,2026-12-09,19.6,True,4,expiring,-140.76553,64.04423
-YF76529,YK,Laurie Downes - 100%,AL 29,2026-12-09,19.6,True,4,expiring,-140.77138,64.04743
-YF76530,YK,Laurie Downes - 100%,AL 30,2026-12-09,19.4,True,4,expiring,-140.76403,64.04998
-YF76519,YK,Laurie Downes - 100%,AL  19,2026-12-09,19.6,True,4,expiring,-140.78018,64.03912
-YF76520,YK,Laurie Downes - 100%,AL 20,2026-12-09,19.6,True,4,expiring,-140.77286,64.04168
-YF76523,YK,Laurie Downes - 100%,AL 23,2026-12-09,18.7,True,4,expiring,-140.79207,64.04577
-YF76526,YK,Laurie Downes - 100%,AL 26,2026-12-09,19.7,True,4,expiring,-140.79042,64.05128
-MB13775,MB,CBSGeoscience,CGC 131,2026-12-09,157.9,False,4,expiring,-95.27092,50.84269
-YF76521,YK,Laurie Downes - 100%,AL 21,2026-12-09,15.8,True,4,expiring,-140.78458,64.04272
-MB15344,MB,CBSGeoscience,CGC 137,2026-12-09,253.7,False,4,expiring,-95.29576,50.81247
-MB13778,MB,CBSGeoscience,CGC 134,2026-12-09,225.2,False,4,expiring,-95.29616,50.824
-MB13723,MB,CBSGeoscience,CGC 136,2026-12-09,210.1,False,4,expiring,-95.26282,50.81615
-1118004,BC,"SPECOGNA, MARINO J I",mcreek11,2026-12-09,18.5,False,4,expiring,-128.09865,55.12277
-MB13779,MB,CBSGeoscience,CGC 135,2026-12-09,200.8,False,4,expiring,-95.27826,50.81676
-MC00014291,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-09,5296.2,False,4,expiring,-102.09605,59.15176
-102028,NU,Bathurst Metals Corp. (100%),T3,2026-12-09,1658.9,True,4,expiring,-108.89962,67.18793
-56681,NS,,,2026-12-09,247.3,False,4,expiring,-63.16927,44.8073
-101680,NU,Bathurst Metals Corp. (100%),T2,2026-12-09,1331.3,True,4,expiring,-108.87228,67.21919
-1019935,BC,WESTRIKE RESOURCES LTD.,FRENCH DREAM,2026-12-09,100.2,False,4,expiring,-118.36993,51.68119
-769522,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 7,2026-12-10,371.2,False,5,expiring,-124.13284,54.97911
-1105992,BC,PENDRAGON EXPLORATION INC.,Opal tag,2026-12-10,83.7,False,5,expiring,-116.36359,49.64369
-539400,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 5,2026-12-10,445.4,False,5,expiring,-124.10784,54.99161
-MC00019505,SK,GEM OIL INC.: 100.000%,,2026-12-10,1932.8,False,5,expiring,-101.69287,51.98319
-MC00019439,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,476.9,False,5,expiring,-107.44974,57.35232
-MC00019446,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,529.6,False,5,expiring,-107.9848,57.51045
-MC00019502,SK,GEM OIL INC.: 100.000%,,2026-12-10,510.8,False,5,expiring,-101.645,52.01249
-MC00019498,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,579.5,False,5,expiring,-109.18332,57.30872
-MC00019436,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,1989.9,False,5,expiring,-107.56144,57.47777
-MC00019496,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,727.4,False,5,expiring,-109.0412,57.32144
-MC00019434,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,380.3,False,5,expiring,-107.51412,57.43226
-S-101077,SK,Midas Gold Resources Inc.: 100.000%,,2026-12-10,724.8,False,5,expiring,-103.82758,56.21802
-MC00019506,SK,GEM OIL INC.: 100.000%,,2026-12-10,1018.9,False,5,expiring,-101.66878,52.04884
-MC00019444,SK,Peter Leighton Miles: 100.000%,,2026-12-10,1310.8,False,5,expiring,-107.6733,57.35413
-MC00019431,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,535.6,False,5,expiring,-107.99149,57.49411
-MC00019462,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,1468.2,False,5,expiring,-107.50392,57.48138
-MC00019442,SK,Peter Leighton Miles: 100.000%,,2026-12-10,1659.1,False,5,expiring,-107.60207,57.38863
-MC00019463,SK,Skyharbour Resources Ltd.: 100.000%,,2026-12-10,2522.5,False,5,expiring,-107.96604,57.11416
-MC00019453,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,62.6,False,5,expiring,-107.42616,57.26138
-MC00019472,SK,Skyharbour Resources Ltd.: 100.000%,,2026-12-10,4136.3,False,5,expiring,-108.06272,57.33598
-MC00019499,SK,Debbie Dahrouge: 100.000%,,2026-12-10,4077.8,False,5,expiring,-107.03323,57.45048
-MC00019492,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,2374.2,False,5,expiring,-109.09538,57.32506
-1100318,BC,"KRUGER, HAGEN GUSTAV",CADWALLADER DEVILLE,2026-12-10,20.4,False,5,expiring,-122.75451,50.75197
-MC00019474,SK,Skyharbour Resources Ltd.: 100.000%,,2026-12-10,2921.4,False,5,expiring,-108.06272,57.28323
-MC00019457,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,127.7,False,5,expiring,-107.50743,57.4123
-1118061,BC,1244338 B.C. LTD.,Big Valley Big Fun,2026-12-10,19.4,False,5,expiring,-121.62952,53.22704
-MC00019503,SK,GEM OIL INC.: 100.000%,,2026-12-10,765.9,False,5,expiring,-101.6689,52.01247
-MC00019445,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,1023.0,False,5,expiring,-107.99148,57.53412
-MC00019501,SK,GEM OIL INC.: 100.000%,,2026-12-10,762.2,False,5,expiring,-101.62114,52.01251
-MC00019441,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,733.1,False,5,expiring,-107.52766,57.39414
-511859,BC,"HASLINGER, RICHARD JOSEF, JR.",,2026-12-10,1168.3,False,5,expiring,-124.09221,55.01869
-MC00019443,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,770.6,False,5,expiring,-107.5581,57.39414
-MC00019447,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,1008.5,False,5,expiring,-107.41262,57.27774
-MC00019504,SK,GEM OIL INC.: 100.000%,,2026-12-10,766.1,False,5,expiring,-101.69279,52.01242
-MC00019433,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,612.4,False,5,expiring,-107.95755,57.54134
-1114546,BC,GRID BATTERY METALS INC.,CP17,2026-12-10,1235.7,False,5,expiring,-125.62044,55.83534
-S-113211,SK,Midas Gold Resources Inc.: 100.000%,,2026-12-11,129.3,False,6,expiring,-103.80303,56.22378
-1111669,BC,1244338 B.C. LTD.,ALICE EAST,2026-12-11,19.4,False,6,expiring,-122.06705,53.0812
-769542,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 8,2026-12-11,445.4,False,6,expiring,-124.14534,54.99161
-S-113212,SK,Midas Gold Resources Inc.: 100.000%,,2026-12-11,428.8,False,6,expiring,-103.80249,56.24552
-1114543,BC,GRID BATTERY METALS INC.,CP14,2026-12-11,1816.3,False,6,expiring,-125.53604,55.84367
-1114544,BC,GRID BATTERY METALS INC.,CP15,2026-12-11,1817.0,False,6,expiring,-125.58293,55.83951
-1114541,BC,GRID BATTERY METALS INC.,CP12,2026-12-11,1798.5,False,6,expiring,-125.44228,55.83534
-1114542,BC,GRID BATTERY METALS INC.,CP13,2026-12-11,1798.4,False,6,expiring,-125.48603,55.83534
-1114545,BC,GRID BATTERY METALS INC.,CP16,2026-12-11,1600.2,False,6,expiring,-125.60481,55.83534
-257273,BC,KLONDIKE SILVER CORP.,,2026-12-11,28.6,False,6,expiring,-117.25779,49.97351
-407971,BC,"DYCK, ROBERT  GORDON",AMY,2026-12-11,50.0,False,6,expiring,-120.794,49.53934
-1114283,BC,"BRUNET, PATRICK",EG 26,2026-12-11,21.1,False,6,expiring,-120.55435,49.16861
-MC00008480,SK,Trident Resources Corp.: 100.000%,,2026-12-12,713.4,False,7,expiring,-104.84642,55.54394
-YF86325,YK,Ryan Burke - 100%,F FYFE 135,2026-12-12,2.8,True,7,expiring,-135.10952,61.84526
-033704M,NL,85893 Newfoundland & Labrador Inc.,,2026-12-12,292.7,False,7,expiring,-56.51354,52.53114
-1111965,BC,"MARUCA, SEAN PAUL",Back To MacD,2026-12-12,21.4,False,7,expiring,-123.73569,48.51438
-1040493,BC,"SCHNEIDER, RONALD GORDON",PINKEE,2026-12-12,21.1,False,7,expiring,-119.98558,49.17696
-MC00008479,SK,Trident Resources Corp.: 100.000%,,2026-12-12,541.7,False,7,expiring,-104.84962,55.51855
-033703M,NL,85893 Newfoundland & Labrador Inc.,,2026-12-12,439.6,False,7,expiring,-56.54297,52.53567
-MC00008481,SK,Trident Resources Corp.: 100.000%,,2026-12-12,253.5,False,7,expiring,-104.88523,55.49128
-MC00008470,SK,SKRR Exploration Inc.: 100.000%,,2026-12-12,63.8,False,7,expiring,-104.93042,55.59127
-MC00015083,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-12-12,532.2,False,7,expiring,-108.62144,59.7019
-MC00008478,SK,Trident Resources Corp.: 100.000%,,2026-12-12,393.7,False,7,expiring,-104.87868,55.47492
-MC00015079,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-12-12,1049.8,False,7,expiring,-108.5526,59.7347
-YF86323,YK,Ryan Burke - 100%,FYFE 133,2026-12-12,18.5,True,7,expiring,-135.11603,61.84342
-769582,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 10,2026-12-12,445.5,False,7,expiring,-124.16721,54.9812
-YF86329,YK,Ryan Burke - 100%,FYFE 139,2026-12-12,19.3,True,7,expiring,-135.08152,61.85794
-1086611,BC,"HASLINGER, RICHARD JOSEF, JR.",Wildcat 3.1,2026-12-12,111.2,False,7,expiring,-124.12034,55.02703
-1086614,BC,"HASLINGER, RICHARD JOSEF, JR.",Wildcat 17.1,2026-12-12,222.8,False,7,expiring,-124.10159,54.97495
-1086615,BC,"HASLINGER, RICHARD JOSEF, JR.",Wildcat 1.1,2026-12-12,537.9,False,7,expiring,-124.13284,55.01036
-381319,BC,"BARRY, ANTHONY JOSEPH",,2026-12-12,88.6,False,7,expiring,-121.15228,52.94211
-YF86349,YK,Ryan Burke - 100%,FYFE 159,2026-12-12,19.7,True,7,expiring,-135.1016,61.82954
-YF86378,YK,Ryan Burke - 100%,FYFE 188,2026-12-12,19.7,True,7,expiring,-135.07512,61.8133
-YF86339,YK,Ryan Burke - 100%,FYFE 149,2026-12-12,19.7,True,7,expiring,-135.09846,61.84104
-YF86381,YK,Ryan Burke - 100%,FYFE 191,2026-12-12,19.7,True,7,expiring,-135.07355,61.81905
-YF86341,YK,Ryan Burke - 100%,FYFE 151,2026-12-12,19.7,True,7,expiring,-135.07783,61.84856
-YF86379,YK,Ryan Burke - 100%,FYFE 189,2026-12-12,19.7,True,7,expiring,-135.08042,61.81655
-YF86346,YK,Ryan Burke - 100%,FYFE 156,2026-12-12,19.7,True,7,expiring,-135.05189,61.85282
-YF86387,YK,Ryan Burke - 100%,FYFE 197,2026-12-12,19.7,True,7,expiring,-135.05292,61.82656
-YF86390,YK,Ryan Burke - 100%,FYFE 200,2026-12-12,19.7,True,7,expiring,-135.03388,61.82832
-YF86357,YK,Ryan Burke - 100%,FYFE 167,2026-12-12,19.7,True,7,expiring,-135.06035,61.84456
-YF86361,YK,Ryan Burke - 100%,FYFE 171,2026-12-12,19.7,True,7,expiring,-135.04659,61.84956
-YF86350,YK,Ryan Burke - 100%,FYFE 160,2026-12-12,19.7,True,7,expiring,-135.08943,61.8288
-YF86355,YK,Ryan Burke - 100%,FYFE 165,2026-12-12,19.7,True,7,expiring,-135.06723,61.84206
-YF86332,YK,Ryan Burke - 100%,FYFE 142,2026-12-12,19.7,True,7,expiring,-135.06249,61.85932
-YF86360,YK,Ryan Burke - 100%,FYFE 170,2026-12-12,19.7,True,7,expiring,-135.0413,61.84632
-YF86321,YK,Ryan Burke - 100%,FYFE 131,2026-12-12,19.7,True,7,expiring,-135.12282,61.84253
-YF86344,YK,Ryan Burke - 100%,FYFE 154,2026-12-12,19.7,True,7,expiring,-135.05877,61.85031
-YF86322,YK,Ryan Burke - 100%,FYFE 132,2026-12-12,19.7,True,7,expiring,-135.11064,61.84179
-YF86384,YK,Ryan Burke - 100%,FYFE 194,2026-12-12,19.7,True,7,expiring,-135.0545,61.8208
-YF86340,YK,Ryan Burke - 100%,FYFE 150,2026-12-12,19.7,True,7,expiring,-135.07253,61.84531
-YF86385,YK,Ryan Burke - 100%,FYFE 195,2026-12-12,19.7,True,7,expiring,-135.0598,61.82406
-MC00008471,SK,SKRR Exploration Inc.: 100.000%,,2026-12-12,239.7,False,7,expiring,-104.93362,55.57853
-1128203,BC,"BOUCHARD, DANIEL",whiskey,2026-12-12,19.8,False,7,expiring,-122.27329,52.2395
-MC00015082,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-12-12,3016.9,False,7,expiring,-108.69875,59.63836
-YF86336,YK,Ryan Burke - 100%,FYFE 146,2026-12-12,19.7,True,7,expiring,-135.10003,61.83529
-YF86327,YK,Ryan Burke - 100%,FYFE 137,2026-12-12,8.6,True,7,expiring,-135.08597,61.85602
-YF86334,YK,Ryan Burke - 100%,FYFE 144,2026-12-12,19.7,True,7,expiring,-135.10691,61.83279
-YF86343,YK,Ryan Burke - 100%,FYFE 153,2026-12-12,19.7,True,7,expiring,-135.07095,61.85106
-YF86383,YK,Ryan Burke - 100%,FYFE 193,2026-12-12,19.7,True,7,expiring,-135.06667,61.82156
-YF86353,YK,Ryan Burke - 100%,FYFE 163,2026-12-12,19.7,True,7,expiring,-135.08786,61.83455
-YF86328,YK,Ryan Burke - 100%,FYFE 138,2026-12-12,19.7,True,7,expiring,-135.07625,61.85431
-YF86335,YK,Ryan Burke - 100%,FYFE 145,2026-12-12,19.7,True,7,expiring,-135.11221,61.83604
-YF86382,YK,Ryan Burke - 100%,FYFE 192,2026-12-12,19.7,True,7,expiring,-135.06138,61.8183
-YF86320,YK,Ryan Burke - 100%,FYFE 130,2026-12-12,19.7,True,7,expiring,-135.11751,61.83928
-YF86330,YK,Ryan Burke - 100%,FYFE 140,2026-12-12,19.7,True,7,expiring,-135.06937,61.85682
-YF86386,YK,Ryan Burke - 100%,FYFE 196,2026-12-12,19.7,True,7,expiring,-135.04763,61.82331
-YF86331,YK,Ryan Burke - 100%,FYFE 141,2026-12-12,19.7,True,7,expiring,-135.07467,61.86006
-YF86359,YK,Ryan Burke - 100%,FYFE 169,2026-12-12,19.7,True,7,expiring,-135.05348,61.84706
-YF86338,YK,Ryan Burke - 100%,FYFE 148,2026-12-12,19.7,True,7,expiring,-135.09316,61.8378
-YF86395,YK,Ryan Burke - 100%,FYFE 205,2026-12-12,19.7,True,7,expiring,-135.02542,61.83656
-YF86345,YK,Ryan Burke - 100%,FYFE 155,2026-12-12,19.7,True,7,expiring,-135.06407,61.85356
-YF86391,YK,Ryan Burke - 100%,FYFE 201,2026-12-12,19.7,True,7,expiring,-135.03917,61.83156
-YF86358,YK,Ryan Burke - 100%,FYFE 168,2026-12-12,19.7,True,7,expiring,-135.04818,61.84382
-YF86388,YK,Ryan Burke - 100%,FYFE 198,2026-12-12,19.7,True,7,expiring,-135.04075,61.82581
-YF86324,YK,Ryan Burke - 100%,FYFE 134,2026-12-12,16.1,True,7,expiring,-135.10385,61.84267
-YF86394,YK,Ryan Burke - 100%,FYFE 204,2026-12-12,19.7,True,7,expiring,-135.02012,61.83332
-YF86337,YK,Ryan Burke - 100%,FYFE 147,2026-12-12,19.7,True,7,expiring,-135.10534,61.83854
-YF86347,YK,Ryan Burke - 100%,FYFE 157,2026-12-12,19.7,True,7,expiring,-135.05719,61.85607
-YF86333,YK,Ryan Burke - 100%,FYFE 143,2026-12-12,19.7,True,7,expiring,-135.06779,61.86257
-YF86342,YK,Ryan Burke - 100%,FYFE 152,2026-12-12,19.7,True,7,expiring,-135.06565,61.84782
-YF86356,YK,Ryan Burke - 100%,FYFE 166,2026-12-12,19.7,True,7,expiring,-135.05506,61.84132
-YF86380,YK,Ryan Burke - 100%,FYFE 190,2026-12-12,19.7,True,7,expiring,-135.06825,61.8158
-YF86354,YK,Ryan Burke - 100%,FYFE 164,2026-12-12,19.7,True,7,expiring,-135.06193,61.83881
-YF86348,YK,Ryan Burke - 100%,FYFE 158,2026-12-12,19.7,True,7,expiring,-135.0963,61.82629
-YF86392,YK,Ryan Burke - 100%,FYFE 202,2026-12-12,19.7,True,7,expiring,-135.027,61.83082
-YF86389,YK,Ryan Burke - 100%,FYFE 199,2026-12-12,19.7,True,7,expiring,-135.04605,61.82906
-YF86393,YK,Ryan Burke - 100%,FYFE 203,2026-12-12,19.7,True,7,expiring,-135.03229,61.83406
-YF86351,YK,Ryan Burke - 100%,FYFE 161,2026-12-12,19.7,True,7,expiring,-135.09474,61.83204
-YF86352,YK,Ryan Burke - 100%,FYFE 162,2026-12-12,19.7,True,7,expiring,-135.08256,61.8313
-YF86326,YK,Ryan Burke - 100%,FYFE 136,2026-12-12,19.7,True,7,expiring,-135.08313,61.85181
+257288,BC,"GOLDSMITH, LOCKE BAILEY",,2026-11-22,13.0,False,-14,lapsing,-117.23592,49.99116
+M11139,NT,Strategx Elements Corporation (100%),M 802,2026-11-22,1177.0,True,-14,lapsing,-110.37014,62.40991
+M11138,NT,Strategx Elements Corporation (100%),M 801,2026-11-22,635.4,True,-14,lapsing,-110.30236,62.41183
+M11141,NT,Strategx Elements Corporation (100%),M 805,2026-11-22,988.5,True,-14,lapsing,-110.42357,62.39892
+MC00014264,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,141.0,False,-12,lapsing,-106.53746,59.28408
+MC00014262,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,190.5,False,-12,lapsing,-106.56814,59.30044
+MC00014256,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,95.4,False,-12,lapsing,-106.53746,59.27316
+MC00014257,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,138.0,False,-12,lapsing,-106.52675,59.29312
+MC00014255,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-24,94.3,False,-12,lapsing,-106.62918,59.30414
+1060757,BC,"BINICHAKIS, MITCH LEIGHTON",HELIOS,2026-11-25,78.3,False,-11,lapsing,-121.65763,52.71244
+M11877,NT,Nechalacho Resources Corp (100%),THL03,2026-11-25,560.7,True,-11,lapsing,-112.64437,62.14561
+M11876,NT,Nechalacho Resources Corp (100%),THL02,2026-11-25,716.6,True,-11,lapsing,-112.642,62.12036
+W53045,MB,Visionary Copper Gold,CAR 3,2026-11-26,280.6,False,-10,lapsing,-94.0234,53.74182
+MC00018963,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-11-26,109.3,False,-10,lapsing,-106.63628,59.31136
+103559,NU,ATHA Energy (NU) Corp. (100%),,2026-11-26,1549.7,True,-10,lapsing,-100.25054,64.92333
+345340,BC,ZYROX MINING COMPANY LTD.,,2026-11-26,27.1,False,-10,lapsing,-124.55934,49.74594
+M11875,NT,Nechalacho Resources Corp (100%),THL01,2026-11-26,1084.6,True,-10,lapsing,-112.5785,62.14636
+033617M,NL,Marvel Discovery Corporation,,2026-11-26,226.7,False,-10,lapsing,-58.28751,48.15862
+W53044,MB,Visionary Copper Gold,CAR 2,2026-11-26,143.9,False,-10,lapsing,-94.04718,53.74558
+W53043,MB,Visionary Copper Gold,CAR 1,2026-11-26,109.1,False,-10,lapsing,-94.06773,53.74854
+W53046,MB,Visionary Copper Gold,CAR 4,2026-11-26,69.7,False,-10,lapsing,-94.05533,53.74135
+YB54756,YK,Hill 79 Resources Corp. - 100%,J.D. 2,2026-11-27,0.5,True,-9,lapsing,-137.20994,62.09868
+YB54755,YK,Hill 79 Resources Corp. - 100%,J.D. 1,2026-11-27,1.4,True,-9,lapsing,-137.20999,62.09582
+545970,BC,SECTOR RESOURCES CANADA LTD,,2026-11-27,181.2,False,-9,lapsing,-133.50492,59.52263
+545967,BC,BARKERVILLE GOLD MINES LTD.,,2026-11-27,35.7,False,-9,lapsing,-121.54756,53.10216
+103643,NU,Agnico Eagle Mines Limited (100%),ANU23,2026-11-28,1573.0,True,-8,lapsing,-96.95345,65.07542
+103634,NU,Agnico Eagle Mines Limited (100%),ANU14,2026-11-28,1574.7,True,-8,lapsing,-96.73469,65.04626
+103627,NU,Agnico Eagle Mines Limited (100%),ANU7,2026-11-28,1571.3,True,-8,lapsing,-96.62531,65.1046
+103641,NU,Agnico Eagle Mines Limited (100%),ANU21,2026-11-28,1569.4,True,-8,lapsing,-96.95345,65.13376
+103633,NU,Agnico Eagle Mines Limited (100%),ANU13,2026-11-28,1573.0,True,-8,lapsing,-96.73469,65.07542
+103640,NU,Agnico Eagle Mines Limited (100%),ANU20,2026-11-28,1568.0,True,-8,lapsing,-96.95346,65.16292
+103646,NU,Agnico Eagle Mines Limited (100%),ANU26,2026-11-28,1348.3,True,-8,lapsing,-97.02377,65.07542
+K08222,NT,Redbed Resources Corp. (100%),HAY 7,2026-11-28,1175.8,True,-8,lapsing,-127.22497,63.42714
+K08223,NT,Redbed Resources Corp. (100%),HAY 8,2026-11-28,1175.8,True,-8,lapsing,-127.1749,63.42651
+K08217,NT,Redbed Resources Corp. (100%),HAY 2,2026-11-28,1175.7,True,-8,lapsing,-127.17205,63.47136
+1037381,BC,WESTRIKE RESOURCES LTD.,,2026-11-28,520.8,False,-8,lapsing,-118.35118,51.7062
+K08219,NT,Redbed Resources Corp. (100%),HAY 4,2026-11-28,1175.8,True,-8,lapsing,-127.07177,63.47004
+103631,NU,Agnico Eagle Mines Limited (100%),ANU11,2026-11-28,1569.3,True,-8,lapsing,-96.73469,65.13376
+103635,NU,Agnico Eagle Mines Limited (100%),ANU15,2026-11-28,1567.9,True,-8,lapsing,-96.84407,65.16294
+103630,NU,Agnico Eagle Mines Limited (100%),ANU10,2026-11-28,1567.9,True,-8,lapsing,-96.73469,65.16292
+103644,NU,Agnico Eagle Mines Limited (100%),ANU24,2026-11-28,1574.7,True,-8,lapsing,-96.95345,65.04625
+K08216,NT,Redbed Resources Corp. (100%),HAY 1,2026-11-28,1175.9,True,-8,lapsing,-127.22219,63.472
+K08218,NT,Redbed Resources Corp. (100%),HAY 3,2026-11-28,1175.5,True,-8,lapsing,-127.12191,63.47072
+K08225,NT,Redbed Resources Corp. (100%),HAY 10,2026-11-28,1175.7,True,-8,lapsing,-127.07478,63.4252
+K08224,NT,Redbed Resources Corp. (100%),HAY 9,2026-11-28,1175.9,True,-8,lapsing,-127.12484,63.42586
+K08227,NT,Redbed Resources Corp. (100%),HAY 12,2026-11-28,1175.6,True,-8,lapsing,-126.97467,63.42381
+MC00016142,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-11-29,5568.5,False,-7,lapsing,-104.47878,58.55946
+1068226,BC,FALCON GOLD CORP.,SONNYBOY X,2026-11-30,248.5,False,-6,lapsing,-120.51061,50.13529
+1074337,BC,FALCON GOLD CORP.,BOYOHBOY,2026-11-30,20.7,False,-6,lapsing,-120.51686,50.13529
+1068223,BC,FALCON GOLD CORP.,SONNY BOY,2026-11-30,41.4,False,-6,lapsing,-120.51999,50.13946
+522994,BC,"MILLER, ROBERT",,2026-11-30,34.2,False,-6,lapsing,-124.51174,55.66778
+1068162,BC,FALCON GOLD CORP.,POP GOES THE WEASEL,2026-11-30,103.6,False,-6,lapsing,-120.52311,50.13321
+YA82181,YK,Hill 79 Resources Corp. - 100%,WEDGE 15,2026-12-01,2.9,True,-5,lapsing,-137.18249,62.07661
+MC00015039,SK,ISOENERGY LTD.: 100.000%,,2026-12-01,5219.8,False,-5,lapsing,-104.17121,57.70168
+YA93139,YK,Hill 79 Resources Corp. - 100%,RAS 2,2026-12-01,3.0,True,-5,lapsing,-137.18915,62.07342
+YA95016,YK,Hill 79 Resources Corp. - 100%,LGCS 3,2026-12-01,6.5,True,-5,lapsing,-137.20066,62.07387
+YA82174,YK,Hill 79 Resources Corp. - 100%,WEDGE 8,2026-12-01,21.2,True,-5,lapsing,-137.18837,62.08025
+YA82171,YK,Hill 79 Resources Corp. - 100%,WEDGE 5,2026-12-01,19.8,True,-5,lapsing,-137.1796,62.08504
+YA95014,YK,Hill 79 Resources Corp. - 100%,LGCS 1,2026-12-01,6.3,True,-5,lapsing,-137.1984,62.08458
+1127930,BC,"HARVEY, SIMON DAVID CAMERON",,2026-12-01,1041.6,False,-5,lapsing,-128.02661,50.8019
+YA86288,YK,Hill 79 Resources Corp. - 100%,BULL 9,2026-12-01,21.3,True,-5,lapsing,-137.20663,62.0713
+YA82173,YK,Hill 79 Resources Corp. - 100%,WEDGE 7,2026-12-01,20.9,True,-5,lapsing,-137.17943,62.07992
+YA86289,YK,Hill 79 Resources Corp. - 100%,BULL 10,2026-12-01,21.5,True,-5,lapsing,-137.21553,62.07146
+YA82172,YK,Hill 79 Resources Corp. - 100%,WEDGE 6,2026-12-01,21.8,True,-5,lapsing,-137.18852,62.08502
+YA86290,YK,Hill 79 Resources Corp. - 100%,BULL 11,2026-12-01,18.7,True,-5,lapsing,-137.2067,62.06818
+YA82169,YK,Hill 79 Resources Corp. - 100%,WEDGE 3,2026-12-01,18.3,True,-5,lapsing,-137.17658,62.08894
+YA82167,YK,Hill 79 Resources Corp. - 100%,WEDGE 1,2026-12-01,17.9,True,-5,lapsing,-137.17652,62.09281
+YA82170,YK,Hill 79 Resources Corp. - 100%,WEDGE 4,2026-12-01,16.8,True,-5,lapsing,-137.18497,62.08878
+YA95099,YK,Hill 79 Resources Corp. - 100%,MSL ,2026-12-01,17.1,True,-5,lapsing,-137.18222,62.0768
+YA81426,YK,Hill 79 Resources Corp. - 100%,BULL 7,2026-12-01,16.3,True,-5,lapsing,-137.21538,62.07617
+YA82168,YK,Hill 79 Resources Corp. - 100%,WEDGE 2,2026-12-01,16.5,True,-5,lapsing,-137.18489,62.09402
+YA93844,YK,Hill 79 Resources Corp. - 100%,WEDGE 17,2026-12-01,16.7,True,-5,lapsing,-137.1715,62.08468
+YA81424,YK,Hill 79 Resources Corp. - 100%,BULL 5,2026-12-01,15.5,True,-5,lapsing,-137.20699,62.07796
+YA97737,YK,Hill 79 Resources Corp. - 100%,BIT 5,2026-12-01,15.5,True,-5,lapsing,-137.18572,62.0729
+YA82175,YK,Hill 79 Resources Corp. - 100%,WEDGE 9,2026-12-01,12.6,True,-5,lapsing,-137.19602,62.08068
+YB36954,YK,Hill 79 Resources Corp. - 100%,JBF 2,2026-12-01,12.6,True,-5,lapsing,-137.16347,62.08054
+YA97736,YK,Hill 79 Resources Corp. - 100%,BIT 4,2026-12-01,14.1,True,-5,lapsing,-137.17769,62.07348
+YA81422,YK,Hill 79 Resources Corp. - 100%,BULL 3,2026-12-01,14.0,True,-5,lapsing,-137.20867,62.08102
+YB36959,YK,Hill 79 Resources Corp. - 100%,JBF 7,2026-12-01,14.0,True,-5,lapsing,-137.21009,62.08374
+YA97734,YK,Hill 79 Resources Corp. - 100%,BIT 2,2026-12-01,14.1,True,-5,lapsing,-137.16941,62.0762
+YA93843,YK,Hill 79 Resources Corp. - 100%,WEDGE 16,2026-12-01,12.6,True,-5,lapsing,-137.17152,62.08094
+YA93138,YK,Hill 79 Resources Corp. - 100%,RAS 1,2026-12-01,13.6,True,-5,lapsing,-137.19458,62.07414
+YA86294,YK,Hill 79 Resources Corp. - 100%,BULL 15,2026-12-01,19.2,True,-5,lapsing,-137.20686,62.05996
+YA93141,YK,Hill 79 Resources Corp. - 100%,RAS 4,2026-12-01,2.5,True,-5,lapsing,-137.17112,62.07376
+YA81425,YK,Hill 79 Resources Corp. - 100%,BULL 6,2026-12-01,1.7,True,-5,lapsing,-137.20249,62.07882
+1110226,BC,"DELORME, CHRISTOPHER NORMAND",,2026-12-01,379.2,False,-5,lapsing,-121.63894,54.08956
+1115902,BC,"DELORME, CHRISTOPHER NORMAND",Bearpaw West,2026-12-01,227.8,False,-5,lapsing,-121.67957,54.06664
+1116517,BC,"DELORME, CHRISTOPHER NORMAND",Bear Paw West,2026-12-01,189.7,False,-5,lapsing,-121.6202,54.07706
+1112082,BC,"DELORME, CHRISTOPHER NORMAND",,2026-12-01,75.8,False,-5,lapsing,-121.65769,54.09372
+YA81427,YK,Hill 79 Resources Corp. - 100%,BULL 8,2026-12-01,12.3,True,-5,lapsing,-137.20649,62.07744
+YA97735,YK,Hill 79 Resources Corp. - 100%,BIT 3,2026-12-01,10.5,True,-5,lapsing,-137.16746,62.07276
+YB36955,YK,Hill 79 Resources Corp. - 100%,JBF 3,2026-12-01,11.8,True,-5,lapsing,-137.16354,62.07656
+YA82176,YK,Hill 79 Resources Corp. - 100%,WEDGE 10,2026-12-01,10.5,True,-5,lapsing,-137.19533,62.07662
+YA86292,YK,Hill 79 Resources Corp. - 100%,BULL 13,2026-12-01,8.8,True,-5,lapsing,-137.20677,62.06464
+YB36956,YK,Hill 79 Resources Corp. - 100%,JBF 4,2026-12-01,7.6,True,-5,lapsing,-137.20654,62.07518
+YB36258,YK,Hill 79 Resources Corp. - 100%,JLZ 1,2026-12-01,10.8,True,-5,lapsing,-137.19964,62.07148
+YA93140,YK,Hill 79 Resources Corp. - 100%,RAS 3,2026-12-01,3.2,True,-5,lapsing,-137.17981,62.07686
+YB36957,YK,Hill 79 Resources Corp. - 100%,JBF 5,2026-12-01,4.0,True,-5,lapsing,-137.21323,62.07497
+372342,BC,PRIORITY STEEL ERECTORS LTD.,,2026-12-01,54.4,False,-5,lapsing,-129.46821,59.41427
+K06996,NT,Dave Nickerson (100%),AYE 2,2026-12-01,89.0,True,-5,lapsing,-114.39757,62.47732
+YA81423,YK,Hill 79 Resources Corp. - 100%,BULL 4,2026-12-01,7.2,True,-5,lapsing,-137.20245,62.08182
+YA97733,YK,Hill 79 Resources Corp. - 100%,BIT 1,2026-12-01,7.0,True,-5,lapsing,-137.16713,62.08095
+YB36259,YK,Hill 79 Resources Corp. - 100%,JBF 1,2026-12-01,6.9,True,-5,lapsing,-137.20341,62.08464
+1110170,BC,"DELORME, CHRISTOPHER NORMAND",Bearpaw Ridge West,2026-12-01,436.6,False,-5,lapsing,-121.65457,54.06247
+YA22209,YK,Tintina Mines Ltd. - 100%,GUB 1,2026-12-02,14.1,True,-4,lapsing,-133.72386,60.98735
+Y 99306,YK,Tintina Mines Ltd. - 100%,BUG 11,2026-12-02,14.9,True,-4,lapsing,-133.73011,60.99224
+1127977,BC,COPPERGOLD EXPLORATION CORP.,SurrLameMo,2026-12-02,560.2,False,-4,lapsing,-127.1456,56.04154
+1127978,BC,COPPERGOLD EXPLORATION CORP.,,2026-12-02,18.1,False,-4,lapsing,-127.15498,56.03946
+YA22210,YK,Tintina Mines Ltd. - 100%,GUB 2,2026-12-02,17.3,True,-4,lapsing,-133.72429,60.98294
+YA23649,YK,Tintina Mines Ltd. - 100%,GUB 66,2026-12-02,18.4,True,-4,lapsing,-133.76141,60.98645
+Y 98589,YK,Tintina Mines Ltd. - 100%,BUG 7,2026-12-02,16.5,True,-4,lapsing,-133.73689,60.99196
+YA22250,YK,Tintina Mines Ltd. - 100%,GUB 42,2026-12-02,17.5,True,-4,lapsing,-133.76289,60.99334
+YA23648,YK,Tintina Mines Ltd. - 100%,GUB 65,2026-12-02,14.0,True,-4,lapsing,-133.76247,60.98995
+Y 99311,YK,Tintina Mines Ltd. - 100%,BUG 16,2026-12-02,12.6,True,-4,lapsing,-133.74244,60.98324
+YA22252,YK,Tintina Mines Ltd. - 100%,GUB 44,2026-12-02,12.4,True,-4,lapsing,-133.75538,60.99446
+Y 99307,YK,Tintina Mines Ltd. - 100%,BUG 12,2026-12-02,14.6,True,-4,lapsing,-133.7294,60.9882
+Y 98588,YK,Tintina Mines Ltd. - 100%,BUG 6,2026-12-02,12.4,True,-4,lapsing,-133.74189,60.98752
+M10085,NT,Gold Terra Resource Corp. (100%),TXR 22,2026-12-02,153.1,True,-4,lapsing,-114.34402,62.65066
+M10083,NT,Gold Terra Resource Corp. (100%),TXR 20,2026-12-02,327.1,True,-4,lapsing,-114.33704,62.68982
+M10082,NT,Gold Terra Resource Corp. (100%),TXR 19,2026-12-02,285.5,True,-4,lapsing,-114.36872,62.64876
+Y 98587,YK,Tintina Mines Ltd. - 100%,BUG 5,2026-12-02,11.9,True,-4,lapsing,-133.74295,60.99158
+Y 98586,YK,Tintina Mines Ltd. - 100%,BUG 4,2026-12-02,8.0,True,-4,lapsing,-133.74623,60.98726
+Y 99308,YK,Tintina Mines Ltd. - 100%,BUG 13,2026-12-02,14.9,True,-4,lapsing,-133.73134,60.98408
+Y 99305,YK,Tintina Mines Ltd. - 100%,BUG 10,2026-12-02,18.8,True,-4,lapsing,-133.7545,60.99107
+Y 98583,YK,Tintina Mines Ltd. - 100%,BUG 1,2026-12-02,6.2,True,-4,lapsing,-133.74912,60.99129
+Y 98585,YK,Tintina Mines Ltd. - 100%,BUG 3,2026-12-02,5.6,True,-4,lapsing,-133.74658,60.99135
+Y 98584,YK,Tintina Mines Ltd. - 100%,BUG 2,2026-12-02,6.2,True,-4,lapsing,-133.74929,60.98719
+Y 99309,YK,Tintina Mines Ltd. - 100%,BUG 14,2026-12-02,2.0,True,-4,lapsing,-133.73647,60.98506
+M10074,NT,Gold Terra Resource Corp. (100%),TXR 24,2026-12-02,87.0,True,-4,lapsing,-114.32139,62.70764
+M10065,NT,Gold Terra Resource Corp. (100%),TXR29,2026-12-02,41.5,True,-4,lapsing,-114.33485,62.56691
+M10075,NT,Gold Terra Resource Corp. (100%),TXR 25,2026-12-02,32.1,True,-4,lapsing,-114.31767,62.70059
+M10086,NT,Gold Terra Resource Corp. (100%),TXR 23,2026-12-02,156.6,True,-4,lapsing,-114.36451,62.63338
+YA22254,YK,Tintina Mines Ltd. - 100%,GUB 46,2026-12-02,12.1,True,-4,lapsing,-133.74799,60.99486
+M10081,NT,Gold Terra Resource Corp. (100%),TXR 18,2026-12-02,361.0,True,-4,lapsing,-114.36677,62.66892
+M10084,NT,Gold Terra Resource Corp. (100%),TXR 21,2026-12-02,369.1,True,-4,lapsing,-114.33632,62.66491
+M10080,NT,Gold Terra Resource Corp. (100%),TXR 17,2026-12-02,658.0,True,-4,lapsing,-114.36451,62.69211
+Y 99304,YK,Tintina Mines Ltd. - 100%,BUG 9,2026-12-02,16.2,True,-4,lapsing,-133.75409,60.98699
+Y 98590,YK,Tintina Mines Ltd. - 100%,BUG 8,2026-12-02,16.2,True,-4,lapsing,-133.73586,60.98788
+MC00019352,SK,NORTH-SASK VENTURES LTD.: 100.000%,,2026-12-02,315.3,False,-4,lapsing,-105.16108,55.3316
+MC00014284,SK,SGO Mining Inc.: 100.000%,,2026-12-02,507.3,False,-4,lapsing,-102.10234,54.99698
+SV12651,MB,CanWhite Sands Corp.,Bru 149,2026-12-03,265.6,False,-3,lapsing,-96.37753,49.6702
+SV12689,MB,CanWhite Sands Corp.,Bru 106,2026-12-03,266.8,False,-3,lapsing,-96.49136,49.72948
+SV12556,MB,CanWhite Sands Corp.,Bru 4,2026-12-03,266.7,False,-3,lapsing,-96.58168,49.80346
+SV12621,MB,CanWhite Sands Corp.,Bru 69,2026-12-03,266.7,False,-3,lapsing,-96.4686,49.8032
+SV12641,MB,CanWhite Sands Corp.,Bru 128,2026-12-03,266.9,False,-3,lapsing,-96.46851,49.78848
+SV12579,MB,CanWhite Sands Corp.,Bru 27,2026-12-03,267.0,False,-3,lapsing,-96.55841,49.86232
+SV12647,MB,CanWhite Sands Corp.,Bru 145,2026-12-03,267.0,False,-3,lapsing,-96.46847,49.67034
+SV12616,MB,CanWhite Sands Corp.,Bru 64,2026-12-03,267.0,False,-3,lapsing,-96.55905,49.78862
+SV12561,MB,CanWhite Sands Corp.,Bru 9,2026-12-03,267.1,False,-3,lapsing,-96.58158,49.81817
+SV12699,MB,CanWhite Sands Corp.,Bru 116,2026-12-03,267.1,False,-3,lapsing,-96.46853,49.74422
+SV12636,MB,CanWhite Sands Corp.,Bru 123,2026-12-03,267.2,False,-3,lapsing,-96.42297,49.7738
+SV12596,MB,CanWhite Sands Corp.,Bru 44,2026-12-03,266.9,False,-3,lapsing,-96.53676,49.74423
+SV12618,MB,CanWhite Sands Corp.,Bru 66,2026-12-03,267.2,False,-3,lapsing,-96.51346,49.78837
+SV12617,MB,CanWhite Sands Corp.,Bru 65,2026-12-03,267.5,False,-3,lapsing,-96.53625,49.78848
+SV12696,MB,CanWhite Sands Corp.,Bru 114,2026-12-03,267.5,False,-3,lapsing,-96.42298,49.74424
+SV12655,MB,CanWhite Sands Corp.,Bru 153,2026-12-03,267.5,False,-3,lapsing,-96.4458,49.68499
+SV12563,MB,CanWhite Sands Corp.,Bru 11,2026-12-03,266.5,False,-3,lapsing,-96.53599,49.81797
+SV12642,MB,CanWhite Sands Corp.,Bru 129,2026-12-03,266.2,False,-3,lapsing,-96.44578,49.78853
+SV12697,MB,CanWhite Sands Corp.,Bru 113,2026-12-03,265.9,False,-3,lapsing,-96.40017,49.74425
+SV12607,MB,CanWhite Sands Corp.,Bru 55,2026-12-03,265.7,False,-3,lapsing,-96.51365,49.77366
+SV12635,MB,CanWhite Sands Corp.,Bru 122,2026-12-03,269.7,False,-3,lapsing,-96.40017,49.75901
+SV12668,MB,CanWhite Sands Corp.,Bru 85,2026-12-03,270.2,False,-3,lapsing,-96.42327,49.84756
+SV12702,MB,CanWhite Sands Corp.,Bru 119,2026-12-03,270.6,False,-3,lapsing,-96.46848,49.75896
+SV12645,MB,CanWhite Sands Corp.,Bru 143,2026-12-03,270.7,False,-3,lapsing,-96.4456,49.65556
+SV12669,MB,CanWhite Sands Corp.,Bru 86,2026-12-03,272.5,False,-3,lapsing,-96.4004,49.8476
+SV12679,MB,CanWhite Sands Corp.,Bru 96,2026-12-03,273.6,False,-3,lapsing,-96.44609,49.8773
+SV12658,MB,CanWhite Sands Corp.,Bru 156,2026-12-03,275.5,False,-3,lapsing,-96.4914,49.69979
+SV12587,MB,CanWhite Sands Corp.,Bru 35,2026-12-03,278.9,False,-3,lapsing,-96.53545,49.87728
+SV12581,MB,CanWhite Sands Corp.,Bru 29,2026-12-03,267.7,False,-3,lapsing,-96.60402,49.86252
+SV12593,MB,CanWhite Sands Corp.,Bru 41,2026-12-03,267.8,False,-3,lapsing,-96.53692,49.72948
+SV12633,MB,CanWhite Sands Corp.,Bru 120,2026-12-03,267.9,False,-3,lapsing,-96.44571,49.75897
+SV12554,MB,CanWhite Sands Corp.,Bru 2,2026-12-03,267.9,False,-3,lapsing,-96.53612,49.80325
+SV12659,MB,CanWhite Sands Corp.,Bru 157,2026-12-03,268.1,False,-3,lapsing,-96.46856,49.69986
+SV12595,MB,CanWhite Sands Corp.,Bru 43,2026-12-03,268.3,False,-3,lapsing,-96.51396,49.74417
+SV12567,MB,CanWhite Sands Corp.,Bru 15,2026-12-03,268.8,False,-3,lapsing,-96.55856,49.8328
+SV12660,MB,CanWhite Sands Corp.,Bru 158,2026-12-03,203.7,False,-3,lapsing,-96.45145,49.69618
+SV12680,MB,CanWhite Sands Corp.,Bru 97,2026-12-03,204.6,False,-3,lapsing,-96.42884,49.87364
+SV12656,MB,CanWhite Sands Corp.,Bru 154,2026-12-03,264.0,False,-3,lapsing,-96.46843,49.68502
+SV12650,MB,CanWhite Sands Corp.,Bru 148,2026-12-03,263.8,False,-3,lapsing,-96.40031,49.67021
+SV12649,MB,CanWhite Sands Corp.,Bru 147,2026-12-03,263.5,False,-3,lapsing,-96.42297,49.67022
+SV12639,MB,CanWhite Sands Corp.,Bru 126,2026-12-03,260.9,False,-3,lapsing,-96.49108,49.77366
+SV12640,MB,CanWhite Sands Corp.,Bru 127,2026-12-03,259.7,False,-3,lapsing,-96.49099,49.78838
+SV14387,MB,Grid Metals Corp.,FALCONWEST087,2026-12-03,259.2,False,-3,lapsing,-95.71408,49.59672
+SV12629,MB,CanWhite Sands Corp.,Bru 77,2026-12-03,258.4,False,-3,lapsing,-96.40044,49.83292
+SV14384,MB,Grid Metals Corp.,FALCONWEST084,2026-12-03,258.3,False,-3,lapsing,-95.50971,49.59675
+SV14391,MB,Grid Metals Corp.,FALCONWEST091,2026-12-03,258.2,False,-3,lapsing,-95.89563,49.55205
+SV12622,MB,CanWhite Sands Corp.,Bru 70,2026-12-03,257.9,False,-3,lapsing,-96.49092,49.80314
+SV14385,MB,Grid Metals Corp.,FALCONWEST085,2026-12-03,256.0,False,-3,lapsing,-95.69132,49.61155
+SV12623,MB,CanWhite Sands Corp.,Bru 71,2026-12-03,254.3,False,-3,lapsing,-96.49089,49.81785
+SV14388,MB,Grid Metals Corp.,FALCONWEST088,2026-12-03,253.2,False,-3,lapsing,-95.73679,49.59678
+SV12555,MB,CanWhite Sands Corp.,Bru 3,2026-12-03,251.4,False,-3,lapsing,-96.55892,49.80156
+SV12667,MB,CanWhite Sands Corp.,Bru 84,2026-12-03,249.6,False,-3,lapsing,-96.44608,49.8495
+SV12574,MB,CanWhite Sands Corp.,Bru 22,2026-12-03,200.4,False,-3,lapsing,-96.55858,49.84398
+SV12615,MB,CanWhite Sands Corp.,Bur 63,2026-12-03,188.1,False,-3,lapsing,-96.57603,49.78882
+SV12657,MB,CanWhite Sands Corp.,Bru 155,2026-12-03,137.3,False,-3,lapsing,-96.49698,49.68504
+SV12588,MB,CanWhite Sands Corp.,Bru 36,2026-12-03,138.1,False,-3,lapsing,-96.51252,49.88112
+SV12614,MB,CanWhite Sands Corp.,Bru 62,2026-12-03,139.9,False,-3,lapsing,-96.60457,49.79253
+SV12693,MB,CanWhite Sands Corp.,Bru 110,2026-12-03,164.2,False,-3,lapsing,-96.39437,49.7259
+SV12701,MB,CanWhite Sands Corp.,Bru 118,2026-12-03,168.2,False,-3,lapsing,-96.49395,49.75528
+SV12646,MB,CanWhite Sands Corp.,Bru 144,2026-12-03,170.9,False,-3,lapsing,-96.46419,49.65552
+1128013,BC,"HARVEY, SIMON DAVID CAMERON",North of 4 and 5,2026-12-03,755.2,False,-3,lapsing,-127.99848,50.83315
+1128011,BC,"HARVEY, SIMON DAVID CAMERON",Iron road north of 7,2026-12-03,877.4,False,-3,lapsing,-128.04536,50.84773
+SV12638,MB,CanWhite Sands Corp.,Bru 125,2026-12-03,201.8,False,-3,lapsing,-96.47407,49.77013
+SV12604,MB,CanWhite Sands Corp.,Bru 52,2026-12-03,130.9,False,-3,lapsing,-96.55935,49.76284
+SV12599,MB,CanWhite Sands Corp.,Bru 47,2026-12-03,135.3,False,-3,lapsing,-96.61076,49.74085
+SV12580,MB,CanWhite Sands Corp.,Bru 28,2026-12-03,133.5,False,-3,lapsing,-96.58684,49.85888
+SV12575,MB,CanWhite Sands Corp.,Bru 23,2026-12-03,136.8,False,-3,lapsing,-96.54137,49.84742
+SV12700,MB,CanWhite Sands Corp.,Bru 117,2026-12-03,264.2,False,-3,lapsing,-96.49125,49.74419
+SV12566,MB,CanWhite Sands Corp.,Bru 14,2026-12-03,264.4,False,-3,lapsing,-96.53577,49.83268
+SV12698,MB,CanWhite Sands Corp.,Bru 115,2026-12-03,264.4,False,-3,lapsing,-96.44576,49.74422
+SV12694,MB,CanWhite Sands Corp.,Bru 111,2026-12-03,264.7,False,-3,lapsing,-96.37748,49.72941
+SV12608,MB,CanWhite Sands Corp.,Bru 56,2026-12-03,64.5,False,-3,lapsing,-96.53058,49.77747
+SV12653,MB,CanWhite Sands Corp.,Bru 151,2026-12-03,65.5,False,-3,lapsing,-96.39463,49.68866
+SV12572,MB,CanWhite Sands Corp.,Bru 20,2026-12-03,66.4,False,-3,lapsing,-96.60967,49.85152
+SV12568,MB,CanWhite Sands Corp.,Bru 16,2026-12-03,66.8,False,-3,lapsing,-96.57567,49.82929
+SV12597,MB,CanWhite Sands Corp.,Bru 45,2026-12-03,69.0,False,-3,lapsing,-96.56507,49.74074
+SV12584,MB,CanWhite Sands Corp.,Bru 32,2026-12-03,70.6,False,-3,lapsing,-96.60953,49.8738
+SV12610,MB,CanWhite Sands Corp.,Bru 58,2026-12-03,80.9,False,-3,lapsing,-96.5762,49.77045
+SV12678,MB,CanWhite Sands Corp.,Bru 95,2026-12-03,104.7,False,-3,lapsing,-96.47455,49.87346
+SV12598,MB,CanWhite Sands Corp.,Bru 146,2026-12-03,135.9,False,-3,lapsing,-96.58222,49.74084
+SV12564,MB,CanWhite Sands Corp.,Bru 12,2026-12-03,267.4,False,-3,lapsing,-96.51316,49.81788
+SV12643,MB,CanWhite Sands Corp.,Bru 130,2026-12-03,267.4,False,-3,lapsing,-96.42302,49.78848
+SV12609,MB,CanWhite Sands Corp.,Bru 57,2026-12-03,267.3,False,-3,lapsing,-96.55923,49.77386
+SV12637,MB,CanWhite Sands Corp.,Bru 124,2026-12-03,267.3,False,-3,lapsing,-96.44566,49.77378
+SV14392,MB,Grid Metals Corp.,FALCONWEST092,2026-12-03,247.4,False,-3,lapsing,-95.9184,49.53736
+SV12577,MB,CanWhite Sands Corp.,Bru 25,2026-12-03,235.9,False,-3,lapsing,-96.51275,49.85844
+SV12611,MB,CanWhite Sands Corp.,Bru 59,2026-12-03,235.5,False,-3,lapsing,-96.61039,49.77412
+SV12661,MB,CanWhite Sands Corp.,Bru 159,2026-12-03,234.7,False,-3,lapsing,-96.42019,49.69611
+SV12654,MB,CanWhite Sands Corp.,Bru 152,2026-12-03,230.5,False,-3,lapsing,-96.42314,49.68136
+SV12602,MB,CanWhite Sands Corp.,Bru 50,2026-12-03,227.7,False,-3,lapsing,-96.60499,49.75564
+SV12692,MB,CanWhite Sands Corp.,Bru 109,2026-12-03,222.4,False,-3,lapsing,-96.4258,49.73144
+SV12648,MB,CanWhite Sands Corp.,Bru 146,2026-12-03,267.6,False,-3,lapsing,-96.44568,49.67032
+SV12569,MB,CanWhite Sands Corp.,Bru 17,2026-12-03,269.2,False,-3,lapsing,-96.60425,49.83302
+SV12634,MB,CanWhite Sands Corp.,Bru 121,2026-12-03,269.4,False,-3,lapsing,-96.42297,49.75899
+SV12605,MB,CanWhite Sands Corp.,Bru 53,2026-12-03,269.1,False,-3,lapsing,-96.53663,49.75898
+SV12695,MB,CanWhite Sands Corp.,Bru 112,2026-12-03,269.4,False,-3,lapsing,-96.37741,49.74424
+SV12606,MB,CanWhite Sands Corp.,Bru 54,2026-12-03,269.4,False,-3,lapsing,-96.51382,49.75894
+SV12644,MB,CanWhite Sands Corp.,Bru 142,2026-12-03,268.9,False,-3,lapsing,-96.42281,49.65558
+SV12652,MB,CanWhite Sands Corp.,Bru 150,2026-12-03,268.8,False,-3,lapsing,-96.37765,49.6849
+SV14386,MB,Grid Metals Corp.,FALCONWEST086,2026-12-03,269.1,False,-3,lapsing,-95.69125,49.59662
+SV12673,MB,CanWhite Sands Corp.,Bru 90,2026-12-03,269.6,False,-3,lapsing,-96.42322,49.86243
+SV12691,MB,CanWhite Sands Corp.,Bru 108,2026-12-03,269.5,False,-3,lapsing,-96.4458,49.72949
+SV12674,MB,CanWhite Sands Corp.,Bru 91,2026-12-03,269.7,False,-3,lapsing,-96.44615,49.86234
+1128012,BC,"HARVEY, SIMON DAVID CAMERON",West of road to 7,2026-12-03,510.3,False,-3,lapsing,-128.03598,50.8269
+SV12573,MB,CanWhite Sands Corp.,Bru 21,2026-12-03,48.3,False,-3,lapsing,-96.57271,49.84963
+SV12571,MB,CanWhite Sands Corp.,Bru 19,2026-12-03,63.5,False,-3,lapsing,-96.62099,49.85154
+SV12592,MB,CanWhite Sands Corp.,Bru 40,2026-12-03,32.1,False,-3,lapsing,-96.5538,49.73514
+1128092,BC,"CRIGHT, KEVIN JEAN GUY",,2026-12-05,63.3,False,-1,lapsing,-118.06865,49.20408
+1128099,BC,"JUSTASON, ANGELIQUE SAMANTHA-LYNNE",Hot 10,2026-12-05,55.1,False,-1,lapsing,-127.03147,55.39155
+1128085,BC,"DELORME, GUY RICHARD",,2026-12-05,69.7,False,-1,lapsing,-131.152,57.44567
+1128076,BC,"HAMEL, ROBERT JOSEPH",COEUR 37,2026-12-05,104.8,False,-1,lapsing,-130.24576,57.32271
+1128074,BC,"DELORME, GUY RICHARD",,2026-12-05,88.2,False,-1,lapsing,-130.69889,56.9519
+1128090,BC,"HAY, ALEXANDER SELKIRK",Snooch,2026-12-05,84.3,False,-1,lapsing,-119.6887,49.25613
+YF90373,YK,Stillwater Critical Minerals - 100%,PRY 18,2026-12-05,19.5,True,-1,lapsing,-139.45643,61.47488
+YF90365,YK,Stillwater Critical Minerals - 100%,PRY 10,2026-12-05,19.7,True,-1,lapsing,-139.47717,61.46886
+033672M,NL,2653438 Ont Inc.,,2026-12-05,1475.4,False,-1,lapsing,-55.67467,51.37351
+YF90371,YK,Stillwater Critical Minerals - 100%,PRY 16,2026-12-05,19.7,True,-1,lapsing,-139.46273,61.47984
+YF90368,YK,Stillwater Critical Minerals - 100%,PRY 13,2026-12-05,19.7,True,-1,lapsing,-139.4731,61.47684
+YF90366,YK,Stillwater Critical Minerals - 100%,PRY 11,2026-12-05,19.7,True,-1,lapsing,-139.47494,61.47323
+YF90372,YK,Stillwater Critical Minerals - 100%,PRY 17,2026-12-05,19.7,True,-1,lapsing,-139.45439,61.47888
+1128083,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,17.4,False,-1,lapsing,-131.33013,57.37275
+1128086,BC,"HARDY, JASON STEWART",Hardy Boy/Co-op,2026-12-05,38.1,False,-1,lapsing,-126.49853,53.92072
+1128078,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,34.5,False,-1,lapsing,-127.73603,57.77484
+1128096,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,20.0,False,-1,lapsing,-124.94846,51.7186
+1128075,BC,"SCOTT, STEVEN JEFFREY",warmer...,2026-12-05,36.7,False,-1,lapsing,-127.02991,55.39988
+1128082,BC,"HARDY, JASON STEWART",Hardy Boy/ Co-op 2,2026-12-05,38.1,False,-1,lapsing,-126.50479,53.92072
+1128091,BC,"HAY, ALEXANDER SELKIRK",What Doing,2026-12-05,21.1,False,-1,lapsing,-119.67932,49.26447
+1099702,BC,"BUTLER, BJARNE ADAM",KODA 1,2026-12-05,40.4,False,-1,lapsing,-125.49224,51.32903
+1128087,BC,1379757 BC LTD,Logan,2026-12-05,42.1,False,-1,lapsing,-119.75433,49.30405
+1128102,BC,"LEE, WILLIAM ARTHUR",lichu,2026-12-05,42.9,False,-1,lapsing,-123.86695,48.38313
+1048281,BC,"MILLER, EDWIN JAMES",KAMLOOPS 13,2026-12-05,20.4,False,-1,lapsing,-120.70439,50.87698
+YF90374,YK,Stillwater Critical Minerals - 100%,PRY 19,2026-12-05,19.7,True,-1,lapsing,-139.44606,61.4779
+1128077,BC,"HOOGENDOORN, PAUL JACOB",TUYA NORTH,2026-12-05,16.6,False,-1,lapsing,-131.32366,59.08517
+1128089,BC,"SCOTT, STEVEN JEFFREY",,2026-12-05,17.4,False,-1,lapsing,-131.33638,57.38108
+YF90369,YK,Stillwater Critical Minerals - 100%,PRY 14,2026-12-05,19.7,True,-1,lapsing,-139.46476,61.47586
+1128084,BC,"EDWARDS, ROBIN APRIL",Rango,2026-12-05,18.7,False,-1,lapsing,-126.72359,54.73114
+YF90367,YK,Stillwater Critical Minerals - 100%,PRY 12,2026-12-05,19.7,True,-1,lapsing,-139.46681,61.47188
+YF90370,YK,Stillwater Critical Minerals - 100%,PRY 15,2026-12-05,19.7,True,-1,lapsing,-139.47106,61.48082
+1128115,BC,"HARVEY, SIMON DAVID CAMERON",east NI below 28,2026-12-06,122.7,False,0,expiring,-127.95161,50.74356
+MB6063,MB,Visionary Copper Gold,CAR 10,2026-12-06,233.2,False,0,expiring,-93.98508,53.74089
+1128118,BC,"SCOTT, STEVEN JEFFREY",,2026-12-06,20.2,False,0,expiring,-125.51099,51.32694
+1128114,BC,"HARVEY, SIMON DAVID CAMERON",,2026-12-06,1124.0,False,0,expiring,-127.96098,50.77273
+1128116,BC,"HARVEY, SIMON DAVID CAMERON",the rest,2026-12-06,1245.3,False,0,expiring,-127.96411,50.82273
+MB3728,MB,Visionary Copper Gold,HOLLINGER,2026-12-06,109.4,False,0,expiring,-93.99684,53.73926
+MB6064,MB,Visionary Copper Gold,CAR 12,2026-12-06,151.6,False,0,expiring,-93.96109,53.73576
+MB6065,MB,Visionary Copper Gold,CAR 11,2026-12-06,166.1,False,0,expiring,-93.97705,53.73586
+1072637,BC,"ZRADICKA, ANDREW JOHN",AMAD'OR ORE,2026-12-07,19.4,False,1,expiring,-121.67953,53.0312
+024537M,NL,Everett Burt,"Chapel Island, Central NL",2026-12-07,74.7,False,1,expiring,-54.68865,49.4582
+YF86367,YK,Ryan Burke - 100%,FYFE 177,2026-12-08,19.7,True,2,expiring,-135.07727,61.82805
+YF86365,YK,Ryan Burke - 100%,FYFE 175,2026-12-08,19.7,True,2,expiring,-135.08414,61.82555
+YF86369,YK,Ryan Burke - 100%,FYFE 179,2026-12-08,19.7,True,2,expiring,-135.05822,61.8298
+1118014,BC,"SCOTT, STEVEN JEFFREY",,2026-12-08,20.5,False,2,expiring,-122.89199,50.52694
+1064991,BC,GRANBY GOLD INC.,GLACIER,2026-12-08,17.5,False,2,expiring,-131.01764,57.24774
+YF86362,YK,Ryan Burke - 100%,FYFE 172,2026-12-08,19.7,True,2,expiring,-135.08571,61.8198
+366325,BC,JEDWAY ENTERPRISES LTD.,,2026-12-08,397.8,False,2,expiring,-129.00207,58.4008
+YF86366,YK,Ryan Burke - 100%,FYFE 176,2026-12-08,19.7,True,2,expiring,-135.07196,61.8248
+YF86371,YK,Ryan Burke - 100%,FYFE 181,2026-12-08,19.7,True,2,expiring,-135.05664,61.83556
+S-113389,SK,DENISON MINES CORP.: 100.000%,,2026-12-08,1292.6,False,2,expiring,-105.55921,57.53619
+YF86370,YK,Ryan Burke - 100%,FYFE 180,2026-12-08,19.7,True,2,expiring,-135.05134,61.83231
+033675M,NL,Evan Marks,,2026-12-08,125.9,False,2,expiring,-57.7763,48.14284
+S-107117,SK,DENISON MINES CORP.: 30.000%;  Cosa Resources Corp.: 70.000%,,2026-12-08,2189.4,False,2,expiring,-104.89554,57.94752
+547198,BC,"BILODEAU, SERGE ROBERT H.",,2026-12-08,303.0,False,2,expiring,-118.20117,51.31035
+YF86373,YK,Ryan Burke - 100%,FYFE 183,2026-12-08,19.7,True,2,expiring,-135.04976,61.83806
+YF86364,YK,Ryan Burke - 100%,FYFE 174,2026-12-08,19.7,True,2,expiring,-135.07884,61.8223
+YF86377,YK,Ryan Burke - 100%,FYFE 187,2026-12-08,19.7,True,2,expiring,-135.036,61.84306
+YF86375,YK,Ryan Burke - 100%,FYFE 185,2026-12-08,19.7,True,2,expiring,-135.04288,61.84056
+YF86372,YK,Ryan Burke - 100%,FYFE 182,2026-12-08,19.7,True,2,expiring,-135.04446,61.83482
+209457,BC,NO. 75 CORPORATE VENTURES LTD.,,2026-12-08,544.8,False,2,expiring,-122.50963,51.30246
+YF86363,YK,Ryan Burke - 100%,FYFE 173,2026-12-08,19.7,True,2,expiring,-135.091,61.82304
+YF86376,YK,Ryan Burke - 100%,FYFE 186,2026-12-08,19.7,True,2,expiring,-135.03071,61.83982
+YF86368,YK,Ryan Burke - 100%,FYFE 178,2026-12-08,19.7,True,2,expiring,-135.06509,61.8273
+YF86374,YK,Ryan Burke - 100%,FYFE 184,2026-12-08,19.7,True,2,expiring,-135.03758,61.83732
+YF76519,YK,Laurie Downes - 100%,AL  19,2026-12-09,19.6,True,3,expiring,-140.78018,64.03912
+YF76520,YK,Laurie Downes - 100%,AL 20,2026-12-09,19.6,True,3,expiring,-140.77286,64.04168
+YF76522,YK,Laurie Downes - 100%,AL 22,2026-12-09,19.6,True,3,expiring,-140.77871,64.04487
+1118000,BC,"SPECOGNA, MARINO J I",mcreek7,2026-12-09,74.0,False,3,expiring,-128.09865,55.11652
+56681,NS,,,2026-12-09,247.3,False,3,expiring,-63.16927,44.8073
+YF76526,YK,Laurie Downes - 100%,AL 26,2026-12-09,19.7,True,3,expiring,-140.79042,64.05128
+102028,NU,Bathurst Metals Corp. (100%),T3,2026-12-09,1658.9,True,3,expiring,-108.89962,67.18793
+YF76521,YK,Laurie Downes - 100%,AL 21,2026-12-09,15.8,True,3,expiring,-140.78458,64.04272
+YF76523,YK,Laurie Downes - 100%,AL 23,2026-12-09,18.7,True,3,expiring,-140.79207,64.04577
+MB13723,MB,CBSGeoscience,CGC 136,2026-12-09,210.1,False,3,expiring,-95.26282,50.81615
+MB15344,MB,CBSGeoscience,CGC 137,2026-12-09,253.7,False,3,expiring,-95.29576,50.81247
+1118004,BC,"SPECOGNA, MARINO J I",mcreek11,2026-12-09,18.5,False,3,expiring,-128.09865,55.12277
+1118001,BC,"SPECOGNA, MARINO J I",mcreek8,2026-12-09,37.0,False,3,expiring,-128.08928,55.12694
+1118002,BC,"SPECOGNA, MARINO J I",mvreek9,2026-12-09,37.0,False,3,expiring,-128.0799,55.12694
+1118003,BC,"SPECOGNA, MARINO J I",mcreek10,2026-12-09,37.0,False,3,expiring,-128.07365,55.13319
+1113170,BC,"AKISTER, MICHAEL LEE",Bedrock Falls,2026-12-09,40.1,False,3,expiring,-118.33868,51.72287
+101680,NU,Bathurst Metals Corp. (100%),T2,2026-12-09,1331.3,True,3,expiring,-108.87228,67.21919
+MB13778,MB,CBSGeoscience,CGC 134,2026-12-09,225.2,False,3,expiring,-95.29616,50.824
+MB13775,MB,CBSGeoscience,CGC 131,2026-12-09,157.9,False,3,expiring,-95.27092,50.84269
+MB13779,MB,CBSGeoscience,CGC 135,2026-12-09,200.8,False,3,expiring,-95.27826,50.81676
+MB13722,MB,CBSGeoscience,CGC 133,2026-12-09,180.0,False,3,expiring,-95.26111,50.83274
+MB13780,MB,CBSGeoscience,CGC 132,2026-12-09,199.4,False,3,expiring,-95.2771,50.83304
+MC00014291,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-09,5296.2,False,3,expiring,-102.09605,59.15176
+YF76527,YK,Laurie Downes - 100%,AL 27,2026-12-09,19.6,True,3,expiring,-140.76553,64.04423
+YF76524,YK,Laurie Downes - 100%,AL 24,2026-12-09,19.6,True,3,expiring,-140.78456,64.04808
+YF76530,YK,Laurie Downes - 100%,AL 30,2026-12-09,19.4,True,3,expiring,-140.76403,64.04998
+YF76529,YK,Laurie Downes - 100%,AL 29,2026-12-09,19.6,True,3,expiring,-140.77138,64.04743
+YF76528,YK,Laurie Downes - 100%,AL 28,2026-12-09,19.6,True,3,expiring,-140.7582,64.04678
+1019935,BC,WESTRIKE RESOURCES LTD.,FRENCH DREAM,2026-12-09,100.2,False,3,expiring,-118.36993,51.68119
+1100318,BC,"KRUGER, HAGEN GUSTAV",CADWALLADER DEVILLE,2026-12-10,20.4,False,4,expiring,-122.75451,50.75197
+1118061,BC,1244338 B.C. LTD.,Big Valley Big Fun,2026-12-10,19.4,False,4,expiring,-121.62952,53.22704
+MC00019436,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,1989.9,False,4,expiring,-107.56144,57.47777
+MC00019505,SK,GEM OIL INC.: 100.000%,,2026-12-10,1932.8,False,4,expiring,-101.69287,51.98319
+MC00019496,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,727.4,False,4,expiring,-109.0412,57.32144
+S-101077,SK,Midas Gold Resources Inc.: 100.000%,,2026-12-10,724.8,False,4,expiring,-103.82758,56.21802
+MC00019441,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,733.1,False,4,expiring,-107.52766,57.39414
+MC00019462,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,1468.2,False,4,expiring,-107.50392,57.48138
+MC00019501,SK,GEM OIL INC.: 100.000%,,2026-12-10,762.2,False,4,expiring,-101.62114,52.01251
+511859,BC,"HASLINGER, RICHARD JOSEF, JR.",,2026-12-10,1168.3,False,4,expiring,-124.09221,55.01869
+MC00019498,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,579.5,False,4,expiring,-109.18332,57.30872
+MC00019502,SK,GEM OIL INC.: 100.000%,,2026-12-10,510.8,False,4,expiring,-101.645,52.01249
+MC00019433,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,612.4,False,4,expiring,-107.95755,57.54134
+MC00019434,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,380.3,False,4,expiring,-107.51412,57.43226
+MC00019439,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,476.9,False,4,expiring,-107.44974,57.35232
+MC00019463,SK,Skyharbour Resources Ltd.: 100.000%,,2026-12-10,2522.5,False,4,expiring,-107.96604,57.11416
+MC00019453,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,62.6,False,4,expiring,-107.42616,57.26138
+MC00019457,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,127.7,False,4,expiring,-107.50743,57.4123
+MC00019447,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,1008.5,False,4,expiring,-107.41262,57.27774
+MC00019443,SK,CANALASKA URANIUM LTD.: 100.000%,,2026-12-10,770.6,False,4,expiring,-107.5581,57.39414
+MC00019503,SK,GEM OIL INC.: 100.000%,,2026-12-10,765.9,False,4,expiring,-101.6689,52.01247
+MC00019504,SK,GEM OIL INC.: 100.000%,,2026-12-10,766.1,False,4,expiring,-101.69279,52.01242
+MC00019446,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,529.6,False,4,expiring,-107.9848,57.51045
+MC00019431,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,535.6,False,4,expiring,-107.99149,57.49411
+MC00019474,SK,Skyharbour Resources Ltd.: 100.000%,,2026-12-10,2921.4,False,4,expiring,-108.06272,57.28323
+MC00019472,SK,Skyharbour Resources Ltd.: 100.000%,,2026-12-10,4136.3,False,4,expiring,-108.06272,57.33598
+MC00019492,SK,Paladin Canada Inc.: 100.000%,,2026-12-10,2374.2,False,4,expiring,-109.09538,57.32506
+MC00019499,SK,Debbie Dahrouge: 100.000%,,2026-12-10,4077.8,False,4,expiring,-107.03323,57.45048
+539400,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 5,2026-12-10,445.4,False,4,expiring,-124.10784,54.99161
+MC00019442,SK,Peter Leighton Miles: 100.000%,,2026-12-10,1659.1,False,4,expiring,-107.60207,57.38863
+MC00019445,SK,EAGLE PLAINS RESOURCES LTD.: 100.000%,,2026-12-10,1023.0,False,4,expiring,-107.99148,57.53412
+MC00019506,SK,GEM OIL INC.: 100.000%,,2026-12-10,1018.9,False,4,expiring,-101.66878,52.04884
+769522,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 7,2026-12-10,371.2,False,4,expiring,-124.13284,54.97911
+1105992,BC,PENDRAGON EXPLORATION INC.,Opal tag,2026-12-10,83.7,False,4,expiring,-116.36359,49.64369
+1114546,BC,GRID BATTERY METALS INC.,CP17,2026-12-10,1235.7,False,4,expiring,-125.62044,55.83534
+1114544,BC,GRID BATTERY METALS INC.,CP15,2026-12-11,1817.0,False,5,expiring,-125.58293,55.83951
+1114541,BC,GRID BATTERY METALS INC.,CP12,2026-12-11,1798.5,False,5,expiring,-125.44228,55.83534
+1114542,BC,GRID BATTERY METALS INC.,CP13,2026-12-11,1798.4,False,5,expiring,-125.48603,55.83534
+407971,BC,"DYCK, ROBERT  GORDON",AMY,2026-12-11,50.0,False,5,expiring,-120.794,49.53934
+257273,BC,KLONDIKE SILVER CORP.,,2026-12-11,28.6,False,5,expiring,-117.25779,49.97351
+S-113212,SK,Midas Gold Resources Inc.: 100.000%,,2026-12-11,428.8,False,5,expiring,-103.80249,56.24552
+S-113211,SK,Midas Gold Resources Inc.: 100.000%,,2026-12-11,129.3,False,5,expiring,-103.80303,56.22378
+769542,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 8,2026-12-11,445.4,False,5,expiring,-124.14534,54.99161
+1111669,BC,1244338 B.C. LTD.,ALICE EAST,2026-12-11,19.4,False,5,expiring,-122.06705,53.0812
+1114283,BC,"BRUNET, PATRICK",EG 26,2026-12-11,21.1,False,5,expiring,-120.55435,49.16861
+1114545,BC,GRID BATTERY METALS INC.,CP16,2026-12-11,1600.2,False,5,expiring,-125.60481,55.83534
+1114543,BC,GRID BATTERY METALS INC.,CP14,2026-12-11,1816.3,False,5,expiring,-125.53604,55.84367
+YF86358,YK,Ryan Burke - 100%,FYFE 168,2026-12-12,19.7,True,6,expiring,-135.04818,61.84382
+YF86385,YK,Ryan Burke - 100%,FYFE 195,2026-12-12,19.7,True,6,expiring,-135.0598,61.82406
+YF86381,YK,Ryan Burke - 100%,FYFE 191,2026-12-12,19.7,True,6,expiring,-135.07355,61.81905
+YF86342,YK,Ryan Burke - 100%,FYFE 152,2026-12-12,19.7,True,6,expiring,-135.06565,61.84782
+YF86320,YK,Ryan Burke - 100%,FYFE 130,2026-12-12,19.7,True,6,expiring,-135.11751,61.83928
+YF86388,YK,Ryan Burke - 100%,FYFE 198,2026-12-12,19.7,True,6,expiring,-135.04075,61.82581
+YF86382,YK,Ryan Burke - 100%,FYFE 192,2026-12-12,19.7,True,6,expiring,-135.06138,61.8183
+YF86356,YK,Ryan Burke - 100%,FYFE 166,2026-12-12,19.7,True,6,expiring,-135.05506,61.84132
+YF86351,YK,Ryan Burke - 100%,FYFE 161,2026-12-12,19.7,True,6,expiring,-135.09474,61.83204
+YF86340,YK,Ryan Burke - 100%,FYFE 150,2026-12-12,19.7,True,6,expiring,-135.07253,61.84531
+YF86384,YK,Ryan Burke - 100%,FYFE 194,2026-12-12,19.7,True,6,expiring,-135.0545,61.8208
+YF86330,YK,Ryan Burke - 100%,FYFE 140,2026-12-12,19.7,True,6,expiring,-135.06937,61.85682
+YF86361,YK,Ryan Burke - 100%,FYFE 171,2026-12-12,19.7,True,6,expiring,-135.04659,61.84956
+YF86345,YK,Ryan Burke - 100%,FYFE 155,2026-12-12,19.7,True,6,expiring,-135.06407,61.85356
+YF86352,YK,Ryan Burke - 100%,FYFE 162,2026-12-12,19.7,True,6,expiring,-135.08256,61.8313
+YF86331,YK,Ryan Burke - 100%,FYFE 141,2026-12-12,19.7,True,6,expiring,-135.07467,61.86006
+YF86359,YK,Ryan Burke - 100%,FYFE 169,2026-12-12,19.7,True,6,expiring,-135.05348,61.84706
+YF86391,YK,Ryan Burke - 100%,FYFE 201,2026-12-12,19.7,True,6,expiring,-135.03917,61.83156
+YF86338,YK,Ryan Burke - 100%,FYFE 148,2026-12-12,19.7,True,6,expiring,-135.09316,61.8378
+MC00015079,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-12-12,1049.8,False,6,expiring,-108.5526,59.7347
+MC00015083,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-12-12,532.2,False,6,expiring,-108.62144,59.7019
+MC00008479,SK,Trident Resources Corp.: 100.000%,,2026-12-12,541.7,False,6,expiring,-104.84962,55.51855
+YF86323,YK,Ryan Burke - 100%,FYFE 133,2026-12-12,18.5,True,6,expiring,-135.11603,61.84342
+YF86327,YK,Ryan Burke - 100%,FYFE 137,2026-12-12,8.6,True,6,expiring,-135.08597,61.85602
+769582,BC,"HASLINGER, RICHARD JOSEF, JR.",WILDCAT 10,2026-12-12,445.5,False,6,expiring,-124.16721,54.9812
+YF86348,YK,Ryan Burke - 100%,FYFE 158,2026-12-12,19.7,True,6,expiring,-135.0963,61.82629
+MC00015082,SK,102134984 Saskatchewan Ltd.: 100.000%,,2026-12-12,3016.9,False,6,expiring,-108.69875,59.63836
+MC00008478,SK,Trident Resources Corp.: 100.000%,,2026-12-12,393.7,False,6,expiring,-104.87868,55.47492
+033703M,NL,85893 Newfoundland & Labrador Inc.,,2026-12-12,439.6,False,6,expiring,-56.54297,52.53567
+YF86325,YK,Ryan Burke - 100%,F FYFE 135,2026-12-12,2.8,True,6,expiring,-135.10952,61.84526
+033704M,NL,85893 Newfoundland & Labrador Inc.,,2026-12-12,292.7,False,6,expiring,-56.51354,52.53114
+YF86333,YK,Ryan Burke - 100%,FYFE 143,2026-12-12,19.7,True,6,expiring,-135.06779,61.86257
+381319,BC,"BARRY, ANTHONY JOSEPH",,2026-12-12,88.6,False,6,expiring,-121.15228,52.94211
+1086614,BC,"HASLINGER, RICHARD JOSEF, JR.",Wildcat 17.1,2026-12-12,222.8,False,6,expiring,-124.10159,54.97495
+1086611,BC,"HASLINGER, RICHARD JOSEF, JR.",Wildcat 3.1,2026-12-12,111.2,False,6,expiring,-124.12034,55.02703
+MC00008480,SK,Trident Resources Corp.: 100.000%,,2026-12-12,713.4,False,6,expiring,-104.84642,55.54394
+YF86329,YK,Ryan Burke - 100%,FYFE 139,2026-12-12,19.3,True,6,expiring,-135.08152,61.85794
+YF86324,YK,Ryan Burke - 100%,FYFE 134,2026-12-12,16.1,True,6,expiring,-135.10385,61.84267
+YF86380,YK,Ryan Burke - 100%,FYFE 190,2026-12-12,19.7,True,6,expiring,-135.06825,61.8158
+YF86354,YK,Ryan Burke - 100%,FYFE 164,2026-12-12,19.7,True,6,expiring,-135.06193,61.83881
+YF86326,YK,Ryan Burke - 100%,FYFE 136,2026-12-12,19.7,True,6,expiring,-135.08313,61.85181
+YF86389,YK,Ryan Burke - 100%,FYFE 199,2026-12-12,19.7,True,6,expiring,-135.04605,61.82906
+YF86392,YK,Ryan Burke - 100%,FYFE 202,2026-12-12,19.7,True,6,expiring,-135.027,61.83082
+MC00008471,SK,SKRR Exploration Inc.: 100.000%,,2026-12-12,239.7,False,6,expiring,-104.93362,55.57853
+MC00008481,SK,Trident Resources Corp.: 100.000%,,2026-12-12,253.5,False,6,expiring,-104.88523,55.49128
+MC00008470,SK,SKRR Exploration Inc.: 100.000%,,2026-12-12,63.8,False,6,expiring,-104.93042,55.59127
+YF86393,YK,Ryan Burke - 100%,FYFE 203,2026-12-12,19.7,True,6,expiring,-135.03229,61.83406
+YF86386,YK,Ryan Burke - 100%,FYFE 196,2026-12-12,19.7,True,6,expiring,-135.04763,61.82331
+YF86394,YK,Ryan Burke - 100%,FYFE 204,2026-12-12,19.7,True,6,expiring,-135.02012,61.83332
+YF86337,YK,Ryan Burke - 100%,FYFE 147,2026-12-12,19.7,True,6,expiring,-135.10534,61.83854
+YF86347,YK,Ryan Burke - 100%,FYFE 157,2026-12-12,19.7,True,6,expiring,-135.05719,61.85607
+YF86378,YK,Ryan Burke - 100%,FYFE 188,2026-12-12,19.7,True,6,expiring,-135.07512,61.8133
+YF86357,YK,Ryan Burke - 100%,FYFE 167,2026-12-12,19.7,True,6,expiring,-135.06035,61.84456
+YF86390,YK,Ryan Burke - 100%,FYFE 200,2026-12-12,19.7,True,6,expiring,-135.03388,61.82832
+YF86379,YK,Ryan Burke - 100%,FYFE 189,2026-12-12,19.7,True,6,expiring,-135.08042,61.81655
+1086615,BC,"HASLINGER, RICHARD JOSEF, JR.",Wildcat 1.1,2026-12-12,537.9,False,6,expiring,-124.13284,55.01036
+YF86335,YK,Ryan Burke - 100%,FYFE 145,2026-12-12,19.7,True,6,expiring,-135.11221,61.83604
+YF86387,YK,Ryan Burke - 100%,FYFE 197,2026-12-12,19.7,True,6,expiring,-135.05292,61.82656
+YF86355,YK,Ryan Burke - 100%,FYFE 165,2026-12-12,19.7,True,6,expiring,-135.06723,61.84206
+YF86349,YK,Ryan Burke - 100%,FYFE 159,2026-12-12,19.7,True,6,expiring,-135.1016,61.82954
+YF86336,YK,Ryan Burke - 100%,FYFE 146,2026-12-12,19.7,True,6,expiring,-135.10003,61.83529
+YF86353,YK,Ryan Burke - 100%,FYFE 163,2026-12-12,19.7,True,6,expiring,-135.08786,61.83455
+YF86328,YK,Ryan Burke - 100%,FYFE 138,2026-12-12,19.7,True,6,expiring,-135.07625,61.85431
+YF86334,YK,Ryan Burke - 100%,FYFE 144,2026-12-12,19.7,True,6,expiring,-135.10691,61.83279
+YF86395,YK,Ryan Burke - 100%,FYFE 205,2026-12-12,19.7,True,6,expiring,-135.02542,61.83656
+YF86360,YK,Ryan Burke - 100%,FYFE 170,2026-12-12,19.7,True,6,expiring,-135.0413,61.84632
+YF86321,YK,Ryan Burke - 100%,FYFE 131,2026-12-12,19.7,True,6,expiring,-135.12282,61.84253
+YF86341,YK,Ryan Burke - 100%,FYFE 151,2026-12-12,19.7,True,6,expiring,-135.07783,61.84856
+YF86383,YK,Ryan Burke - 100%,FYFE 193,2026-12-12,19.7,True,6,expiring,-135.06667,61.82156
+YF86332,YK,Ryan Burke - 100%,FYFE 142,2026-12-12,19.7,True,6,expiring,-135.06249,61.85932
+YF86346,YK,Ryan Burke - 100%,FYFE 156,2026-12-12,19.7,True,6,expiring,-135.05189,61.85282
+YF86350,YK,Ryan Burke - 100%,FYFE 160,2026-12-12,19.7,True,6,expiring,-135.08943,61.8288
+YF86344,YK,Ryan Burke - 100%,FYFE 154,2026-12-12,19.7,True,6,expiring,-135.05877,61.85031
+YF86343,YK,Ryan Burke - 100%,FYFE 153,2026-12-12,19.7,True,6,expiring,-135.07095,61.85106
+YF86339,YK,Ryan Burke - 100%,FYFE 149,2026-12-12,19.7,True,6,expiring,-135.09846,61.84104
+YF86322,YK,Ryan Burke - 100%,FYFE 132,2026-12-12,19.7,True,6,expiring,-135.11064,61.84179
+1111965,BC,"MARUCA, SEAN PAUL",Back To MacD,2026-12-12,21.4,False,6,expiring,-123.73569,48.51438
+1040493,BC,"SCHNEIDER, RONALD GORDON",PINKEE,2026-12-12,21.1,False,6,expiring,-119.98558,49.17696
+1128203,BC,"BOUCHARD, DANIEL",whiskey,2026-12-12,19.8,False,6,expiring,-122.27329,52.2395
+1118106,BC,"HOFFMAN, OWEN DONALD",Permit Area 1,2026-12-13,170.6,False,7,expiring,-125.67039,54.12282
+MC00017606,SK,92 Energy Canada Limited: 100.000%,,2026-12-13,5052.9,False,7,expiring,-104.79452,56.93646
+MC00017618,SK,92 Energy Canada Limited: 100.000%,,2026-12-13,404.4,False,7,expiring,-104.88835,56.85461
+MC00017621,SK,92 Energy Canada Limited: 100.000%,,2026-12-13,611.0,False,7,expiring,-104.67378,57.01106
+1073271,BC,"BOT, JOHN CHRISOSTOM",LAYC,2026-12-13,17.8,False,7,expiring,-125.94866,56.54777
+1113522,BC,1244338 B.C. LTD.,,2026-12-13,38.8,False,7,expiring,-121.97955,53.11662
+233436,BC,"LAMB, IRIS CHRISTINE",WHOP,2026-12-13,25.0,False,7,expiring,-117.05744,49.27732
+1113523,BC,1244338 B.C. LTD.,,2026-12-13,19.4,False,7,expiring,-121.9733,53.12287
