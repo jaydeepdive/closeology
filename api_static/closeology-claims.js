@@ -72,6 +72,25 @@
   }
 
   /** Full record for one claim, or null if it isn't an active claim today. */
+  // Same parser as the API build (build_api.split_holders): "A (60%), B (40%)" ->
+  // [["A","B"],["60","40"]]; anything it can't parse fully -> [[holder],[""]].
+  var HOLDER_RE = /\s*([^;\/]+?)\s*(?:[-\u2013]\s*)?\(?\s*(\d{1,3}(?:[.,]\d+)?)\s*%\s*\)?\s*(?:[;,\/]\s*|$)/g;
+  function splitHolders(s) {
+    s = String(s || "").trim();
+    if (!s) return [[], []];
+    var names = [], pcts = [], pos = 0, m;
+    HOLDER_RE.lastIndex = 0;
+    while ((m = HOLDER_RE.exec(s)) !== null) {
+      if (m.index !== pos || m[0] === "") return [[s], [""]];
+      names.push(m[1].replace(/^[\s,;-]+|[\s,;-]+$/g, ""));
+      pcts.push(String(parseFloat(m[2].replace(",", "."))));
+      pos = HOLDER_RE.lastIndex;
+      if (pos >= s.length) break;
+    }
+    if (pos !== s.length || !names.length || names.some(function (n) { return !n; })) return [[s], [""]];
+    return [names, pcts];
+  }
+
   function getClaim(jurisdiction, id) {
     var jur = String(jurisdiction).toUpperCase(), cid = String(id).trim();
     return getJurisdictions().then(function (J) {
@@ -89,7 +108,8 @@
           tile: Math.floor(r.lon / TILE_DEG) + "_" + Math.floor(r.lat / TILE_DEG),
           record_url: recordUrl(j, cid),
           status: r.status || "", tenure_type: r.tenure_type || "",
-          holder_names: r.holder_names || "", holder_pct: r.holder_pct || "",
+          holder_names: splitHolders(r.holder || "")[0].join(";"),
+          holder_pct: splitHolders(r.holder || "")[1].join(";").replace(/^;+$/, ""),
           holder_id: r.holder_id || "", data_date: j.data_date || ""
         };
       });

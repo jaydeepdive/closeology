@@ -108,8 +108,11 @@ FIELDS = [
     ("data_date", "date", "Date this jurisdiction's data was downloaded from its registry (older than the build date when the source was down)."),
 ]
 
+# holder_names / holder_pct are NOT stored in the lookup shards (they are derived from
+# holder with the same parser — closeology-claims.js getClaim() returns them); this keeps
+# the ~875k-record lookup inside the GitHub Pages size budget.
 LOOKUP_KEYS = ("holder", "name", "issued", "expiry", "area_ha", "lon", "lat", "bbox",
-               "status", "tenure_type", "holder_names", "holder_pct", "holder_id")
+               "status", "tenure_type", "holder_id")
 MAX_SITE_BYTES = 960 * 1000 * 1000           # GitHub Pages hard cap is 1 GB per site
 
 # terse GeoJSON-tile keys -> API field names (claimtiles keep short keys for size)
@@ -598,7 +601,8 @@ def build(site_dir="site", static_dir="api_static"):
                 "url": API_URL + "claim/{jurisdiction_lower}/{shard}.json",
                 "shard": "fnv1a32(utf8(id)) % lookup_shards  (lookup_shards per jurisdiction in jurisdictions.json)",
                 "returns": "object keyed by claim id -> {holder, name, issued, expiry, area_ha, lon, lat, bbox, "
-                           "status, tenure_type, holder_names, holder_pct, holder_id}; "
+                           "status, tenure_type, holder_id}; holder_names / holder_pct are in the bulk CSV "
+                           "and are returned by closeology-claims.js getClaim() (parsed from holder). "
                            "empty fields omitted. jurisdiction = the path; tile = floor(lon/0.5)_floor(lat/0.5); "
                            "record_url = jurisdictions.json record_url_template with {id}. "
                            "closeology-claims.js getClaim() returns the full record.",
