@@ -29,8 +29,23 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -y -q mdbtools tippecanoe   # tippecanoe: claims API vector tiles
       - name: Python deps
         run: pip install -r requirements.txt
+      - name: Restore last-good province inputs
+        # If a provincial data portal is down, build_all rebuilds that province from
+        # the last copy that downloaded cleanly instead of dropping it from the site.
+        uses: actions/cache/restore@v4
+        with:
+          path: data/_lastgood
+          key: lastgood-${{ github.run_id }}
+          restore-keys: lastgood-
       - name: Rebuild all Canadian jurisdictions
         run: PYTHONPATH=src python src/build_all.py
+      - name: Save last-good province inputs
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: data/_lastgood
+          key: lastgood-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Commit refreshed site
         run: |
           git config user.name "closeology-bot"
