@@ -32,10 +32,12 @@ _SYM.update({"PGE": "Platinum", "PGM": "Platinum", "REE": "Rare earths",
 # CIRNAC config for the shared arcgis fetch_claims()
 _CLAIM_CFG = {"slug": "nu",
               "claims": {"url": CLAIMS,
-                         "fields": "CLAIM_NUM,CLAIM_NAME,OWNERS,STAKING_DT,ANNIV_DT,CLAIM_STAT",
+                         "fields": "CLAIM_NUM,CLAIM_NAME,OWNERS,ISSUE_DATE,STAKING_DT,ANNIV_DT,CLAIM_STAT",
                          "id": "CLAIM_NUM", "name": "CLAIM_NAME", "owner": "OWNERS",
-                         "issue": "STAKING_DT", "expiry": "ANNIV_DT",
-                         "where": "CLAIM_STAT IN ('ACTIVE','LEASED','REINSTATED')"}}
+                         # ISSUE_DATE is published for every claim; STAKING_DT only for ~22%
+                         "issue": "ISSUE_DATE", "expiry": "ANNIV_DT", "status": "CLAIM_STAT",
+                         # SUSPENDED claims are still recorded/held ground (status says so)
+                         "where": "CLAIM_STAT IN ('ACTIVE','LEASED','REINSTATED','SUSPENDED')"}}
 
 
 def _commodities(raw):

@@ -300,9 +300,10 @@ def main():
         # Tile EVERY province that fetched claims — claim tiles need only
         # claims.parquet, not the lead pipeline — so a region whose lead build
         # failed (e.g. ab/nb) still shows correct boundaries, not stale tiles.
-        _tile_slugs = [r["slug"] for r in REGIONS_SITE
-                       if os.path.exists(os.path.join("data", r["slug"], "claims.parquet"))]
-        claim_tiles.build(_tile_slugs, "site")
+        # every claim jurisdiction: one whose download failed keeps its LAST GOOD
+        # claims (flagged stale in claimtiles/index.json -> API jurisdictions.json)
+        _tile_slugs = [r["slug"] for r in REGIONS_SITE if not r.get("info")]
+        claim_tiles.build(_tile_slugs, "site", stale=STALE, today=TODAY)
     except Exception as e:
         print("[build_all] claim tiles skipped:", str(e)[:160])
     # Claim watch: expiring-soon (from today's good-to dates) + recently-dropped

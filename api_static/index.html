@@ -97,7 +97,8 @@ th{color:var(--mut);font-weight:600;font-size:.82rem;text-transform:uppercase;le
 
 <h2 id="lookup">Look up a claim</h2>
 <pre><code>const claim = await CloseologyClaims.getClaim("YT", "YC88074");
-// { id, jurisdiction, holder, name, issued, expiry, area_ha, lon, lat, bbox, tile, record_url }
+// { id, jurisdiction, holder, name, issued, expiry, area_ha, lon, lat, bbox, tile, record_url,
+//   status, tenure_type, holder_names, holder_pct, holder_id }
 // null if it isn't an active claim today</code></pre>
 <p>Without the helper: claims are split into small files per jurisdiction. Fetch <code>api/v1/claim/{jurisdiction}/{shard}.json</code>, where <code>shard = fnv1a32(id) % lookup_shards</code> (32-bit FNV-1a over the UTF-8 bytes of the claim number; <code>lookup_shards</code> is in <code>jurisdictions.json</code>). The file is an object keyed by claim number.</p>
 
@@ -107,15 +108,17 @@ th{color:var(--mut);font-weight:600;font-size:.82rem;text-transform:uppercase;le
 
 <h2 id="bulk">Bulk download</h2>
 <p>One gzipped CSV per jurisdiction, with every active claim, all fields, its centre point and bounding box. Ideal for loading into a database or search index.</p>
-<div class="tw"><table id="bulk-table"><thead><tr><th>Jurisdiction</th><th>Claims</th><th>File</th></tr></thead><tbody></tbody></table></div>
-<p class="mut">Columns: <code>id, jurisdiction, holder, name, issued, expiry, area_ha, lon, lat, min_lon, min_lat, max_lon, max_lat, tile, record_url</code></p>
+<div class="tw"><table id="bulk-table"><thead><tr><th>Jurisdiction</th><th>Claims</th><th>Data date</th><th>File</th></tr></thead><tbody></tbody></table></div>
+<p class="mut">Columns: <code>id, jurisdiction, holder, name, issued, expiry, area_ha, lon, lat, min_lon, min_lat, max_lon, max_lat, tile, record_url, status, tenure_type, holder_names, holder_pct, holder_id, data_date</code>. New columns are only ever added at the end.</p>
+<h3 id="changes">Daily change file</h3>
+<p>Instead of comparing every row each night, fetch <code>api/v1/changes/latest.csv.gz</code>: claims <b>added</b>, <b>removed</b> or <b>changed</b> since the previous build, with columns <code>change, jurisdiction, id, field, old, new</code> (fields compared: holder, name, issued, expiry, status, tenure_type, holder_id). <code>api/v1/changes/index.json</code> lists the last 14 days as <code>changes/&lt;date&gt;.csv.gz</code> with per-jurisdiction counts. A stale jurisdiction (see below) reports no changes that day.</p>
 
 <h2 id="fields">Fields</h2>
 <div class="tw"><table id="field-table"><thead><tr><th>Field</th><th>Type</th><th>Meaning</th></tr></thead><tbody></tbody></table></div>
 
 <h3>What each jurisdiction publishes</h3>
 <p>We pass through what each registry makes public. Some publish less than others; blank fields mean the source doesn't release them, not that the claim lacks them.</p>
-<div class="tw"><table id="cov-table"><thead><tr><th>Jurisdiction</th><th>Claims</th><th>Holder</th><th>Name</th><th>Issued</th><th>Expiry</th><th>Date type</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+<div class="tw"><table id="cov-table"><thead><tr><th>Jurisdiction</th><th>Claims</th><th>Holder</th><th>Holder ID</th><th>Name</th><th>Issued</th><th>Expiry</th><th>Status</th><th>Date type</th><th>Source</th></tr></thead><tbody></tbody></table></div>
 <div class="note" id="cov-notes"></div>
 
 <h2 id="formats">Raw formats &amp; endpoints</h2>
@@ -124,7 +127,8 @@ th{color:var(--mut);font-weight:600;font-size:.82rem;text-transform:uppercase;le
 <thead><tr><th>Endpoint</th><th>What it is</th></tr></thead>
 <tbody>
 <tr><td><code>api/v1/index.json</code></td><td>Manifest: endpoints, field schema, counts, build date.</td></tr>
-<tr><td><code>api/v1/jurisdictions.json</code></td><td>Per jurisdiction: claim count, bounding box, source registry, field coverage, lookup shard count, official-record URL template.</td></tr>
+<tr><td><code>api/v1/jurisdictions.json</code></td><td>Per jurisdiction: claim count, <code>build_date</code>, <code>data_date</code>, <code>stale</code> + <code>stale_reason</code>, bounding box, source registry and licence, field coverage, lookup shard count, official-record URL template.</td></tr>
+<tr><td><code>api/v1/changes/latest.csv.gz</code><br><code>api/v1/changes/index.json</code></td><td>Claims added / removed / changed since the previous build (see <a href="#changes">Daily change file</a>).</td></tr>
 <tr><td><code>api/v1/claims.pmtiles</code></td><td>Vector tiles (<a href="https://docs.protomaps.com/pmtiles/">PMTiles</a> v3, Mapbox Vector Tile format). Layer <code>claims</code>: every claim polygon, zooms 9–11 (overzoom beyond). Layer <code>coverage</code>: one point per ~5 km cell with staked ground, zooms 0–8, property <code>n</code> = claims in the cell. Works with MapLibre, OpenLayers (ol-pmtiles), Leaflet (protomaps-leaflet), deck.gl, and QGIS / GDAL.</td></tr>
 <tr><td><code>api/v1/claims.style.json</code></td><td>Ready-made MapLibre source + layer definitions for the vector tiles.</td></tr>
 <tr><td><code>claimtiles/index.json</code><br><code>claimtiles/{ix}_{iy}.geojson</code></td><td>GeoJSON tiles on a 0.5° grid: <code>ix = floor(lon / 0.5)</code>, <code>iy = floor(lat / 0.5)</code>. Full-precision polygons (~1 m). Only keys in <code>index.json</code> exist. A claim crossing a tile edge appears in each tile it touches. Short property keys: <code>c</code> id, <code>j</code> jurisdiction, <code>o</code> holder, <code>n</code> name, <code>i</code> issued, <code>e</code> expiry, <code>a</code> area_ha.</td></tr>
@@ -136,6 +140,7 @@ th{color:var(--mut);font-weight:600;font-size:.82rem;text-transform:uppercase;le
 
 <h2 id="terms">Updates, stability &amp; attribution</h2>
 <p><b>Updates.</b> Rebuilt once a day from each jurisdiction's public registry. A claim that lapses disappears from the next build. Check <code>generated</code> in <code>index.json</code> for the build date.</p>
+<p><b>When a registry is down.</b> A jurisdiction never disappears because its source failed: it keeps its last good data, <code>stale</code> is <code>true</code> in <code>jurisdictions.json</code>, <code>stale_reason</code> says why and <code>data_date</code> (also a CSV column) says how old the data is. A jurisdiction that comes back with less than half its last claim count is treated as a failed download in the same way. So a drop in <code>claims</code> with <code>stale: false</code> is a real change at the registry.</p>
 <p><b>Stability.</b> Everything under <code>/api/v1/</code> plus the <code>claimtiles</code> keys above is a stable contract. New fields may be added; existing ones won't be renamed or change meaning without a new version (<code>/api/v2/</code>).</p>
 <p><b>Attribution.</b> Please credit "Claims: Canadian mineral tenure registries via Closeology". The underlying records belong to each province and territory; see <code>jurisdictions.json</code> for each source.</p>
 <div class="note"><b>Verify before you stake or transact.</b> This is a convenience copy of public registry data and can lag the registry by up to a day. Always confirm a claim's status in the official registry.</div>
@@ -162,11 +167,11 @@ Promise.all([fetch("v1/index.json").then(r => r.json()), fetch("v1/jurisdictions
   const kind = { anniversary: "Anniversary", good_to: "Good-to", term_end: "Term end" };
   document.querySelector("#cov-table tbody").innerHTML = J.jurisdictions.map(j =>
     `<tr><td>${esc(j.name)} <span class="mut">${j.code}</span></td><td class="cov">${j.claims.toLocaleString()}</td>` +
-    `<td>${pct(j.field_coverage.holder)}</td><td>${pct(j.field_coverage.name)}</td><td>${pct(j.field_coverage.issued)}</td>` +
-    `<td>${pct(j.field_coverage.expiry)}</td><td>${kind[j.expiry_kind] || ""}</td>` +
+    `<td>${pct(j.field_coverage.holder)}</td><td>${pct(j.field_coverage.holder_id || 0)}</td><td>${pct(j.field_coverage.name)}</td><td>${pct(j.field_coverage.issued)}</td>` +
+    `<td>${pct(j.field_coverage.expiry)}</td><td>${pct(j.field_coverage.status || 0)}</td><td>${kind[j.expiry_kind] || ""}</td>` +
     `<td><a href="${esc(j.source_url)}">${esc(j.source)}</a></td></tr>`).join("");
   document.querySelector("#bulk-table tbody").innerHTML = J.jurisdictions.map(j =>
-    `<tr><td>${esc(j.name)}</td><td class="cov">${j.claims.toLocaleString()}</td><td><a href="${esc(j.bulk_csv)}">${j.code.toLowerCase()}.csv.gz</a></td></tr>`).join("");
+    `<tr><td>${esc(j.name)}</td><td class="cov">${j.claims.toLocaleString()}</td><td>${esc(j.data_date || "")}${j.stale ? ' <span class="cov part" title="' + esc(j.stale_reason) + '">stale</span>' : ''}</td><td><a href="${esc(j.bulk_csv)}">${j.code.toLowerCase()}.csv.gz</a></td></tr>`).join("");
   const notes = J.jurisdictions.filter(j => j.note).map(j => `<b>${esc(j.name)}:</b> ${esc(j.note)}`);
   const cn = document.getElementById("cov-notes");
   if (notes.length) cn.innerHTML = notes.join("<br>"); else cn.remove();

@@ -87,7 +87,10 @@
           issued: r.issued || "", expiry: r.expiry || "",
           area_ha: r.area_ha == null ? null : r.area_ha, lon: r.lon, lat: r.lat, bbox: r.bbox || null,
           tile: Math.floor(r.lon / TILE_DEG) + "_" + Math.floor(r.lat / TILE_DEG),
-          record_url: recordUrl(j, cid)
+          record_url: recordUrl(j, cid),
+          status: r.status || "", tenure_type: r.tenure_type || "",
+          holder_names: r.holder_names || "", holder_pct: r.holder_pct || "",
+          holder_id: r.holder_id || "", data_date: j.data_date || ""
         };
       });
     });

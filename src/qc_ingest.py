@@ -326,54 +326,116 @@ def _wfs_shapezip(bbox, count=50000):
 _WFS_CAP = 50000
 
 
+# GESTIM's weekly public export of ACTIVE mining titles (shapefile in a zip). The
+# SIGEOM WFS layer we used before (SGM:Actifs) was removed in Nov 2026, which left
+# Quebec without claims; this file is the ministry's own digital product and adds
+# holder client numbers, % interest, title status and title type.
+# Terms: the GESTIM digital-data user agreement allows redistribution of derived
+# products with the source referenced (see the agreement shipped in the zip).
+TITRES_ACTIFS_ZIP = ("https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/"
+                     "Province_shape/TITRES_ACTIFS_ACTIVE_TITLES.zip")
+QC_AGREEMENT_URL = ("https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/"
+                    "USER_GUIDE_NUM_PROD.pdf")
+# GESTIM title-type codes (TER_CODE), from the GESTIM digital-products user guide;
+# codes not in the guide (e.g. AMO) are passed through as-is
+QC_TENURE = {"CDC": "Map-designated claim", "CL": "Staked claim", "CLD": "Designated claim (LSM 1988)",
+             "BM": "Mining lease", "CM": "Mining concession", "BEP": "Particular mining lease",
+             "BEX": "Exclusive lease to mine surface mineral substances",
+             "BNE": "Non-exclusive lease to mine surface mineral substances",
+             "ASB": "Authorization without lease", "PEM": "Exploration permit"}
+
+
+def _fmt_pct(v):
+    try:
+        f = float(v)
+        return f"{f:g}"
+    except Exception:
+        return ""
+
+
 def fetch_claims():
-    """Download ALL active Quebec mining titles (GESTIM 'Actifs') via an adaptive
-    bbox quadtree over the SHAPE-ZIP WFS, giving Quebec the same complete claim
-    fabric as the ArcGIS-served provinces (no occurrence/drill gating)."""
+    """Download ALL active Quebec mining titles from GESTIM's TITRES_ACTIFS export.
+    One output row per title (multi-polygon titles are merged; a title with several
+    holders arrives as one row per holder and is collapsed)."""
+    import tempfile
+    import pyogrio
+    from shapely.ops import unary_union
     os.makedirs("data/qc", exist_ok=True)
-    frames, seen = [], set()
-    stats = {"req": 0}
+    tmpd = tempfile.mkdtemp(prefix="qc_titres_")
+    zp = os.path.join(tmpd, "titres.zip")
+    with requests.get(TITRES_ACTIFS_ZIP, headers=UA, timeout=600, stream=True) as r:
+        r.raise_for_status()
+        with open(zp, "wb") as fh:
+            for chunk in r.iter_content(1 << 20):
+                fh.write(chunk)
+    with open(zp, "rb") as fh:
+        if fh.read(2) != b"PK":
+            raise RuntimeError("GESTIM TITRES_ACTIFS download is not a zip (site down?)")
+    with zipfile.ZipFile(zp) as z:
+        shp = [n for n in z.namelist() if n.upper().endswith(".SHP")][0]
+        base = shp[:-4]
+        for ext in (".shp", ".shx", ".dbf", ".prj", ".cpg"):
+            for n in z.namelist():
+                if n.lower() == (base + ext).lower():
+                    z.extract(n, tmpd)
+    cols = ["POL_NO_SEQ", "TER_CODE", "TIT_NO", "STI_DES_AN", "TIT_DAT_EM", "TIT_DAT_EX",
+            "TIT_SUPRF", "DET_POURC", "DET_NO", "DET_NOM", "REN_TRAI"]
+    g = pyogrio.read_dataframe(os.path.join(tmpd, shp), columns=cols)
+    try:
+        import shutil
+        shutil.rmtree(tmpd, ignore_errors=True)
+    except Exception:
+        pass
+    if g.crs is None:
+        g = g.set_crs("EPSG:4269")
+    g = g.to_crs("EPSG:4326")
+    g = g[g.geometry.notna() & ~g.geometry.is_empty]
+    if len(g) < 50000:
+        raise RuntimeError(f"GESTIM TITRES_ACTIFS has only {len(g)} rows — refusing a partial file")
 
-    def _tile(bbox, depth):
-        stats["req"] += 1
+    def _d(v):
         try:
-            g = _wfs_shapezip(bbox)
-        except Exception as e:
-            print(f"[qc] tile {tuple(round(v,2) for v in bbox)} failed d{depth}: {str(e)[:60]}")
-            return
-        n = len(g)
-        if n >= _WFS_CAP and depth < 7:
-            lo0, la0, lo1, la1 = bbox
-            mlo, mla = (lo0 + lo1) / 2.0, (la0 + la1) / 2.0
-            for q in ((lo0, la0, mlo, mla), (mlo, la0, lo1, mla),
-                      (lo0, mla, mlo, la1), (mlo, mla, lo1, la1)):
-                _tile(q, depth + 1)
-            return
-        if n and "NO_TITRE" in g.columns:
-            g = g[~g["NO_TITRE"].astype(str).isin(seen)]
-            seen.update(g["NO_TITRE"].dropna().astype(str).tolist())
-            if len(g):
-                frames.append(g)
-
-    _tile((-80.0, 44.8, -56.5, 62.8), 0)      # Quebec claim extent
-    print(f"[qc] claims quadtree: {stats['req']} WFS tiles, {len(seen)} titles")
-
-    cols = {"TENURE_NUMBER_ID": [], "OWNER_NAME": [], "CLAIM_NAME": [],
-            "ISSUE_DATE": [], "GOOD_TO_DATE": []}
-    if not frames:
-        print("[qc] WARNING: no claims fetched")
-        gpd.GeoDataFrame(cols, geometry=[], crs="EPSG:4326").to_parquet("data/qc/claims.parquet")
-        return
-    allg = gpd.GeoDataFrame(pd.concat(frames, ignore_index=True), crs="EPSG:4326")
-    allg = allg[allg.geometry.notna() & ~allg.geometry.is_empty]
-    out = gpd.GeoDataFrame({
-        "TENURE_NUMBER_ID": allg.get("NO_TITRE", pd.Series([""] * len(allg))).astype(str).values,
-        "OWNER_NAME": allg.get("TITULAIRE", pd.Series([""] * len(allg))).astype(str).values,
-        "CLAIM_NAME": "", "ISSUE_DATE": "", "GOOD_TO_DATE": "",
-    }, geometry=allg.geometry.values, crs="EPSG:4326")
+            return "" if pd.isna(v) else pd.Timestamp(v).strftime("%Y-%m-%d")
+        except Exception:
+            return ""
+    g["_key"] = g["TER_CODE"].astype(str) + "|" + g["TIT_NO"].astype(str)
+    # holders: one row per (title, holder), largest share first
+    h = (g.drop_duplicates(subset=["_key", "DET_NO"])
+          .sort_values(["_key", "DET_POURC"], ascending=[True, False]))
+    h["_nm"] = h["DET_NOM"].fillna("").astype(str).str.strip()
+    h["_id"] = h["DET_NO"].map(lambda x: str(int(x)) if pd.notna(x) else "")
+    h["_pc"] = h["DET_POURC"].map(_fmt_pct)
+    hagg = h.groupby("_key", sort=False).agg(nm=("_nm", list), id=("_id", list), pc=("_pc", list))
+    # geometry: distinct polygons per title, merged only where a title has several
+    p = g.drop_duplicates(subset=["_key", "POL_NO_SEQ"])
+    first = g.drop_duplicates(subset=["_key"]).set_index("_key")
+    multi = p["_key"].value_counts()
+    multi = set(multi[multi > 1].index)
+    geoms = dict(zip(p.loc[~p["_key"].isin(multi), "_key"], p.loc[~p["_key"].isin(multi)].geometry.values))
+    for k, grp in p[p["_key"].isin(multi)].groupby("_key"):
+        geoms[k] = unary_union(list(grp.geometry.values))
+    rows = []
+    for key, f in first.iterrows():
+        ter, tit = key.split("|", 1)
+        a = hagg.loc[key]
+        names, ids, pcts = a["nm"], a["id"], a["pc"]
+        # same holder format the old WFS feed used ("Name 100%"), all holders listed
+        holder = "; ".join(f"{n} {q}%" if q else n for n, q in zip(names, pcts))
+        status = str(f["STI_DES_AN"] or "").strip()
+        if str(f.get("REN_TRAI") or "").strip().lower() == "oui" and status == "Active":
+            status = "Active (renewal being processed)"
+        rows.append({
+            "TENURE_NUMBER_ID": f"{ter}-{tit}",        # e.g. CDC-2845746 — same ids as before
+            "OWNER_NAME": holder, "CLAIM_NAME": "",
+            "ISSUE_DATE": _d(f["TIT_DAT_EM"]), "GOOD_TO_DATE": _d(f["TIT_DAT_EX"]),
+            "AREA_HA": float(f["TIT_SUPRF"]) if pd.notna(f["TIT_SUPRF"]) else None,
+            "HOLDER_ID": ";".join(ids), "HOLDER_PCT": ";".join(pcts),
+            "STATUS": status, "TENURE_TYPE": QC_TENURE.get(ter, ter),
+            "geometry": geoms[key]})
+    out = gpd.GeoDataFrame(rows, geometry="geometry", crs="EPSG:4326")
     out.to_parquet("data/qc/claims.parquet")
-    print(f"[qc] claims {len(out)} (full province)")
-
+    print(f"[qc] claims {len(out)} active titles from GESTIM TITRES_ACTIFS "
+          f"({(out['HOLDER_ID'].str.contains(';')).sum()} multi-holder)")
 
 
 def fetch_reserves():

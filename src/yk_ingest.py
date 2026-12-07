@@ -128,7 +128,8 @@ def fetch_claims():
                 "GRANT_NUMBER,CLAIM_LABEL,CLAIM_NAME,OWNER_NAME,STAKING_DATE,EXPIRY_DATE,TENURE_STATUS",
                 geom=True, generalize=0.0002)
     g = _polys(fs, {"TENURE_NUMBER_ID": "GRANT_NUMBER", "CLAIM_NAME": "CLAIM_LABEL",
-                    "OWNER_NAME": "OWNER_NAME", "_iss": "STAKING_DATE", "_exp": "EXPIRY_DATE"})
+                    "OWNER_NAME": "OWNER_NAME", "_iss": "STAKING_DATE", "_exp": "EXPIRY_DATE",
+                    "STATUS": "TENURE_STATUS"})
     g["ISSUE_DATE"] = g["_iss"].map(_epoch)
     g["GOOD_TO_DATE"] = g["_exp"].map(_epoch)
     g = g.drop(columns=["_iss", "_exp"])

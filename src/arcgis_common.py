@@ -207,13 +207,24 @@ def fetch_claims(cfg, out_dir):
         colmap["_iss"] = c["issue"]
     if c.get("expiry"):
         colmap["_exp"] = c["expiry"]
+    for k, col in (("status", "_sta"), ("tenure_type", "_typ"), ("holder_id", "_hid")):
+        if c.get(k):
+            colmap[col] = c[k]
     g = _polys(fs, colmap)
     g["TENURE_NUMBER_ID"] = g["_id"].astype(str) if "_id" in g else [str(i) for i in range(len(g))]
     g["CLAIM_NAME"] = g["_name"].astype(str) if "_name" in g else ""
     g["OWNER_NAME"] = g["_own"].astype(str) if "_own" in g else ""
     g["ISSUE_DATE"] = g["_iss"].map(_norm_date) if "_iss" in g else ""
     g["GOOD_TO_DATE"] = g["_exp"].map(_norm_date) if "_exp" in g else ""
-    g = g.drop(columns=[x for x in ("_id", "_name", "_own", "_iss", "_exp") if x in g.columns])
+    _str = lambda v: "" if v is None or (isinstance(v, float) and v != v) else str(v).strip()
+    if "_sta" in g:
+        g["STATUS"] = g["_sta"].map(_str)
+    if "_typ" in g:
+        g["TENURE_TYPE"] = g["_typ"].map(_str)
+    if "_hid" in g:
+        g["HOLDER_ID"] = g["_hid"].map(lambda v: _str(v)[:-2] if _str(v).endswith(".0") else _str(v))
+    g = g.drop(columns=[x for x in ("_id", "_name", "_own", "_iss", "_exp", "_sta", "_typ", "_hid")
+                        if x in g.columns])
     g.to_parquet(os.path.join(out_dir, "claims.parquet"))
     print(f"[{cfg['slug']}] claims {len(g)}")
     return len(g)

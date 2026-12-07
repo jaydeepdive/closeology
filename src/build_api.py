@@ -21,6 +21,7 @@ Docs + examples live in api_static/ and are copied to site/api/.
 """
 import os
 import csv
+import re
 import glob
 import gzip
 import json
@@ -71,9 +72,13 @@ JURIS = {
            "note": "Ontario's public claim map publishes claim number and boundary only; holder and "
                    "anniversary date are on each claim's official MLAS abstract (record_url)."},
     "QC": {"name": "Quebec", "expiry_kind": "good_to",
-           "source": "Quebec GESTIM active mining titles (SIGEOM WFS, SGM:Actifs)",
-           "source_url": "https://servicesvectoriels.atlas.gouv.qc.ca/IDS_SGM_WFS/service.svc/get",
-           "note": "Quebec's public active-titles feed does not publish expiry dates."},
+           "source": "Quebec GESTIM — active mining titles (TITRES_ACTIFS_ACTIVE_TITLES, weekly export)",
+           "source_url": "https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/Province_shape/",
+           "licence": "GESTIM digital-data user agreement (shipped in the source zip): derived products may "
+                      "be redistributed with the source referenced; users of this data are users under "
+                      "that agreement. Not the official mining-titles map.",
+           "note": "Includes every active title type (map-designated claims plus leases/concessions; see "
+                   "tenure_type). ids are <title type>-<title number>, e.g. CDC-2845746."},
     "SK": {"name": "Saskatchewan", "expiry_kind": "good_to",
            "source": "Saskatchewan mineral tenure — Crown dispositions",
            "source_url": "https://gis.saskatchewan.ca/arcgis/rest/services/Economy/Mineral_Tenure_Crown_Dispositions/MapServer/0"},
@@ -95,9 +100,16 @@ FIELDS = [
     ("bbox", "array", "[min_lon, min_lat, max_lon, max_lat] of the claim polygon (WGS84)."),
     ("tile", "string", "GeoJSON tile key ix_iy holding the claim's representative point (0.5-degree grid)."),
     ("record_url", "string", "Link to the official registry record, where the jurisdiction has one."),
+    ("status", "string", "Registry status as published (e.g. Active, Suspended, LEASED, GOOD_STAND). Empty if not published."),
+    ("tenure_type", "string", "Title / tenure type as published (e.g. Map-designated claim, Mining lease, Mineral Claim). Empty if not published."),
+    ("holder_names", "string", "Holder names without % shares, ';'-separated, in the same order as holder_pct / holder_id."),
+    ("holder_pct", "string", "% interest per holder, ';'-separated (aligned with holder_names). Empty where the source gives none."),
+    ("holder_id", "string", "Registry client / holder number(s), ';'-separated (aligned with holder_names), where published (QC, AB)."),
+    ("data_date", "date", "Date this jurisdiction's data was downloaded from its registry (older than the build date when the source was down)."),
 ]
 
-LOOKUP_KEYS = ("holder", "name", "issued", "expiry", "area_ha", "lon", "lat", "bbox")
+LOOKUP_KEYS = ("holder", "name", "issued", "expiry", "area_ha", "lon", "lat", "bbox",
+               "status", "tenure_type", "holder_names", "holder_pct", "holder_id")
 MAX_SITE_BYTES = 960 * 1000 * 1000           # GitHub Pages hard cap is 1 GB per site
 
 # terse GeoJSON-tile keys -> API field names (claimtiles keep short keys for size)
@@ -128,6 +140,28 @@ def _iter_features(tile_dir):
             continue
         for ft in d.get("features", []):
             yield ft
+
+
+_HOLDER_RE = re.compile(r"\s*(?P<name>[^;/]+?)\s*(?:[-–]\s*)?\(?\s*(?P<pct>\d{1,3}(?:[.,]\d+)?)\s*%\s*\)?\s*(?:[;,/]\s*|$)")
+
+
+def split_holders(s):
+    """'A Corp. (NU) Ltd. (60%), B Inc. (40%)' -> (['A Corp. (NU) Ltd.', 'B Inc.'], ['60', '40']).
+    Handles 'Name 100%', 'Name - 100%', 'Name (50%)', ';' ',' '/' separators and decimal
+    commas. Anything it can't parse completely is returned whole with no %."""
+    s = (s or "").strip()
+    if not s:
+        return [], []
+    names, pcts, pos = [], [], 0
+    for m in _HOLDER_RE.finditer(s):
+        if m.start() != pos:
+            return [s], [""]
+        names.append(m.group("name").strip(" ,;-"))
+        pcts.append(m.group("pct").replace(",", "."))
+        pos = m.end()
+    if pos != len(s) or not names or not all(names):
+        return [s], [""]
+    return names, [f"{float(p):g}" for p in pcts]
 
 
 def _num(v):
@@ -180,6 +214,99 @@ def _write_json(path, obj):
         json.dump(obj, fh, separators=(",", ":"), ensure_ascii=False)
 
 
+CHANGE_FIELDS = ("holder", "name", "issued", "expiry", "status", "tenure_type", "holder_id")
+CHANGE_KEEP_DAYS = 14
+
+
+def _get(url, timeout=120):
+    import requests
+    r = requests.get(url, timeout=timeout, headers={"User-Agent": "closeology-api-build"})
+    r.raise_for_status()
+    return r
+
+
+def _fetch_previous(d):
+    """Download the bulk CSVs currently published (yesterday's build) -> {jur: path}."""
+    out = {"_generated": ""}
+    try:
+        j = _get(API_URL + "jurisdictions.json", 60).json()
+        out["_generated"] = j.get("generated", "")
+    except Exception as e:
+        print(f"[api] no previous jurisdictions.json ({str(e)[:60]}) — no change file this build")
+        return out
+    for x in j.get("jurisdictions", []):
+        try:
+            fp = os.path.join(d, x["code"] + ".csv.gz")
+            with open(fp, "wb") as fh:
+                fh.write(_get(x["bulk_csv"], 300).content)
+            out[x["code"]] = fp
+        except Exception as e:
+            print(f"[api] previous {x.get('code')} CSV unavailable: {str(e)[:60]}")
+    return out
+
+
+def _write_changes(out, recs, prev_csv, tmeta, today):
+    """changes/<date>.csv.gz + latest.csv.gz: claims added / removed / changed since the
+    previous build (change, jurisdiction, id, field, old, new). Stale jurisdictions
+    (carried last-good data) and ones with no previous file are not diffed."""
+    rows, counts = [], {}
+    for jur in sorted(recs):
+        if (tmeta.get(jur) or {}).get("stale"):
+            counts[jur] = {"diffed": False, "why": "stale (source down) — no changes reported"}
+            continue
+        fp = prev_csv.get(jur)
+        if not fp:
+            counts[jur] = {"diffed": False, "why": "no previous file to compare against"}
+            continue
+        with gzip.open(fp, "rt", encoding="utf-8", newline="") as fh:
+            rd = csv.DictReader(fh)
+            flds = [f for f in CHANGE_FIELDS if f in (rd.fieldnames or [])]
+            prev = {r["id"]: r for r in rd}
+        cur = {r["id"]: r for r in recs[jur]}
+        a = sorted(cur.keys() - prev.keys())
+        rm = sorted(prev.keys() - cur.keys())
+        rows += [["added", jur, c, "", "", ""] for c in a]
+        rows += [["removed", jur, c, "", "", ""] for c in rm]
+        nch = 0
+        for c in sorted(cur.keys() & prev.keys()):
+            for f in flds:
+                ov = (prev[c].get(f) or "").strip()
+                nv = str(cur[c].get(f) or "").strip()
+                if ov != nv:
+                    rows.append(["changed", jur, c, f, ov, nv])
+                    nch += 1
+        counts[jur] = {"diffed": True, "added": len(a), "removed": len(rm), "changed_fields": nch}
+    cdir = os.path.join(out, "changes")
+    os.makedirs(cdir, exist_ok=True)
+    hdr = ["change", "jurisdiction", "id", "field", "old", "new"]
+    for name in (f"{today}.csv.gz", "latest.csv.gz"):
+        with gzip.open(os.path.join(cdir, name), "wt", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(hdr)
+            w.writerows(rows)
+    files = [{"date": today, "since": prev_csv.get("_generated", ""), "url": API_URL + f"changes/{today}.csv.gz",
+              "counts": counts}]
+    try:   # carry the previous days' files forward (the API branch is rebuilt each day)
+        old = _get(API_URL + "changes/index.json", 60).json().get("files", [])
+        for f in old:
+            if f.get("date") == today or len(files) >= CHANGE_KEEP_DAYS:
+                continue
+            try:
+                with open(os.path.join(cdir, f"{f['date']}.csv.gz"), "wb") as fh:
+                    fh.write(_get(f["url"], 120).content)
+                files.append(f)
+            except Exception:
+                pass
+    except Exception:
+        pass
+    _write_json(os.path.join(cdir, "index.json"),
+                {"generated": today, "latest": API_URL + "changes/latest.csv.gz",
+                 "columns": hdr, "fields_compared": list(CHANGE_FIELDS), "files": files})
+    tot = {k: sum(v.get(k, 0) for v in counts.values()) for k in ("added", "removed", "changed_fields")}
+    print(f"[api] changes since {prev_csv.get('_generated') or '—'}: {tot}")
+    return files
+
+
 def build(site_dir="site", static_dir="api_static"):
     from shapely.geometry import shape
 
@@ -188,6 +315,18 @@ def build(site_dir="site", static_dir="api_static"):
     if not os.path.exists(os.path.join(tile_dir, "index.json")):
         print("[api] no claimtiles — skipping API build")
         return None
+    today = datetime.date.today().isoformat()
+    try:   # per-jurisdiction build/data dates + stale flags (claim_tiles.build)
+        tmeta = json.load(open(os.path.join(tile_dir, "index.json"))).get("juris", {}) or {}
+    except Exception:
+        tmeta = {}
+    try:   # status / tenure type / holder ids / % (claim_tiles.build side file)
+        with gzip.open(os.path.join("data", "keep", "claim_extras.json.gz"), "rt", encoding="utf-8") as fh:
+            extras = json.load(fh)
+    except Exception:
+        extras = {}
+    prev_dir = tempfile.mkdtemp(prefix="closeology_prev_")
+    prev_csv = _fetch_previous(prev_dir)      # yesterday's published bulk CSVs (for the change file)
     if os.path.isdir(out):
         shutil.rmtree(out)
     os.makedirs(out, exist_ok=True)
@@ -247,12 +386,22 @@ def build(site_dir="site", static_dir="api_static"):
                    "bbox": [round(minx, 5), round(miny, 5), round(maxx, 5), round(maxy, 5)],
                    "tile": f"{int(math.floor(lon / TILE_DEG))}_{int(math.floor(lat / TILE_DEG))}",
                    "record_url": _record_url(jur, cid)}
+            x = extras.get(jur, {}).get(cid, {})
+            hn, hp = split_holders(rec["holder"])
+            if x.get("p"):                        # structured % from the registry (QC)
+                sp = x["p"].split(";")
+                hp = sp if len(sp) == len(hn) else hp
+            rec.update({"status": x.get("s", ""), "tenure_type": x.get("t", ""),
+                        "holder_names": ";".join(hn), "holder_pct": ";".join(hp) if any(hp) else "",
+                        "holder_id": x.get("h", ""),
+                        "data_date": (tmeta.get(jur) or {}).get("data_date", today)})
             recs.setdefault(jur, []).append(rec)
             by_key[key] = rec
             s = stats.setdefault(jur, {"n": 0, "holder": 0, "name": 0, "issued": 0, "expiry": 0,
-                                       "area_ha": 0, "bbox": [180, 90, -180, -90]})
+                                       "area_ha": 0, "status": 0, "tenure_type": 0, "holder_pct": 0,
+                                       "holder_id": 0, "bbox": [180, 90, -180, -90]})
             s["n"] += 1
-            for f in ("holder", "name", "issued", "expiry"):
+            for f in ("holder", "name", "issued", "expiry", "status", "tenure_type", "holder_pct", "holder_id"):
                 s[f] += bool(rec[f])
             s["area_ha"] += rec["area_ha"] is not None
             b = s["bbox"]
@@ -325,8 +474,10 @@ def build(site_dir="site", static_dir="api_static"):
     shutil.rmtree(work, ignore_errors=True)
 
     # ---- bulk CSV + lookup shards per jurisdiction ----------------------------
+    # NB: new columns are only ever APPENDED so existing CSV readers keep working
     cols = ["id", "jurisdiction", "holder", "name", "issued", "expiry", "area_ha",
-            "lon", "lat", "min_lon", "min_lat", "max_lon", "max_lat", "tile", "record_url"]
+            "lon", "lat", "min_lon", "min_lat", "max_lon", "max_lat", "tile", "record_url",
+            "status", "tenure_type", "holder_names", "holder_pct", "holder_id", "data_date"]
     juris_out = []
     os.makedirs(os.path.join(out, "claims"), exist_ok=True)
     for jur in sorted(recs):
@@ -340,7 +491,9 @@ def build(site_dir="site", static_dir="api_static"):
                 b = r["bbox"]
                 w.writerow([r["id"], r["jurisdiction"], r["holder"], r["name"], r["issued"],
                             r["expiry"], "" if r["area_ha"] is None else r["area_ha"],
-                            r["lon"], r["lat"], b[0], b[1], b[2], b[3], r["tile"], r["record_url"]])
+                            r["lon"], r["lat"], b[0], b[1], b[2], b[3], r["tile"], r["record_url"],
+                            r["status"], r["tenure_type"], r["holder_names"], r["holder_pct"],
+                            r["holder_id"], r["data_date"]])
         nshards = max(1, int(math.ceil(len(rows) / SHARD_TARGET)))
         shards = {}
         for r in rows:
@@ -353,18 +506,33 @@ def build(site_dir="site", static_dir="api_static"):
         s = stats[jur]
         n = s["n"]
         meta = JURIS.get(jur, {"name": jur, "expiry_kind": "good_to", "source": "", "source_url": ""})
+        tm = tmeta.get(jur) or {}
         juris_out.append({
             "code": jur, "name": meta["name"], "claims": n,
+            "build_date": today,
+            "data_date": tm.get("data_date", today),
+            "stale": bool(tm.get("stale")),
+            "stale_reason": tm.get("reason", "") if tm.get("stale") else "",
             "bbox": [round(v, 4) for v in s["bbox"]],
             "expiry_kind": meta.get("expiry_kind", "good_to"),
-            "field_coverage": {f: round(s[f] / n, 3) for f in ("holder", "name", "issued", "expiry", "area_ha")},
+            "field_coverage": {f: round(s[f] / n, 3) for f in ("holder", "name", "issued", "expiry", "area_ha",
+                                                               "status", "tenure_type", "holder_pct", "holder_id")},
             "lookup_shards": nshards,
             "bulk_csv": f"{API_URL}claims/{jl}.csv.gz",
             "lookup_url": f"{API_URL}claim/{jl}/{{shard}}.json",
             "record_url_template": meta.get("record_url", ""),
             "source": meta.get("source", ""), "source_url": meta.get("source_url", ""),
             "note": meta.get("note", ""),
+            "licence": meta.get("licence", ""),
         })
+
+    try:
+        _write_changes(out, recs, prev_csv, tmeta, today)
+        have_changes = True
+    except Exception as e:
+        have_changes = False
+        print(f"[api] change file skipped: {str(e)[:160]}")
+    shutil.rmtree(prev_dir, ignore_errors=True)
 
     generated = datetime.date.today().isoformat()
     _write_json(os.path.join(out, "jurisdictions.json"),
@@ -397,7 +565,9 @@ def build(site_dir="site", static_dir="api_static"):
         "claims": total,
         "jurisdictions": {j["code"]: j["claims"] for j in juris_out},
         "cors": "Access-Control-Allow-Origin: * (usable directly from any website)",
-        "update": "Rebuilt daily from each jurisdiction's public registry.",
+        "update": "Rebuilt daily from each jurisdiction's public registry. If a registry is down, that "
+                  "jurisdiction keeps its last good data and is flagged stale (with data_date) in "
+                  "jurisdictions.json instead of disappearing.",
         "attribution": "Claims data: Canadian provincial/territorial mineral tenure registries "
                        "(see jurisdictions.json for each source), compiled by Closeology. "
                        "Always verify a claim in the official registry before staking or transacting.",
@@ -427,12 +597,19 @@ def build(site_dir="site", static_dir="api_static"):
             "claim_lookup": {
                 "url": API_URL + "claim/{jurisdiction_lower}/{shard}.json",
                 "shard": "fnv1a32(utf8(id)) % lookup_shards  (lookup_shards per jurisdiction in jurisdictions.json)",
-                "returns": "object keyed by claim id -> {holder, name, issued, expiry, area_ha, lon, lat, bbox}; "
+                "returns": "object keyed by claim id -> {holder, name, issued, expiry, area_ha, lon, lat, bbox, "
+                           "status, tenure_type, holder_names, holder_pct, holder_id}; "
                            "empty fields omitted. jurisdiction = the path; tile = floor(lon/0.5)_floor(lat/0.5); "
                            "record_url = jurisdictions.json record_url_template with {id}. "
                            "closeology-claims.js getClaim() returns the full record.",
             },
             "bulk_csv": API_URL + "claims/{jurisdiction_lower}.csv.gz",
+            "changes": {"index": API_URL + "changes/index.json",
+                        "latest": API_URL + "changes/latest.csv.gz",
+                        "about": "claims added / removed / changed since the previous build: columns change "
+                                 "(added|removed|changed), jurisdiction, id, field, old, new. The last "
+                                 f"{CHANGE_KEEP_DAYS} days are kept as changes/<date>.csv.gz."}
+                       if have_changes else None,
             "coverage_geojson": BASE_URL + "claim_coverage.geojson",
             "js_helper": BASE_URL + "api/closeology-claims.js",
         },
