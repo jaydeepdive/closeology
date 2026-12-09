@@ -1030,8 +1030,6 @@
 { "type": "Feature", "properties": { "claim": "260205101", "cname": "", "owner": "THIBAULT, PIERRE", "expiry": "", "staked": "2026-10-31" }, "geometry": { "type": "Point", "coordinates": [ -112.24814, 52.38314 ] } },
 { "type": "Feature", "properties": { "claim": "260204401", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.61162, 53.84968 ] } },
 { "type": "Feature", "properties": { "claim": "9426110133", "cname": "", "owner": "THIBAULT, PIERRE", "expiry": "", "staked": "2026-11-24" }, "geometry": { "type": "Point", "coordinates": [ -112.45022, 52.71054 ] } },
-{ "type": "Feature", "properties": { "claim": "260210101", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.65182, 53.42997 ] } },
-{ "type": "Feature", "properties": { "claim": "260210102", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.8175, 53.3611 ] } },
 { "type": "Feature", "properties": { "claim": "9320020106", "cname": "", "owner": "THIBAULT, PIERRE", "expiry": "", "staked": "2020-02-14" }, "geometry": { "type": "Point", "coordinates": [ -112.38678, 52.69042 ] } },
 { "type": "Feature", "properties": { "claim": "260195501", "cname": "", "owner": "MILLENNIUM LAND (111) LTD.", "expiry": "", "staked": "2026-10-16" }, "geometry": { "type": "Point", "coordinates": [ -111.67725, 55.04593 ] } },
 { "type": "Feature", "properties": { "claim": "260195502", "cname": "", "owner": "MILLENNIUM LAND (111) LTD.", "expiry": "", "staked": "2026-10-16" }, "geometry": { "type": "Point", "coordinates": [ -111.69644, 55.03142 ] } },
@@ -1046,7 +1044,6 @@
 { "type": "Feature", "properties": { "claim": "260195603", "cname": "", "owner": "MILLENNIUM LAND (111) LTD.", "expiry": "", "staked": "2026-10-16" }, "geometry": { "type": "Point", "coordinates": [ -111.69643, 55.05129 ] } },
 { "type": "Feature", "properties": { "claim": "260195604", "cname": "", "owner": "MILLENNIUM LAND (111) LTD.", "expiry": "", "staked": "2026-10-16" }, "geometry": { "type": "Point", "coordinates": [ -111.76658, 55.06395 ] } },
 { "type": "Feature", "properties": { "claim": "260195605", "cname": "", "owner": "MILLENNIUM LAND (111) LTD.", "expiry": "", "staked": "2026-10-16" }, "geometry": { "type": "Point", "coordinates": [ -111.76345, 55.07481 ] } },
-{ "type": "Feature", "properties": { "claim": "260204601", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.64539, 53.85212 ] } },
 { "type": "Feature", "properties": { "claim": "260204701", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.6363, 53.86791 ] } },
 { "type": "Feature", "properties": { "claim": "9826120025", "cname": "", "owner": "1867927 ALBERTA LTD.", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -118.55629, 54.30152 ] } },
 { "type": "Feature", "properties": { "claim": "9826120026", "cname": "", "owner": "ELK RUN RESOURCES LTD.", "expiry": "", "staked": "2026-12-03" }, "geometry": { "type": "Point", "coordinates": [ -118.64836, 54.60707 ] } },
@@ -1054,6 +1051,10 @@
 { "type": "Feature", "properties": { "claim": "9826120078", "cname": "", "owner": "NOVUS EARTH ENERGY OPERATIONS INC.", "expiry": "", "staked": "2026-12-04" }, "geometry": { "type": "Point", "coordinates": [ -117.23197, 53.50654 ] } },
 { "type": "Feature", "properties": { "claim": "9826120079", "cname": "", "owner": "NOVUS EARTH ENERGY OPERATIONS INC.", "expiry": "", "staked": "2026-12-04" }, "geometry": { "type": "Point", "coordinates": [ -117.23196, 53.4921 ] } },
 { "type": "Feature", "properties": { "claim": "260222801", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -112.83831, 54.07887 ] } },
-{ "type": "Feature", "properties": { "claim": "260225101", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-12-04" }, "geometry": { "type": "Point", "coordinates": [ -112.83952, 54.02165 ] } }
+{ "type": "Feature", "properties": { "claim": "260225101", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-12-04" }, "geometry": { "type": "Point", "coordinates": [ -112.83952, 54.02165 ] } },
+{ "type": "Feature", "properties": { "claim": "260204601", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.6302, 53.8533 ] } },
+{ "type": "Feature", "properties": { "claim": "260210102", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.84178, 53.35934 ] } },
+{ "type": "Feature", "properties": { "claim": "260210101", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.65186, 53.43227 ] } },
+{ "type": "Feature", "properties": { "claim": "260210101", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.6516, 53.38851 ] } }
 ]
 }
