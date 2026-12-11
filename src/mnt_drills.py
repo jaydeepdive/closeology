@@ -21,6 +21,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://miningnewsterminal.com/api/v1/drills"
+_UA = {"User-Agent": "closeology-daily/1.0"}
 DB = "data/keep/drillbank.sqlite"
 REGISTRY = "data/keep/claim_registry.parquet"
 
@@ -133,13 +134,21 @@ def _url_key(u):
     return (p.netloc.lower().replace("www.", "") + p.path.rstrip("/") + ("?" + q if q else ""))
 
 
-def _fetch(since, timeout=40):
+def _fetch(since, timeout=90, tries=4):
+    import time
     out, page, pages = [], 1, 1
     while page <= pages and page <= 20:
         q = f"{API}?limit=200&page={page}&include=intervals&since={since}"
-        req = urllib.request.Request(q, headers={"User-Agent": "closeology-daily/1.0"})
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            d = json.loads(r.read().decode("utf-8"))
+        req = urllib.request.Request(q, headers=_UA)
+        for a in range(tries):          # MNT is sometimes slow: retry before falling back
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    d = json.loads(r.read().decode("utf-8"))
+                break
+            except Exception:
+                if a == tries - 1:
+                    raise
+                time.sleep(15 * (a + 1))
         if not d.get("ok"):
             raise RuntimeError("MNT api not ok")
         out += d.get("items", []) or []
@@ -159,8 +168,14 @@ def _bank_fallback(since, db=DB):
                        (since,)).fetchall()
     out = []
     for r in rows:
+        # headline interval: best grade x length among PLAUSIBLE intervals only (a
+        # parsed "228 m @ 20 g/t" is almost always two numbers glued together)
         iv = con.execute("""select hole_id, length_m, grade, unit, element from intervals
-                            where release_id=? and grade is not null
+                            where release_id=? and grade is not null and length_m > 0
+                              and length_m <= 150
+                              and not (lower(coalesce(unit,'')) like 'g/t%' and grade > 500)
+                              and not (coalesce(unit,'') like '%\%%' escape '\\' and grade > 60)
+                              and (length_m * grade) <= 2500
                             order by (length_m * grade) desc limit 1""", (r["id"],)).fetchone()
         best = None
         if iv:
