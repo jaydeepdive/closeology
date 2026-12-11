@@ -4709,6 +4709,8 @@
 { "type": "Feature", "properties": { "claim": "041592M", "cname": null, "owner": "17662963 Canada Inc.", "expiry": "", "staked": "2026-12-07" }, "geometry": { "type": "Point", "coordinates": [ -56.32705, 49.72901 ] } },
 { "type": "Feature", "properties": { "claim": "041593M", "cname": null, "owner": "Shane Stares", "expiry": "2030-11-08", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.45585, 48.38748 ] } },
 { "type": "Feature", "properties": { "claim": "041595M", "cname": null, "owner": "Shane Stares", "expiry": "2030-11-08", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.46946, 48.39869 ] } },
-{ "type": "Feature", "properties": { "claim": "026715M", "cname": "Pine Pond, Central NL", "owner": "Vulcan Minerals Inc.", "expiry": "2031-11-24", "staked": "2016-10-24" }, "geometry": { "type": "Point", "coordinates": [ -56.14603, 49.56801 ] } }
+{ "type": "Feature", "properties": { "claim": "026715M", "cname": "Pine Pond, Central NL", "owner": "Vulcan Minerals Inc.", "expiry": "2031-11-24", "staked": "2016-10-24" }, "geometry": { "type": "Point", "coordinates": [ -56.14603, 49.56801 ] } },
+{ "type": "Feature", "properties": { "claim": "041596M", "cname": null, "owner": "PNL Ventures Ltd.", "expiry": "", "staked": "2026-12-10" }, "geometry": { "type": "Point", "coordinates": [ -56.21492, 50.01392 ] } },
+{ "type": "Feature", "properties": { "claim": "041597M", "cname": null, "owner": "Kirk Banfield", "expiry": "", "staked": "2026-12-10" }, "geometry": { "type": "Point", "coordinates": [ -54.82402, 47.54242 ] } }
 ]
 }
