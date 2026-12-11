@@ -65,14 +65,16 @@ def render(d):
     radar = site + "radar.html"
 
     if watch:
-        subject = f"Closeology — {n_edges} new drill results · {n_wdrop} just dropped · {n_wexp} expiring ({gen})"
+        subject = f"Closeology — {n_edges} open-ground plays · {n_wdrop} just dropped · {n_wexp} expiring ({gen})"
     else:
-        subject = (f"Closeology — {n_edges} new drill results · {top.get('counts',{}).get('dropped',0)} dropped "
+        subject = (f"Closeology — {n_edges} open-ground plays · {top.get('counts',{}).get('dropped',0)} dropped "
                    f"· {top.get('counts',{}).get('leads',0)} leads ({gen})")
 
     secs = []
-    secs.append(_section("\U0001f525 Act now — new drill results (last 3 days)", edges,
-                         empty_msg="No drill results released in the last 3 days."))
+    _c = top.get("counts", {}) or {}
+    secs.append(_section("\U0001f525 Act now — open ground next to new drilling (last 3 days)", edges,
+                         empty_msg=(f"None of the {_c.get('drill_canada', 0)} Canadian drill results released in the "
+                                    f"last 3 days has open, stakeable ground on the edge of the drilled property.")))
     if watch:
         dmsg = None if wdrp.get("items") else (
             f"No drops recorded yet — tracking since {wdrp.get('tracking_since', gen)}, complete after ~30 days.")
@@ -131,8 +133,9 @@ def payload(d):
                         "url": it.get("url", "")})
         return out
 
-    secs = [{"title": "\U0001f525 Act now \u2014 new drill results (last 3 days)",
-             "empty": "No drill results released in the last 3 days.",
+    secs = [{"title": "\U0001f525 Act now \u2014 open ground next to new drilling (last 3 days)",
+             "empty": (f"None of the {(top.get('counts', {}) or {}).get('drill_canada', 0)} Canadian drill results "
+                       f"released in the last 3 days has open, stakeable ground on the edge of the drilled property."),
              "items": _items(top.get("edges", []))}]
     if watch:
         secs.append({"title": f"\U0001f513 Just dropped \u2014 claims that lapsed (last 30 days, {n_wdrop})",
@@ -152,7 +155,7 @@ def payload(d):
     return {
         "generated": gen,
         "email_ready": True,
-        "email_subject": (f"Closeology \u2014 {n_edges} new drill results \u00b7 {n_wdrop} just dropped "
+        "email_subject": (f"Closeology \u2014 {n_edges} open-ground plays \u00b7 {n_wdrop} just dropped "
                           f"\u00b7 {n_wexp} expiring ({gen})" if watch else
                           f"Closeology \u2014 {n_edges} plays ({gen})"),
         "site": site,

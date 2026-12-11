@@ -225,20 +225,24 @@ def build_top(regions, n_edges=8, n_drop=8, n_leads=8, site=""):
     # is intentionally NOT sent — its ranking barely moves, so it repeated the same
     # handful of properties every day. The full ranked leads live on the radar page
     # (built from email["regions"]); the email only carries the count + a link there.
-    # "Act now" = EVERY drill result released in the last 3 days (MiningNewsTerminal),
-    # open-ground plays first; plus any other fresh open-ground play from the wires.
-    act = []
+    # "Act now" = recent drilling (last 3 days) with OPEN, STAKEABLE ground on the edge
+    # of the drilled property — measured at the place (mnt_drills.open_ground), plus any
+    # fresh open-ground play the news/collar pipeline found. Nothing else goes in.
+    act, n_drill, n_canada = [], 0, 0
     try:
         import mnt_drills
-        act = mnt_drills.lines(regions, site=site)
+        allr = mnt_drills.lines(site=site)
+        n_drill = len(allr)
+        n_canada = sum(1 for l in allr if l.get("canada"))
+        act = [l for l in allr if l.get("open_ha") and l.get("canada")]
     except Exception as ex:
         print("[digest] MNT drill list unavailable:", str(ex)[:120])
     have = {(_norm_co(l["text"]), l.get("date")) for l in act}
-    extra = [edge_line(j, e) for j, e in edges
-             if (_norm_co(e.get("company") or ""), str(e.get("date"))[:10]) not in have]
-    act = [l for l in act if l.get("open_ha")] + extra + [l for l in act if not l.get("open_ha")]
+    act += [edge_line(j, e) for j, e in edges
+            if (_norm_co(e.get("company") or ""), str(e.get("date"))[:10]) not in have]
     return {
-        "counts": {"edges": len(act), "dropped": len(drops), "leads": len(leads)},
+        "counts": {"edges": len(act), "dropped": len(drops), "leads": len(leads),
+                   "drill_results": n_drill, "drill_canada": n_canada},
         "edges": act[:max(n_edges, 60)],
         "dropped": [drop_line(j, d) for j, d in drops[:n_drop]],
         "leads": [],                 # suppressed on purpose — see note above

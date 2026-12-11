@@ -353,7 +353,12 @@ def main():
     _mnt_extra = None
     try:
         import mnt_drills
-        _mnt_extra = mnt_drills.news_items(mnt_drills.collect(days=3))
+        _mnt_rows = mnt_drills.collect(days=3)
+        # open ground along the drilled property's boundary, measured at the place
+        # with each province's full claim fabric (regions whose build is live)
+        mnt_drills.open_ground(_mnt_rows, [{"slug": sl, "dir": f"data/{sl}",
+                                            "metric_crs": metric.get(sl, "EPSG:3978")} for sl in live])
+        _mnt_extra = mnt_drills.news_items(_mnt_rows)
     except Exception as e:
         print("[build_all] MiningNewsTerminal drill pull skipped:", str(e)[:160])
     try:
