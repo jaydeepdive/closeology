@@ -1053,8 +1053,8 @@
 { "type": "Feature", "properties": { "claim": "260222801", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-11-27" }, "geometry": { "type": "Point", "coordinates": [ -112.83831, 54.07887 ] } },
 { "type": "Feature", "properties": { "claim": "260225101", "cname": "", "owner": "2871071 ALBERTA LTD.", "expiry": "", "staked": "2026-12-04" }, "geometry": { "type": "Point", "coordinates": [ -112.83952, 54.02165 ] } },
 { "type": "Feature", "properties": { "claim": "260210102", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.84178, 53.35934 ] } },
-{ "type": "Feature", "properties": { "claim": "260210101", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.65186, 53.43227 ] } },
+{ "type": "Feature", "properties": { "claim": "260210101", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.65182, 53.42997 ] } },
 { "type": "Feature", "properties": { "claim": "260210101", "cname": "", "owner": "DETTA, DARYL THOMAS", "expiry": "", "staked": "2026-11-19" }, "geometry": { "type": "Point", "coordinates": [ -113.6516, 53.38851 ] } },
-{ "type": "Feature", "properties": { "claim": "260204601", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.6302, 53.85242 ] } }
+{ "type": "Feature", "properties": { "claim": "260204601", "cname": "", "owner": "R360 ENVIRONMENTAL SOLUTIONS CANADA INC.", "expiry": "", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -110.63629, 53.85511 ] } }
 ]
 }
