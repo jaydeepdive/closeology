@@ -1738,7 +1738,6 @@
 { "type": "Feature", "properties": { "claim": "037383M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "2029-02-28", "staked": "2024-01-30" }, "geometry": { "type": "Point", "coordinates": [ -57.56923, 49.16297 ] } },
 { "type": "Feature", "properties": { "claim": "037384M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "2029-02-28", "staked": "2024-01-30" }, "geometry": { "type": "Point", "coordinates": [ -57.44976, 49.22409 ] } },
 { "type": "Feature", "properties": { "claim": "037385M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "2029-02-28", "staked": "2024-01-30" }, "geometry": { "type": "Point", "coordinates": [ -57.09645, 49.38688 ] } },
-{ "type": "Feature", "properties": { "claim": "037392M", "cname": null, "owner": "Brian Jones", "expiry": "2029-02-28", "staked": "2024-01-30" }, "geometry": { "type": "Point", "coordinates": [ -56.66334, 48.74547 ] } },
 { "type": "Feature", "properties": { "claim": "037393M", "cname": null, "owner": "Brian Jones", "expiry": "2029-02-28", "staked": "2024-01-30" }, "geometry": { "type": "Point", "coordinates": [ -56.62299, 48.68461 ] } },
 { "type": "Feature", "properties": { "claim": "037395M", "cname": null, "owner": "Stephen Stockley Agriculture and Fabrication Inc.", "expiry": "2029-03-01", "staked": "2024-01-31" }, "geometry": { "type": "Point", "coordinates": [ -55.57828, 47.41473 ] } },
 { "type": "Feature", "properties": { "claim": "037412M", "cname": null, "owner": "Sterling Metals Corp.", "expiry": "2030-12-27", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -61.79353, 54.30753 ] } },
@@ -4711,6 +4710,10 @@
 { "type": "Feature", "properties": { "claim": "041595M", "cname": null, "owner": "Shane Stares", "expiry": "2030-11-08", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.46946, 48.39869 ] } },
 { "type": "Feature", "properties": { "claim": "026715M", "cname": "Pine Pond, Central NL", "owner": "Vulcan Minerals Inc.", "expiry": "2031-11-24", "staked": "2016-10-24" }, "geometry": { "type": "Point", "coordinates": [ -56.14603, 49.56801 ] } },
 { "type": "Feature", "properties": { "claim": "041596M", "cname": null, "owner": "PNL Ventures Ltd.", "expiry": "", "staked": "2026-12-10" }, "geometry": { "type": "Point", "coordinates": [ -56.21492, 50.01392 ] } },
-{ "type": "Feature", "properties": { "claim": "041597M", "cname": null, "owner": "Kirk Banfield", "expiry": "", "staked": "2026-12-10" }, "geometry": { "type": "Point", "coordinates": [ -54.82402, 47.54242 ] } }
+{ "type": "Feature", "properties": { "claim": "041597M", "cname": null, "owner": "Kirk Banfield", "expiry": "", "staked": "2026-12-10" }, "geometry": { "type": "Point", "coordinates": [ -54.82402, 47.54242 ] } },
+{ "type": "Feature", "properties": { "claim": "041598M", "cname": null, "owner": "Brian Jones", "expiry": "2029-02-28", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.66674, 48.7455 ] } },
+{ "type": "Feature", "properties": { "claim": "041599M", "cname": null, "owner": "Robert Fiander", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -54.0431, 47.13087 ] } },
+{ "type": "Feature", "properties": { "claim": "041600M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -56.45798, 48.23417 ] } },
+{ "type": "Feature", "properties": { "claim": "041601M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -56.3138, 47.68456 ] } }
 ]
 }
