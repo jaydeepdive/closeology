@@ -4714,6 +4714,7 @@
 { "type": "Feature", "properties": { "claim": "041598M", "cname": null, "owner": "Brian Jones", "expiry": "2029-02-28", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.66674, 48.7455 ] } },
 { "type": "Feature", "properties": { "claim": "041599M", "cname": null, "owner": "Robert Fiander", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -54.0431, 47.13087 ] } },
 { "type": "Feature", "properties": { "claim": "041600M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -56.45798, 48.23417 ] } },
-{ "type": "Feature", "properties": { "claim": "041601M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -56.3138, 47.68456 ] } }
+{ "type": "Feature", "properties": { "claim": "041601M", "cname": null, "owner": "1001645961 ONTARIO INC.", "expiry": "", "staked": "2026-12-12" }, "geometry": { "type": "Point", "coordinates": [ -56.3138, 47.68456 ] } },
+{ "type": "Feature", "properties": { "claim": "041602M", "cname": null, "owner": "Myrtle Guinchard", "expiry": "", "staked": "2026-12-13" }, "geometry": { "type": "Point", "coordinates": [ -65.37952, 53.38743 ] } }
 ]
 }
