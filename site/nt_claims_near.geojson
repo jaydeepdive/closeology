@@ -1088,6 +1088,7 @@
 { "type": "Feature", "properties": { "claim": "M12586", "cname": "SOUTH JOHNSON 6", "owner": "True North Copper Corp. (100%)", "expiry": "2028-10-15", "staked": "2026-10-15" }, "geometry": { "type": "Point", "coordinates": [ -126.86323, 62.9417 ] } },
 { "type": "Feature", "properties": { "claim": "K17054", "cname": "TXR 11", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2026-04-17", "staked": "2015-04-17" }, "geometry": { "type": "Point", "coordinates": [ -114.29117, 62.64605 ] } },
 { "type": "Feature", "properties": { "claim": "K17051", "cname": "TXR 12", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2026-04-17", "staked": "2015-04-17" }, "geometry": { "type": "Point", "coordinates": [ -114.24401, 62.61131 ] } },
+{ "type": "Feature", "properties": { "claim": "M12878", "cname": "GVC 01", "owner": "Aurora Geosciences Ltd. (100%)", "expiry": "2028-10-21", "staked": "2026-10-21" }, "geometry": { "type": "Point", "coordinates": [ -112.6475, 62.72454 ] } },
 { "type": "Feature", "properties": { "claim": "M12877", "cname": "CLAN 01", "owner": "507140 N.W.T. Ltd. (100%)", "expiry": "2028-10-21", "staked": "2026-10-21" }, "geometry": { "type": "Point", "coordinates": [ -114.19025, 62.9407 ] } },
 { "type": "Feature", "properties": { "claim": "M12572", "cname": "LEITH 2", "owner": "Northern Critical Minerals Corporation (100%)", "expiry": "2028-10-29", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -113.88843, 63.2934 ] } },
 { "type": "Feature", "properties": { "claim": "M12573", "cname": "LEITH 3", "owner": "Northern Critical Minerals Corporation (100%)", "expiry": "2028-10-29", "staked": "2026-10-29" }, "geometry": { "type": "Point", "coordinates": [ -113.78939, 63.29564 ] } },
@@ -1101,7 +1102,6 @@
 { "type": "Feature", "properties": { "claim": "M10199", "cname": "TXR71", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-07-07", "staked": "2017-07-07" }, "geometry": { "type": "Point", "coordinates": [ -114.25164, 62.5258 ] } },
 { "type": "Feature", "properties": { "claim": "M10474", "cname": "TXR124", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2028-03-07", "staked": "2018-03-07" }, "geometry": { "type": "Point", "coordinates": [ -114.17998, 62.53838 ] } },
 { "type": "Feature", "properties": { "claim": "M10098", "cname": "TXR 50", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.1645, 62.51833 ] } },
-{ "type": "Feature", "properties": { "claim": "M10093", "cname": "TXR 47", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.17091, 62.49124 ] } },
-{ "type": "Feature", "properties": { "claim": "M11328", "cname": "MYLONINA", "owner": "Martin Tobias Kruger (100%)", "expiry": "2032-02-17", "staked": "2022-02-17" }, "geometry": { "type": "Point", "coordinates": [ -113.34231, 62.55631 ] } }
+{ "type": "Feature", "properties": { "claim": "M10093", "cname": "TXR 47", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.17091, 62.49124 ] } }
 ]
 }
