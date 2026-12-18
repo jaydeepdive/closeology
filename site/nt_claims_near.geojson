@@ -44,7 +44,6 @@
 { "type": "Feature", "properties": { "claim": "M10069", "cname": "TXR 32", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.25923, 62.70115 ] } },
 { "type": "Feature", "properties": { "claim": "M10068", "cname": "TXR 33", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.24051, 62.68348 ] } },
 { "type": "Feature", "properties": { "claim": "M10051", "cname": "TXR 35", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.21429, 62.63394 ] } },
-{ "type": "Feature", "properties": { "claim": "M10053", "cname": "TXR 37", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.20556, 62.61701 ] } },
 { "type": "Feature", "properties": { "claim": "M10097", "cname": "TXR 45", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.17075, 62.44611 ] } },
 { "type": "Feature", "properties": { "claim": "M10099", "cname": "TXR 51", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.15304, 62.52912 ] } },
 { "type": "Feature", "properties": { "claim": "M10101", "cname": "TXR 54", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.16844, 62.54086 ] } },
@@ -1102,6 +1101,7 @@
 { "type": "Feature", "properties": { "claim": "M10199", "cname": "TXR71", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-07-07", "staked": "2017-07-07" }, "geometry": { "type": "Point", "coordinates": [ -114.25164, 62.5258 ] } },
 { "type": "Feature", "properties": { "claim": "M10474", "cname": "TXR124", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2028-03-07", "staked": "2018-03-07" }, "geometry": { "type": "Point", "coordinates": [ -114.17998, 62.53838 ] } },
 { "type": "Feature", "properties": { "claim": "M10098", "cname": "TXR 50", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.1645, 62.51833 ] } },
-{ "type": "Feature", "properties": { "claim": "M10093", "cname": "TXR 47", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.17091, 62.49124 ] } }
+{ "type": "Feature", "properties": { "claim": "M10093", "cname": "TXR 47", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.17091, 62.49124 ] } },
+{ "type": "Feature", "properties": { "claim": "M10053", "cname": "TXR 37", "owner": "Gold Terra Resource Corp. (100%)", "expiry": "2027-01-20", "staked": "2017-01-20" }, "geometry": { "type": "Point", "coordinates": [ -114.20492, 62.61325 ] } }
 ]
 }
