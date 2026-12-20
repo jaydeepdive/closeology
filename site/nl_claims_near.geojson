@@ -4699,6 +4699,7 @@
 { "type": "Feature", "properties": { "claim": "041615M", "cname": null, "owner": "Cronin Exploration Inc.", "expiry": "", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -59.35371, 54.88095 ] } },
 { "type": "Feature", "properties": { "claim": "041616M", "cname": null, "owner": "Cronin Exploration Inc.", "expiry": "", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -59.40711, 54.79586 ] } },
 { "type": "Feature", "properties": { "claim": "041617M", "cname": null, "owner": "Cronin Exploration Inc.", "expiry": "", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -59.37202, 54.72801 ] } },
-{ "type": "Feature", "properties": { "claim": "041618M", "cname": null, "owner": "Cronin Exploration Inc.", "expiry": "", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -59.48403, 54.65481 ] } }
+{ "type": "Feature", "properties": { "claim": "041618M", "cname": null, "owner": "Cronin Exploration Inc.", "expiry": "", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -59.48403, 54.65481 ] } },
+{ "type": "Feature", "properties": { "claim": "041619M", "cname": null, "owner": "Albert Stone", "expiry": "", "staked": "2026-12-19" }, "geometry": { "type": "Point", "coordinates": [ -54.029, 47.96957 ] } }
 ]
 }
