@@ -2870,7 +2870,6 @@
 { "type": "Feature", "properties": { "claim": "MC00015167", "cname": "", "owner": "Cosa Resources Corp.: 100.000%", "expiry": "2026-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -105.14265, 57.24191 ] } },
 { "type": "Feature", "properties": { "claim": "MC00015169", "cname": "", "owner": "Cosa Resources Corp.: 100.000%", "expiry": "2026-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -105.13674, 57.19087 ] } },
 { "type": "Feature", "properties": { "claim": "MC00015171", "cname": "", "owner": "Cosa Resources Corp.: 100.000%", "expiry": "2026-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -105.27752, 57.14193 ] } },
-{ "type": "Feature", "properties": { "claim": "MC00015180", "cname": "", "owner": "Skyharbour Resources Ltd.: 100.000%", "expiry": "2026-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -105.281, 57.04736 ] } },
 { "type": "Feature", "properties": { "claim": "MC00015207", "cname": "", "owner": "Stallion Uranium Corp.: 100.000%", "expiry": "2033-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -109.35558, 58.18288 ] } },
 { "type": "Feature", "properties": { "claim": "MC00015208", "cname": "", "owner": "Stallion Uranium Corp.: 100.000%", "expiry": "2026-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -109.30734, 58.06476 ] } },
 { "type": "Feature", "properties": { "claim": "MC00015209", "cname": "", "owner": "Stallion Uranium Corp.: 100.000%", "expiry": "2033-12-20", "staked": "2021-09-21" }, "geometry": { "type": "Point", "coordinates": [ -109.31775, 58.15931 ] } },
@@ -7395,6 +7394,8 @@
 { "type": "Feature", "properties": { "claim": "MC00024501", "cname": "", "owner": "GEM OIL INC.: 100.000%", "expiry": "2029-03-17", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -102.49306, 54.07832 ] } },
 { "type": "Feature", "properties": { "claim": "MC00024502", "cname": "", "owner": "Gary Clayton Dunn: 100.000%", "expiry": "2029-03-17", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -101.93857, 54.18802 ] } },
 { "type": "Feature", "properties": { "claim": "MC00024503", "cname": "", "owner": "Gary Clayton Dunn: 100.000%", "expiry": "2029-03-17", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -101.9728, 54.18435 ] } },
-{ "type": "Feature", "properties": { "claim": "MC00024504", "cname": "", "owner": "Gary Clayton Dunn: 100.000%", "expiry": "2029-03-17", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -101.9415, 54.10623 ] } }
+{ "type": "Feature", "properties": { "claim": "MC00024504", "cname": "", "owner": "Gary Clayton Dunn: 100.000%", "expiry": "2029-03-17", "staked": "2026-12-17" }, "geometry": { "type": "Point", "coordinates": [ -101.9415, 54.10623 ] } },
+{ "type": "Feature", "properties": { "claim": "MC00024505", "cname": "", "owner": "Clyde McMillan: 100.000%", "expiry": "2029-03-21", "staked": "2026-12-21" }, "geometry": { "type": "Point", "coordinates": [ -102.67854, 56.68563 ] } },
+{ "type": "Feature", "properties": { "claim": "MC00024506", "cname": "", "owner": "Clyde McMillan: 100.000%", "expiry": "2029-03-21", "staked": "2026-12-21" }, "geometry": { "type": "Point", "coordinates": [ -102.15217, 54.59148 ] } }
 ]
 }
