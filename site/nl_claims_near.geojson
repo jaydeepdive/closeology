@@ -4758,6 +4758,7 @@
 { "type": "Feature", "properties": { "claim": "041685M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-22" }, "geometry": { "type": "Point", "coordinates": [ -56.99654, 49.55332 ] } },
 { "type": "Feature", "properties": { "claim": "041686M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-22" }, "geometry": { "type": "Point", "coordinates": [ -62.1363, 53.16044 ] } },
 { "type": "Feature", "properties": { "claim": "041687M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-22" }, "geometry": { "type": "Point", "coordinates": [ -55.67294, 51.18485 ] } },
-{ "type": "Feature", "properties": { "claim": "041688M", "cname": null, "owner": "Steve Masson", "expiry": "", "staked": "2026-12-22" }, "geometry": { "type": "Point", "coordinates": [ -54.141, 49.38303 ] } }
+{ "type": "Feature", "properties": { "claim": "041688M", "cname": null, "owner": "Steve Masson", "expiry": "", "staked": "2026-12-22" }, "geometry": { "type": "Point", "coordinates": [ -54.141, 49.38303 ] } },
+{ "type": "Feature", "properties": { "claim": "041689M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -55.41677, 51.87183 ] } }
 ]
 }
