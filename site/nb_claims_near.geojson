@@ -863,7 +863,6 @@
 { "type": "Feature", "properties": { "claim": "12200", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.4125, 47.16043 ] } },
 { "type": "Feature", "properties": { "claim": "12201", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.77187, 46.62501 ] } },
 { "type": "Feature", "properties": { "claim": "12203", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -67.21562, 46.23126 ] } },
-{ "type": "Feature", "properties": { "claim": "12204", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -67.21875, 46.22501 ] } },
 { "type": "Feature", "properties": { "claim": "12205", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.75312, 46.59793 ] } },
 { "type": "Feature", "properties": { "claim": "12207", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.18125, 47.39376 ] } },
 { "type": "Feature", "properties": { "claim": "12208", "cname": "", "owner": "", "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -66.23438, 47.47293 ] } },
