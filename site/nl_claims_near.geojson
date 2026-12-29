@@ -3234,8 +3234,6 @@
 { "type": "Feature", "properties": { "claim": "040117M", "cname": null, "owner": "Nathaniel Noel", "expiry": "2031-02-06", "staked": "2026-01-07" }, "geometry": { "type": "Point", "coordinates": [ -55.12409, 47.41931 ] } },
 { "type": "Feature", "properties": { "claim": "040118M", "cname": null, "owner": "E. Michele Noel", "expiry": "2031-02-06", "staked": "2026-01-07" }, "geometry": { "type": "Point", "coordinates": [ -55.11786, 47.40818 ] } },
 { "type": "Feature", "properties": { "claim": "040119M", "cname": null, "owner": "E. Michele Noel", "expiry": "2031-02-06", "staked": "2026-01-07" }, "geometry": { "type": "Point", "coordinates": [ -55.09395, 47.42782 ] } },
-{ "type": "Feature", "properties": { "claim": "040121M", "cname": null, "owner": "Robert T. Stares", "expiry": "2030-01-17", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.43592, 49.21011 ] } },
-{ "type": "Feature", "properties": { "claim": "040124M", "cname": null, "owner": "Robert T. Stares", "expiry": "2030-01-17", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.48152, 49.19094 ] } },
 { "type": "Feature", "properties": { "claim": "040125M", "cname": null, "owner": "Grassroots Prospecting and Prospect Generation Inc.", "expiry": "2031-02-07", "staked": "2026-01-08" }, "geometry": { "type": "Point", "coordinates": [ -59.2165, 47.87215 ] } },
 { "type": "Feature", "properties": { "claim": "040127M", "cname": null, "owner": "FIRST ATLANTIC NICKEL & COBALT CORP.", "expiry": "2031-02-08", "staked": "2026-01-09" }, "geometry": { "type": "Point", "coordinates": [ -55.66474, 48.44353 ] } },
 { "type": "Feature", "properties": { "claim": "040128M", "cname": null, "owner": "Jasper Mowatt", "expiry": "2031-02-08", "staked": "2026-01-09" }, "geometry": { "type": "Point", "coordinates": [ -63.29692, 54.98766 ] } },
@@ -4762,6 +4760,19 @@
 { "type": "Feature", "properties": { "claim": "041689M", "cname": null, "owner": null, "expiry": "", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -55.41677, 51.87183 ] } },
 { "type": "Feature", "properties": { "claim": "041690M", "cname": null, "owner": "Stephen Stockley Agriculture and Fabrication Inc.", "expiry": "", "staked": "2026-12-27" }, "geometry": { "type": "Point", "coordinates": [ -58.42857, 48.39534 ] } },
 { "type": "Feature", "properties": { "claim": "041691M", "cname": null, "owner": "Stephen Stockley Agriculture and Fabrication Inc.", "expiry": "", "staked": "2026-12-27" }, "geometry": { "type": "Point", "coordinates": [ -58.4155, 48.41116 ] } },
-{ "type": "Feature", "properties": { "claim": "041692M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-27" }, "geometry": { "type": "Point", "coordinates": [ -56.09678, 49.42611 ] } }
+{ "type": "Feature", "properties": { "claim": "041692M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-27" }, "geometry": { "type": "Point", "coordinates": [ -56.09678, 49.42611 ] } },
+{ "type": "Feature", "properties": { "claim": "041693M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-28" }, "geometry": { "type": "Point", "coordinates": [ -56.06734, 48.24071 ] } },
+{ "type": "Feature", "properties": { "claim": "041694M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-28" }, "geometry": { "type": "Point", "coordinates": [ -56.32679, 48.73727 ] } },
+{ "type": "Feature", "properties": { "claim": "041695M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-28" }, "geometry": { "type": "Point", "coordinates": [ -56.34397, 48.72388 ] } },
+{ "type": "Feature", "properties": { "claim": "041696M", "cname": null, "owner": "Karen Huebner-Thompson", "expiry": "", "staked": "2026-12-28" }, "geometry": { "type": "Point", "coordinates": [ -56.08237, 48.24746 ] } },
+{ "type": "Feature", "properties": { "claim": "041697M", "cname": null, "owner": "Breanna Bursey", "expiry": "", "staked": "2026-12-28" }, "geometry": { "type": "Point", "coordinates": [ -53.96161, 47.98114 ] } },
+{ "type": "Feature", "properties": { "claim": "041698M", "cname": null, "owner": "Robert T. Stares", "expiry": "2030-01-17", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.49547, 49.18667 ] } },
+{ "type": "Feature", "properties": { "claim": "041699M", "cname": null, "owner": "Robert T. Stares", "expiry": "2030-01-17", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.44254, 49.21483 ] } },
+{ "type": "Feature", "properties": { "claim": "041700M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -56.70875, 49.70815 ] } },
+{ "type": "Feature", "properties": { "claim": "041701M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -60.61935, 53.54212 ] } },
+{ "type": "Feature", "properties": { "claim": "041702M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -56.05136, 49.45721 ] } },
+{ "type": "Feature", "properties": { "claim": "041703M", "cname": null, "owner": "Shawn Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.07023, 48.37891 ] } },
+{ "type": "Feature", "properties": { "claim": "041704M", "cname": null, "owner": "Jennifer Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.03397, 48.42198 ] } },
+{ "type": "Feature", "properties": { "claim": "041705M", "cname": null, "owner": "Jennifer Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.18825, 48.5172 ] } }
 ]
 }
