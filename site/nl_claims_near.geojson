@@ -1577,8 +1577,6 @@
 { "type": "Feature", "properties": { "claim": "036821M", "cname": null, "owner": "Cyril Hicks", "expiry": "2028-11-30", "staked": "2023-10-31" }, "geometry": { "type": "Point", "coordinates": [ -55.85501, 47.79565 ] } },
 { "type": "Feature", "properties": { "claim": "036828M", "cname": null, "owner": "85893 Newfoundland & Labrador Inc.", "expiry": "2028-12-01", "staked": "2023-11-01" }, "geometry": { "type": "Point", "coordinates": [ -56.12005, 48.30862 ] } },
 { "type": "Feature", "properties": { "claim": "036829M", "cname": null, "owner": "85893 Newfoundland & Labrador Inc.", "expiry": "2028-12-01", "staked": "2023-11-01" }, "geometry": { "type": "Point", "coordinates": [ -56.14417, 48.27724 ] } },
-{ "type": "Feature", "properties": { "claim": "036831M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2028-12-02", "staked": "2023-11-02" }, "geometry": { "type": "Point", "coordinates": [ -57.5036, 50.12318 ] } },
-{ "type": "Feature", "properties": { "claim": "036832M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2028-12-02", "staked": "2023-11-02" }, "geometry": { "type": "Point", "coordinates": [ -57.42658, 50.11481 ] } },
 { "type": "Feature", "properties": { "claim": "036835M", "cname": null, "owner": "85893 Newfoundland & Labrador Inc.", "expiry": "2028-12-05", "staked": "2023-11-05" }, "geometry": { "type": "Point", "coordinates": [ -56.17497, 48.24818 ] } },
 { "type": "Feature", "properties": { "claim": "036836M", "cname": null, "owner": "FIRST ATLANTIC NICKEL & COBALT CORP.", "expiry": "2028-12-08", "staked": "2023-11-08" }, "geometry": { "type": "Point", "coordinates": [ -58.22429, 49.02761 ] } },
 { "type": "Feature", "properties": { "claim": "036837M", "cname": null, "owner": "FIRST ATLANTIC NICKEL & COBALT CORP.", "expiry": "2028-12-08", "staked": "2023-11-08" }, "geometry": { "type": "Point", "coordinates": [ -58.16506, 48.98074 ] } },
@@ -3612,7 +3610,6 @@
 { "type": "Feature", "properties": { "claim": "030822M", "cname": null, "owner": "Quest Inc.", "expiry": "2027-04-16", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -55.77582, 49.57832 ] } },
 { "type": "Feature", "properties": { "claim": "040504M", "cname": null, "owner": "Sorrento Resources Ltd.", "expiry": "2027-11-29", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -54.51586, 49.39554 ] } },
 { "type": "Feature", "properties": { "claim": "040509M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2029-03-14", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.40633, 50.20043 ] } },
-{ "type": "Feature", "properties": { "claim": "040510M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2029-03-14", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.35332, 50.13741 ] } },
 { "type": "Feature", "properties": { "claim": "040511M", "cname": null, "owner": "G2B Gold Inc.", "expiry": "2031-04-11", "staked": "2026-03-12" }, "geometry": { "type": "Point", "coordinates": [ -56.54453, 48.53361 ] } },
 { "type": "Feature", "properties": { "claim": "040512M", "cname": null, "owner": "G2B Gold Inc.", "expiry": "2031-04-11", "staked": "2026-03-12" }, "geometry": { "type": "Point", "coordinates": [ -56.48163, 48.55813 ] } },
 { "type": "Feature", "properties": { "claim": "040513M", "cname": null, "owner": "Sarah McBreairty", "expiry": "2031-04-11", "staked": "2026-03-12" }, "geometry": { "type": "Point", "coordinates": [ -56.89265, 49.64547 ] } },
@@ -4073,7 +4070,6 @@
 { "type": "Feature", "properties": { "claim": "040975M", "cname": null, "owner": "Edwin Northcott", "expiry": "2031-06-30", "staked": "2026-05-31" }, "geometry": { "type": "Point", "coordinates": [ -57.73143, 48.29603 ] } },
 { "type": "Feature", "properties": { "claim": "040976M", "cname": null, "owner": "Susanna Sutherland", "expiry": "2031-06-30", "staked": "2026-05-31" }, "geometry": { "type": "Point", "coordinates": [ -57.69797, 48.31437 ] } },
 { "type": "Feature", "properties": { "claim": "040977M", "cname": null, "owner": "Cape Ray Mining Limited", "expiry": "2031-07-01", "staked": "2026-06-01" }, "geometry": { "type": "Point", "coordinates": [ -58.27548, 47.80781 ] } },
-{ "type": "Feature", "properties": { "claim": "040978M", "cname": null, "owner": "Brian Jones", "expiry": "2031-07-01", "staked": "2026-06-01" }, "geometry": { "type": "Point", "coordinates": [ -56.71874, 48.56799 ] } },
 { "type": "Feature", "properties": { "claim": "040979M", "cname": null, "owner": "CANGLO RESOURCE CORP.", "expiry": "2031-07-08", "staked": "2026-06-01" }, "geometry": { "type": "Point", "coordinates": [ -55.87247, 49.58622 ] } },
 { "type": "Feature", "properties": { "claim": "040980M", "cname": null, "owner": "Churchill Resources Incorporated", "expiry": "2031-06-20", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.16244, 49.55096 ] } },
 { "type": "Feature", "properties": { "claim": "040981M", "cname": null, "owner": "Catalyst Rare Metals Ltd.", "expiry": "2026-12-27", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -61.14938, 55.55115 ] } },
@@ -4773,6 +4769,17 @@
 { "type": "Feature", "properties": { "claim": "041702M", "cname": null, "owner": "Alex Bailey", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -56.05136, 49.45721 ] } },
 { "type": "Feature", "properties": { "claim": "041703M", "cname": null, "owner": "Shawn Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.07023, 48.37891 ] } },
 { "type": "Feature", "properties": { "claim": "041704M", "cname": null, "owner": "Jennifer Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.03397, 48.42198 ] } },
-{ "type": "Feature", "properties": { "claim": "041705M", "cname": null, "owner": "Jennifer Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.18825, 48.5172 ] } }
+{ "type": "Feature", "properties": { "claim": "041705M", "cname": null, "owner": "Jennifer Rose", "expiry": "", "staked": "2026-12-29" }, "geometry": { "type": "Point", "coordinates": [ -58.18825, 48.5172 ] } },
+{ "type": "Feature", "properties": { "claim": "041706M", "cname": null, "owner": "93743 Newfoundland & Labrador Inc", "expiry": "", "staked": "2026-12-30" }, "geometry": { "type": "Point", "coordinates": [ -55.05318, 49.05116 ] } },
+{ "type": "Feature", "properties": { "claim": "041707M", "cname": null, "owner": "93743 Newfoundland & Labrador Inc", "expiry": "", "staked": "2026-12-30" }, "geometry": { "type": "Point", "coordinates": [ -55.06177, 49.00633 ] } },
+{ "type": "Feature", "properties": { "claim": "041708M", "cname": null, "owner": "Joshua March", "expiry": "", "staked": "2026-12-30" }, "geometry": { "type": "Point", "coordinates": [ -53.90998, 47.17723 ] } },
+{ "type": "Feature", "properties": { "claim": "041709M", "cname": null, "owner": "Joshua March", "expiry": "", "staked": "2026-12-30" }, "geometry": { "type": "Point", "coordinates": [ -53.9118, 47.15019 ] } },
+{ "type": "Feature", "properties": { "claim": "041710M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2029-03-14", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.34263, 50.11047 ] } },
+{ "type": "Feature", "properties": { "claim": "041713M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2028-12-02", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.49672, 50.13448 ] } },
+{ "type": "Feature", "properties": { "claim": "041714M", "cname": null, "owner": "Infini Newfoundland and Labrador Ltd.", "expiry": "2028-12-02", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -57.42313, 50.11933 ] } },
+{ "type": "Feature", "properties": { "claim": "041715M", "cname": null, "owner": "Brian Jones", "expiry": "2031-07-01", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.71872, 48.57022 ] } },
+{ "type": "Feature", "properties": { "claim": "041716M", "cname": null, "owner": "Natalie Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58085, 49.46042 ] } },
+{ "type": "Feature", "properties": { "claim": "041717M", "cname": null, "owner": "Natalie Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58246, 49.47387 ] } },
+{ "type": "Feature", "properties": { "claim": "041718M", "cname": null, "owner": "David Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58584, 49.48286 ] } }
 ]
 }
