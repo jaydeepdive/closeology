@@ -4780,6 +4780,22 @@
 { "type": "Feature", "properties": { "claim": "041715M", "cname": null, "owner": "Brian Jones", "expiry": "2031-07-01", "staked": "" }, "geometry": { "type": "Point", "coordinates": [ -56.71872, 48.57022 ] } },
 { "type": "Feature", "properties": { "claim": "041716M", "cname": null, "owner": "Natalie Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58085, 49.46042 ] } },
 { "type": "Feature", "properties": { "claim": "041717M", "cname": null, "owner": "Natalie Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58246, 49.47387 ] } },
-{ "type": "Feature", "properties": { "claim": "041718M", "cname": null, "owner": "David Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58584, 49.48286 ] } }
+{ "type": "Feature", "properties": { "claim": "041718M", "cname": null, "owner": "David Hicks", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.58584, 49.48286 ] } },
+{ "type": "Feature", "properties": { "claim": "041719M", "cname": null, "owner": "Robert Snook", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -54.64709, 47.63562 ] } },
+{ "type": "Feature", "properties": { "claim": "041720M", "cname": null, "owner": "Tom McLennon", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.53445, 49.4422 ] } },
+{ "type": "Feature", "properties": { "claim": "041721M", "cname": null, "owner": "Tom McLennon", "expiry": "", "staked": "2026-12-31" }, "geometry": { "type": "Point", "coordinates": [ -56.8829, 49.37786 ] } },
+{ "type": "Feature", "properties": { "claim": "041722M", "cname": null, "owner": "Edward W. Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -54.2176, 49.00179 ] } },
+{ "type": "Feature", "properties": { "claim": "041723M", "cname": null, "owner": "Jenille Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -54.91602, 49.22164 ] } },
+{ "type": "Feature", "properties": { "claim": "041724M", "cname": null, "owner": "Jenille Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -54.93697, 49.21314 ] } },
+{ "type": "Feature", "properties": { "claim": "041725M", "cname": null, "owner": "Stephen Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -58.63162, 48.30259 ] } },
+{ "type": "Feature", "properties": { "claim": "041726M", "cname": null, "owner": "Stephen Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -58.64137, 48.2912 ] } },
+{ "type": "Feature", "properties": { "claim": "041727M", "cname": null, "owner": "Stephen Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -58.72529, 48.28097 ] } },
+{ "type": "Feature", "properties": { "claim": "041728M", "cname": null, "owner": "Russell Lawlor", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -58.82982, 48.56523 ] } },
+{ "type": "Feature", "properties": { "claim": "041729M", "cname": null, "owner": "Jenille Stockley", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -58.77176, 48.55249 ] } },
+{ "type": "Feature", "properties": { "claim": "041730M", "cname": null, "owner": "Russell Lawlor", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -58.80618, 48.56764 ] } },
+{ "type": "Feature", "properties": { "claim": "041731M", "cname": null, "owner": "Michael G. Muggridge", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -56.2095, 52.42827 ] } },
+{ "type": "Feature", "properties": { "claim": "041732M", "cname": null, "owner": "Michael G. Muggridge", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -56.22101, 52.40143 ] } },
+{ "type": "Feature", "properties": { "claim": "041733M", "cname": null, "owner": "Wayde Guinchard", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -56.15163, 52.37866 ] } },
+{ "type": "Feature", "properties": { "claim": "041734M", "cname": null, "owner": "Wayde Guinchard", "expiry": "", "staked": "2027-01-01" }, "geometry": { "type": "Point", "coordinates": [ -56.06388, 52.35978 ] } }
 ]
 }
